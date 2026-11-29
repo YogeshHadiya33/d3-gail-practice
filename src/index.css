@@ -307,3 +307,244 @@ h6:not([class*="Silkscreen"]) {
 ::-webkit-scrollbar-thumb:hover {
   background: #71717A;
 }
+
+/* ========================================================
+   DARK MODE THEME (html.theme-dark)
+   ======================================================== */
+html.theme-dark,
+html.theme-dark body,
+html.theme-dark #root {
+  background-color: #09090B;
+  color: #F4F4F5;
+  color-scheme: dark;
+}
+
+html.theme-dark .bg-\[\#FAFAFA\],
+html.theme-dark .bg-zinc-50,
+html.theme-dark .bg-zinc-50\/50,
+html.theme-dark .bg-zinc-50\/80 {
+  background-color: #121216 !important;
+}
+
+html.theme-dark .bg-white {
+  background-color: #18181B !important;
+}
+
+html.theme-dark .bg-zinc-100 {
+  background-color: #27272A !important;
+}
+
+html.theme-dark .bg-zinc-200 {
+  background-color: #3F3F46 !important;
+}
+
+html.theme-dark .bg-zinc-900 {
+  background-color: #27272A !important;
+}
+
+html.theme-dark .hover\:bg-zinc-50:hover,
+html.theme-dark .hover\:bg-zinc-100:hover {
+  background-color: #27272A !important;
+}
+
+html.theme-dark .hover\:bg-zinc-200:hover {
+  background-color: #3F3F46 !important;
+}
+
+/* Text colors */
+html.theme-dark .text-zinc-950,
+html.theme-dark .text-zinc-900 {
+  color: #FAFAFA !important;
+}
+
+html.theme-dark .text-zinc-800 {
+  color: #E4E4E7 !important;
+}
+
+html.theme-dark .text-zinc-700 {
+  color: #D4D4D8 !important;
+}
+
+html.theme-dark .text-zinc-600 {
+  color: #A1A1AA !important;
+}
+
+html.theme-dark .text-zinc-500 {
+  color: #A1A1AA !important;
+}
+
+html.theme-dark .text-zinc-400 {
+  color: #71717A !important;
+}
+
+html.theme-dark .hover\:text-zinc-900:hover,
+html.theme-dark .hover\:text-zinc-700:hover {
+  color: #FFFFFF !important;
+}
+
+/* Borders */
+html.theme-dark .border-zinc-900 {
+  border-color: #52525B !important;
+}
+
+html.theme-dark .border-zinc-300,
+html.theme-dark .border-zinc-200 {
+  border-color: #3F3F46 !important;
+}
+
+/* Tinted callout & feedback surfaces */
+html.theme-dark .bg-amber-50,
+html.theme-dark .bg-amber-50\/70,
+html.theme-dark .bg-amber-50\/80 {
+  background-color: rgba(120, 53, 15, 0.28) !important;
+}
+html.theme-dark .text-amber-950,
+html.theme-dark .text-amber-900 {
+  color: #FDE68A !important;
+}
+html.theme-dark .border-amber-300 {
+  border-color: #B45309 !important;
+}
+
+html.theme-dark .bg-blue-50,
+html.theme-dark .bg-blue-50\/80 {
+  background-color: rgba(30, 58, 138, 0.28) !important;
+}
+html.theme-dark .text-blue-950,
+html.theme-dark .text-blue-900,
+html.theme-dark .text-blue-800,
+html.theme-dark .text-blue-700 {
+  color: #93C5FD !important;
+}
+html.theme-dark .hover\:bg-blue-50:hover {
+  background-color: rgba(30, 58, 138, 0.4) !important;
+}
+
+html.theme-dark .bg-emerald-50,
+html.theme-dark .bg-emerald-50\/50,
+html.theme-dark .bg-emerald-100 {
+  background-color: rgba(6, 78, 59, 0.32) !important;
+}
+html.theme-dark .text-emerald-950,
+html.theme-dark .text-emerald-900,
+html.theme-dark .text-emerald-800,
+html.theme-dark .text-emerald-700 {
+  color: #6EE7B7 !important;
+}
+html.theme-dark .border-emerald-200 {
+  border-color: #065F46 !important;
+}
+
+html.theme-dark .bg-rose-50,
+html.theme-dark .bg-rose-50\/80,
+html.theme-dark .bg-red-50 {
+  background-color: rgba(136, 19, 55, 0.28) !important;
+}
+html.theme-dark .text-rose-950,
+html.theme-dark .text-rose-900,
+html.theme-dark .text-red-900 {
+  color: #FDA4AF !important;
+}
+
+/* Retro cards & buttons in dark mode */
+html.theme-dark .retro-card {
+  background-color: #18181B;
+  border-color: #52525B;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+html.theme-dark .retro-card-sm {
+  background-color: #18181B;
+  border-color: #52525B;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+html.theme-dark .retro-btn {
+  background-color: #27272A;
+  color: #F4F4F5;
+  border-color: #52525B;
+  box-shadow: 2px 2px 0px #000000;
+}
+html.theme-dark .retro-btn:hover {
+  background-color: #3F3F46;
+}
+
+html.theme-dark .retro-btn-dark {
+  background-color: #F4F4F5;
+  color: #18181B;
+  border-color: #E4E4E7;
+  box-shadow: 2px 2px 0px #000000;
+}
+html.theme-dark .retro-btn-dark:hover {
+  background-color: #FFFFFF;
+}
+
+/* Badges & stamps in dark mode */
+html.theme-dark .pixel-badge {
+  background-color: #27272A;
+  color: #F4F4F5;
+  border-color: #52525B;
+  box-shadow: 1px 1px 0px #000000;
+}
+html.theme-dark .pixel-badge-green {
+  background-color: rgba(6, 78, 59, 0.55);
+  color: #6EE7B7;
+  border-color: #10B981;
+}
+html.theme-dark .pixel-badge-amber {
+  background-color: rgba(120, 53, 15, 0.55);
+  color: #FDE68A;
+  border-color: #F59E0B;
+}
+html.theme-dark .pixel-badge-red {
+  background-color: rgba(127, 29, 29, 0.55);
+  color: #FCA5A5;
+  border-color: #EF4444;
+}
+html.theme-dark .pixel-badge-blue {
+  background-color: rgba(30, 58, 138, 0.55);
+  color: #93C5FD;
+  border-color: #3B82F6;
+}
+
+html.theme-dark .stamp-default {
+  color: #E4E4E7;
+  border-color: #52525B;
+  background-color: #27272A;
+}
+html.theme-dark .stamp-blue {
+  color: #93C5FD;
+  border-color: #3B82F6;
+  background-color: rgba(30, 58, 138, 0.35);
+}
+html.theme-dark .stamp-green {
+  color: #6EE7B7;
+  border-color: #10B981;
+  background-color: rgba(6, 78, 59, 0.35);
+}
+html.theme-dark .stamp-amber {
+  color: #FDE68A;
+  border-color: #F59E0B;
+  background-color: rgba(120, 53, 15, 0.35);
+}
+html.theme-dark .stamp-red {
+  color: #FDA4AF;
+  border-color: #F43F5E;
+  background-color: rgba(136, 19, 55, 0.35);
+}
+
+html.theme-dark select option {
+  background-color: #18181B;
+  color: #F4F4F5;
+}
+
+html.theme-dark ::-webkit-scrollbar-track {
+  background: #09090B;
+}
+html.theme-dark ::-webkit-scrollbar-thumb {
+  background: #3F3F46;
+  border-color: #09090B;
+}
+html.theme-dark ::-webkit-scrollbar-thumb:hover {
+  background: #52525B;
+}

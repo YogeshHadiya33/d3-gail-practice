@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { COMPREHENSIVE_STUDY_MODULES } from '../data/curated-study-notes';
 import { EXAM_SECTIONS } from '../data/exam-data';
 import type { UserProgress } from '../types';
@@ -13,7 +13,54 @@ import {
   FileText,
   ChevronDown,
   ChevronUp,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
+
+type OfficialTopic = (typeof EXAM_SECTIONS)[number]['topics'][number];
+
+// Map each study module to its exact relevant topics in EXAM_SECTIONS (no cross-tab bleed)
+const MODULE_TOPIC_MAPPING: Record<string, Array<{ sectionId: string; topicId: string }>> = {
+  'course-1-foundations': [
+    { sectionId: 'fundamentals', topicId: 'introduction' },
+    { sectionId: 'fundamentals', topicId: 'llm-basics' },
+    { sectionId: 'fundamentals', topicId: 'gemini-vs-gemma' },
+  ],
+  'course-2-landscape': [
+    { sectionId: 'google-cloud-offerings', topicId: 'training-data' },
+    { sectionId: 'business-strategies', topicId: 'data-quality' },
+    { sectionId: 'fundamentals', topicId: 'model-limitations' },
+    { sectionId: 'business-strategies', topicId: 'human-in-the-loop' },
+    { sectionId: 'google-cloud-offerings', topicId: 'security-services' },
+  ],
+  'course-3-techniques': [
+    { sectionId: 'google-cloud-offerings', topicId: 'hardware-compute' },
+    { sectionId: 'google-cloud-offerings', topicId: 'models' },
+    { sectionId: 'google-cloud-offerings', topicId: 'vertex-ai-overview' },
+    { sectionId: 'google-cloud-offerings', topicId: 'vertex-ai-studio' },
+    { sectionId: 'google-cloud-offerings', topicId: 'vertex-vs-google-ai-studio' },
+    { sectionId: 'google-cloud-offerings', topicId: 'vertex-search-grounding' },
+    { sectionId: 'google-cloud-offerings', topicId: 'grounding-rag' },
+    { sectionId: 'improve-output', topicId: 'fine-tuning-approaches' },
+    { sectionId: 'improve-output', topicId: 'evaluation-methods' },
+    { sectionId: 'improve-output', topicId: 'sampling-parameters' },
+    { sectionId: 'business-strategies', topicId: 'cost-optimization' },
+  ],
+  'course-4-work': [
+    { sectionId: 'google-cloud-offerings', topicId: 'gemini-workspace' },
+    { sectionId: 'google-cloud-offerings', topicId: 'agentspace' },
+    { sectionId: 'fundamentals', topicId: 'prompting-techniques' },
+    { sectionId: 'improve-output', topicId: 'overview' },
+  ],
+  'course-5-organization': [
+    { sectionId: 'google-cloud-offerings', topicId: 'agent-builder' },
+    { sectionId: 'google-cloud-offerings', topicId: 'agents-applications' },
+    { sectionId: 'google-cloud-offerings', topicId: 'engagement-suite' },
+    { sectionId: 'google-cloud-offerings', topicId: 'security' },
+    { sectionId: 'business-strategies', topicId: 'responsible-ai' },
+    { sectionId: 'business-strategies', topicId: 'overview' },
+  ],
+};
 
 interface NotebookStudyProps {
   progress: UserProgress;
@@ -30,18 +77,50 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
   const [noteText, setNoteText] = useState<string>('');
   const [showAudioEmbed, setShowAudioEmbed] = useState<boolean>(false);
 
-  const activeModule = COMPREHENSIVE_STUDY_MODULES.find((m) => m.id === selectedModuleId) || COMPREHENSIVE_STUDY_MODULES[0];
+  const activeIndex = Math.max(
+    0,
+    COMPREHENSIVE_STUDY_MODULES.findIndex((m) => m.id === selectedModuleId)
+  );
+  const activeModule = COMPREHENSIVE_STUDY_MODULES[activeIndex] || COMPREHENSIVE_STUDY_MODULES[0];
+  const prevModule = activeIndex > 0 ? COMPREHENSIVE_STUDY_MODULES[activeIndex - 1] : null;
+  const nextModule =
+    activeIndex < COMPREHENSIVE_STUDY_MODULES.length - 1
+      ? COMPREHENSIVE_STUDY_MODULES[activeIndex + 1]
+      : null;
   const isMastered = progress.masteredTopicIds.includes(activeModule.id);
 
-  // Map module to official section for Q&A view
-  const sectionMapping: Record<string, string> = {
-    'course-1-foundations': 'fundamentals',
-    'course-2-landscape': 'google-cloud-offerings',
-    'course-3-techniques': 'improve-output',
-    'course-4-work': 'google-cloud-offerings',
-    'course-5-organization': 'business-strategies',
+  const handleSelectModule = (moduleId: string) => {
+    setSelectedModuleId(moduleId);
+    setEditingNote(false);
+    setShowAudioEmbed(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-  const officialSection = EXAM_SECTIONS.find((s) => s.id === sectionMapping[activeModule.id]);
+
+  // Deduplicate questions across topics within the active module
+  const filteredOfficialTopics: OfficialTopic[] = useMemo(() => {
+    const mappings = MODULE_TOPIC_MAPPING[activeModule.id] || [];
+    const seenQuestions = new Set<string>();
+    const result: OfficialTopic[] = [];
+
+    for (const { sectionId, topicId } of mappings) {
+      const section = EXAM_SECTIONS.find((s) => s.id === sectionId);
+      const topic = section?.topics.find((t) => t.id === topicId);
+      if (!topic || !topic.studyQA || topic.studyQA.length === 0) continue;
+
+      const uniqueQA = topic.studyQA.filter((qa) => {
+        const key = qa.question.trim().toLowerCase();
+        if (seenQuestions.has(key)) return false;
+        seenQuestions.add(key);
+        return true;
+      });
+
+      if (uniqueQA.length > 0) {
+        result.push({ ...topic, studyQA: uniqueQA });
+      }
+    }
+
+    return result;
+  }, [activeModule.id]);
 
   const handleToggleMastered = () => {
     const nowMastered = toggleMasterTopic(activeModule.id);
@@ -129,11 +208,7 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
                 return (
                   <button
                     key={mod.id}
-                    onClick={() => {
-                      setSelectedModuleId(mod.id);
-                      setEditingNote(false);
-                      setShowAudioEmbed(false);
-                    }}
+                    onClick={() => handleSelectModule(mod.id)}
                     className={`w-full text-left p-3 rounded-lg border-2 transition-all cursor-pointer ${
                       isSelected
                         ? 'bg-zinc-900 text-white border-zinc-900 shadow-[3px_3px_0px_#52525B]'
@@ -195,7 +270,7 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
               <span>EXAM BLUEPRINT STRATEGY</span>
             </div>
             <p className="text-xs text-amber-950 leading-relaxed font-sans">
-              Focus on understanding <strong>trade-offs</strong> (e.g. RAG vs Fine-tuning, Gemini vs Gemma, Vertex AI Studio vs Google AI Studio). The questions are 100% scenario-based!
+              Focus on understanding <strong>trade-offs</strong> (e.g. RAG vs Fine-tuning, Gemini vs Gemma, Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) vs Google AI Studio). The questions are 100% scenario-based!
             </p>
           </div>
         </div>
@@ -328,11 +403,57 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
                     {/* Point-wise items */}
                     <div className="space-y-3 pl-2 sm:pl-3">
                       {sub.points.map((pt, pIdx) => (
-                        <div key={pIdx} className="space-y-1">
+                        <div key={pIdx} className="space-y-1.5">
                           <div className="text-sm sm:text-base text-zinc-900 font-sans leading-relaxed">
                             <strong className="text-zinc-950 font-bold">• {pt.term}:</strong>{' '}
                             {pt.explanation}
                           </div>
+
+                          {pt.subPoints && pt.subPoints.length > 0 && (
+                            pt.subPointsOrdered ? (
+                              <ol className="ml-5 sm:ml-6 space-y-1.5 list-decimal text-sm text-zinc-800 font-sans leading-relaxed">
+                                {pt.subPoints.map((sp, spIdx) => {
+                                  const colonIdx = sp.indexOf(':');
+                                  const hasLabel = colonIdx > 0 && colonIdx < 45;
+                                  return (
+                                    <li key={spIdx} className="pl-1">
+                                      {hasLabel ? (
+                                        <>
+                                          <strong className="text-zinc-950 font-semibold">
+                                            {sp.slice(0, colonIdx + 1)}
+                                          </strong>
+                                          {sp.slice(colonIdx + 1)}
+                                        </>
+                                      ) : (
+                                        sp
+                                      )}
+                                    </li>
+                                  );
+                                })}
+                              </ol>
+                            ) : (
+                              <ul className="ml-5 sm:ml-6 space-y-1.5 list-disc text-sm text-zinc-800 font-sans leading-relaxed">
+                                {pt.subPoints.map((sp, spIdx) => {
+                                  const colonIdx = sp.indexOf(':');
+                                  const hasLabel = colonIdx > 0 && colonIdx < 45;
+                                  return (
+                                    <li key={spIdx} className="pl-1">
+                                      {hasLabel ? (
+                                        <>
+                                          <strong className="text-zinc-950 font-semibold">
+                                            {sp.slice(0, colonIdx + 1)}
+                                          </strong>
+                                          {sp.slice(colonIdx + 1)}
+                                        </>
+                                      ) : (
+                                        sp
+                                      )}
+                                    </li>
+                                  );
+                                })}
+                              </ul>
+                            )
+                          )}
 
                           {pt.exampleOrDetail && (
                             <div className="ml-3 sm:ml-4 p-3 rounded-lg bg-zinc-50 border border-zinc-300 text-xs sm:text-sm text-zinc-700 font-sans leading-relaxed">
@@ -494,82 +615,130 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
           )}
 
           {/* ========================================================
-              VIEW 2: OFFICIAL BLUEPRINT Q&A (Filter empty categories)
+              VIEW 2: OFFICIAL BLUEPRINT Q&A (Topic-scoped & Deduplicated)
               ======================================================== */}
-          {viewMode === 'officialQA' && officialSection && (
+          {viewMode === 'officialQA' && (
             <div className="retro-card p-6 sm:p-8 space-y-6">
               <div className="border-b-2 border-zinc-900 pb-3">
                 <span className="pixel-badge pixel-badge-blue mb-1">
                   OFFICIAL BLUEPRINT VERIFIED Q&A
                 </span>
                 <h2 className="text-xl sm:text-2xl font-bold font-sans text-zinc-900 mt-1">
-                  {officialSection.title} — Official Review Q&A
+                  {activeModule.courseTitle} — Official Review Q&A
                 </h2>
                 <p className="text-xs sm:text-sm text-zinc-600 mt-0.5">
-                  Core questions and verified answers matching Google Cloud's official certification blueprint.
+                  Core questions and verified answers matching this module&apos;s topics in Google Cloud&apos;s official certification blueprint.
                 </p>
               </div>
 
-              {/* Filter out any topic that has no studyQA so no empty headers appear */}
               <div className="space-y-6">
-                {officialSection.topics
-                  .filter((top) => top.studyQA && top.studyQA.length > 0)
-                  .map((top) => (
-                    <div key={top.id} className="space-y-3">
-                      <div className="flex items-center justify-between border-b-2 border-zinc-900 pb-1">
-                        <h3 className="font-sans font-bold text-sm sm:text-base text-zinc-900 flex items-center gap-1.5">
-                          <span>📂</span> {top.title}
-                        </h3>
-                        <span className="font-['Silkscreen'] text-[10px] bg-zinc-100 border border-zinc-900 px-2 py-0.5 rounded shadow-[1px_1px_0px_#18181B]">
-                          {top.studyQA?.length} QUESTIONS
-                        </span>
-                      </div>
-
-                      <div className="space-y-3.5">
-                        {top.studyQA?.map((qa, i) => (
-                          <div
-                            key={i}
-                            className="p-4 sm:p-5 rounded-lg bg-white border-2 border-zinc-900 shadow-[3px_3px_0px_#18181B] space-y-2.5"
-                          >
-                            <div className="flex items-start gap-2">
-                              <span className="pixel-badge pixel-badge-blue shrink-0">
-                                Q{i + 1}
-                              </span>
-                              <h4 className="font-sans font-bold text-sm sm:text-base text-zinc-900 leading-snug">
-                                {qa.question}
-                              </h4>
-                            </div>
-
-                            <div className="pl-3 border-l-3 border-emerald-600 bg-emerald-50/50 p-3 rounded border border-emerald-200">
-                              <span className="font-['Silkscreen'] text-[9px] uppercase tracking-wider text-emerald-800 font-bold block mb-1">
-                                ✓ OFFICIAL SOLUTION:
-                              </span>
-                              <p className="text-sm sm:text-base text-emerald-950 leading-relaxed font-sans font-medium">
-                                {qa.answer}
-                              </p>
-                            </div>
-
-                            {qa.officialSource && (
-                              <div className="pt-1 text-right">
-                                <a
-                                  href={qa.officialSource}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="text-xs text-blue-700 hover:underline font-['Courier_Prime'] inline-flex items-center gap-1 font-bold"
-                                >
-                                  <span>Official Google Cloud Reference</span>
-                                  <ExternalLink className="w-3 h-3" />
-                                </a>
-                              </div>
-                            )}
-                          </div>
-                        ))}
-                      </div>
+                {filteredOfficialTopics.map((top) => (
+                  <div key={top.id} className="space-y-3">
+                    <div className="flex items-center justify-between border-b-2 border-zinc-900 pb-1">
+                      <h3 className="font-sans font-bold text-sm sm:text-base text-zinc-900 flex items-center gap-1.5">
+                        <span>📂</span> {top.title}
+                      </h3>
+                      <span className="font-['Silkscreen'] text-[10px] bg-zinc-100 border border-zinc-900 px-2 py-0.5 rounded shadow-[1px_1px_0px_#18181B]">
+                        {top.studyQA?.length} QUESTIONS
+                      </span>
                     </div>
-                  ))}
+
+                    <div className="space-y-3.5">
+                      {top.studyQA?.map((qa, i) => (
+                        <div
+                          key={i}
+                          className="p-4 sm:p-5 rounded-lg bg-white border-2 border-zinc-900 shadow-[3px_3px_0px_#18181B] space-y-2.5"
+                        >
+                          <div className="flex items-start gap-2">
+                            <span className="pixel-badge pixel-badge-blue shrink-0">
+                              Q{i + 1}
+                            </span>
+                            <h4 className="font-sans font-bold text-sm sm:text-base text-zinc-900 leading-snug">
+                              {qa.question}
+                            </h4>
+                          </div>
+
+                          <div className="pl-3 border-l-3 border-emerald-600 bg-emerald-50/50 p-3 rounded border border-emerald-200">
+                            <span className="font-['Silkscreen'] text-[9px] uppercase tracking-wider text-emerald-800 font-bold block mb-1">
+                              ✓ OFFICIAL SOLUTION:
+                            </span>
+                            <p className="text-sm sm:text-base text-emerald-950 leading-relaxed font-sans font-medium">
+                              {qa.answer}
+                            </p>
+                          </div>
+
+                          {qa.officialSource && (
+                            <div className="pt-1 text-right">
+                              <a
+                                href={qa.officialSource}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-xs text-blue-700 hover:underline font-['Courier_Prime'] inline-flex items-center gap-1 font-bold"
+                              >
+                                <span>Official Google Cloud Reference</span>
+                                <ExternalLink className="w-3 h-3" />
+                              </a>
+                            </div>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           )}
+
+          {/* Bottom Module Navigation (Previous / Next) */}
+          <div className="retro-card p-4 grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] items-center gap-3 overflow-hidden">
+            <button
+              onClick={() => prevModule && handleSelectModule(prevModule.id)}
+              disabled={!prevModule}
+              title={
+                prevModule
+                  ? `Previous: ${prevModule.courseTitle.replace(/^(Course|Module) \d:\s*/, '')}`
+                  : undefined
+              }
+              className={`retro-btn w-full min-w-0 px-3.5 py-2.5 text-xs sm:text-sm font-['Courier_Prime'] font-bold border-2 flex items-center justify-center gap-2 transition-all ${
+                prevModule
+                  ? 'bg-white text-zinc-900 border-zinc-900 hover:bg-zinc-100 cursor-pointer'
+                  : 'bg-zinc-100 text-zinc-400 border-zinc-300 cursor-not-allowed opacity-60 shadow-none'
+              }`}
+            >
+              <ChevronLeft className="w-4 h-4 shrink-0" />
+              <span className="truncate min-w-0">
+                {prevModule
+                  ? `Previous: ${prevModule.courseTitle.replace(/^(Course|Module) \d:\s*/, '')}`
+                  : 'First Module'}
+              </span>
+            </button>
+
+            <span className="font-['Silkscreen'] text-[10px] text-zinc-500 text-center whitespace-nowrap px-1">
+              STAGE 0{activeIndex + 1} / 0{COMPREHENSIVE_STUDY_MODULES.length}
+            </span>
+
+            <button
+              onClick={() => nextModule && handleSelectModule(nextModule.id)}
+              disabled={!nextModule}
+              title={
+                nextModule
+                  ? `Next: ${nextModule.courseTitle.replace(/^(Course|Module) \d:\s*/, '')}`
+                  : undefined
+              }
+              className={`retro-btn w-full min-w-0 px-3.5 py-2.5 text-xs sm:text-sm font-['Courier_Prime'] font-bold border-2 flex items-center justify-center gap-2 transition-all ${
+                nextModule
+                  ? 'bg-zinc-900 text-white border-zinc-900 hover:bg-zinc-800 cursor-pointer'
+                  : 'bg-zinc-100 text-zinc-400 border-zinc-300 cursor-not-allowed opacity-60 shadow-none'
+              }`}
+            >
+              <span className="truncate min-w-0">
+                {nextModule
+                  ? `Next: ${nextModule.courseTitle.replace(/^(Course|Module) \d:\s*/, '')}`
+                  : 'Final Module'}
+              </span>
+              <ChevronRight className="w-4 h-4 shrink-0" />
+            </button>
+          </div>
         </div>
       </div>
     </div>

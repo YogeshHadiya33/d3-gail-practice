@@ -111,8 +111,8 @@ export const RevisionCheatSheet: React.FC = () => {
               </span>
             </div>
 
-            {/* Categories Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            {/* Categories Grid (Single Column for easy vertical reading) */}
+            <div className="grid grid-cols-1 gap-5">
               {sec.categories.map((cat, catIdx) => (
                 <div
                   key={catIdx}

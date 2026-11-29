@@ -15,6 +15,46 @@ import {
   Strikethrough,
 } from 'lucide-react';
 
+const SEEN_MOCK_KEY = 'gail_seen_mock_questions';
+
+function shuffleArray<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function loadSeenMockIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(SEEN_MOCK_KEY);
+    if (!raw) return new Set();
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? new Set(parsed) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+function saveSeenMockIds(ids: Set<string>): void {
+  try {
+    localStorage.setItem(SEEN_MOCK_KEY, JSON.stringify([...ids]));
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+function pickPrioritizedQuestions(
+  candidates: PracticeQuestion[],
+  count: number,
+  seenIds: Set<string>
+): PracticeQuestion[] {
+  const unseen = shuffleArray(candidates.filter((q) => !seenIds.has(q.id)));
+  const seen = shuffleArray(candidates.filter((q) => seenIds.has(q.id)));
+  return [...unseen, ...seen].slice(0, count);
+}
+
 interface MockExamProps {
   progress: UserProgress;
   onProgressUpdate: (updated: UserProgress) => void;
@@ -82,16 +122,37 @@ export const MockExam: React.FC<MockExamProps> = ({
 
   const startExam = (mode: 'full' | 'domain' | 'weak') => {
     let pool: PracticeQuestion[] = [];
+    const seenIds = loadSeenMockIds();
 
     if (mode === 'full') {
-      const d1 = PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'fundamentals').sort(() => 0.5 - Math.random()).slice(0, 16);
-      const d2 = PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'google-cloud-offerings').sort(() => 0.5 - Math.random()).slice(0, 19);
-      const d3 = PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'improve-output').sort(() => 0.5 - Math.random()).slice(0, 11);
-      const d4 = PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'business-strategies').sort(() => 0.5 - Math.random()).slice(0, 9);
-      pool = [...d1, ...d2, ...d3, ...d4].sort(() => 0.5 - Math.random());
+      const d1 = pickPrioritizedQuestions(
+        PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'fundamentals'),
+        16,
+        seenIds
+      );
+      const d2 = pickPrioritizedQuestions(
+        PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'google-cloud-offerings'),
+        19,
+        seenIds
+      );
+      const d3 = pickPrioritizedQuestions(
+        PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'improve-output'),
+        11,
+        seenIds
+      );
+      const d4 = pickPrioritizedQuestions(
+        PRACTICE_QUESTIONS.filter((q) => q.sectionId === 'business-strategies'),
+        9,
+        seenIds
+      );
+      pool = shuffleArray([...d1, ...d2, ...d3, ...d4]);
       setSecondsRemaining(90 * 60);
     } else if (mode === 'domain') {
-      pool = PRACTICE_QUESTIONS.filter((q) => q.sectionId === selectedDomain).sort(() => 0.5 - Math.random()).slice(0, 15);
+      pool = pickPrioritizedQuestions(
+        PRACTICE_QUESTIONS.filter((q) => q.sectionId === selectedDomain),
+        15,
+        seenIds
+      );
       setSecondsRemaining(25 * 60);
     } else {
       const incorrectIds = new Set<string>();
@@ -103,11 +164,20 @@ export const MockExam: React.FC<MockExamProps> = ({
 
       const weakPool = PRACTICE_QUESTIONS.filter((q) => incorrectIds.has(q.id));
       if (weakPool.length === 0) {
-        pool = PRACTICE_QUESTIONS.slice(0, 15);
+        pool = pickPrioritizedQuestions(PRACTICE_QUESTIONS, 15, seenIds);
       } else {
-        pool = weakPool.sort(() => 0.5 - Math.random()).slice(0, 20);
+        pool = shuffleArray(weakPool).slice(0, 20);
       }
       setSecondsRemaining(Math.min(pool.length * 90, 60 * 60));
+    }
+
+    // Record selected questions as seen; if full bank exhausted, start a fresh cycle with only current exam's IDs
+    const updatedSeen = new Set(seenIds);
+    pool.forEach((q) => updatedSeen.add(q.id));
+    if (updatedSeen.size >= PRACTICE_QUESTIONS.length) {
+      saveSeenMockIds(new Set(pool.map((q) => q.id)));
+    } else {
+      saveSeenMockIds(updatedSeen);
     }
 
     setExamQuestions(pool);
@@ -163,7 +233,7 @@ export const MockExam: React.FC<MockExamProps> = ({
     });
 
     const scorePercentage = Math.round((correct / examQuestions.length) * 100);
-    const passed = scorePercentage >= 75;
+    const passed = scorePercentage >= 85;
 
     // Domain breakdown
     const domainMap: Record<string, { correct: number; total: number; title: string }> = {};
@@ -258,7 +328,7 @@ export const MockExam: React.FC<MockExamProps> = ({
                 <span>🎯</span> Mock Exam Simulator
               </h2>
               <p className="text-xs sm:text-sm text-zinc-600 mt-1 max-w-2xl leading-relaxed">
-                Experience the authentic certification testing format. Questions are weighted strictly across all 4 domains with 90-minute timing and official 75% passing mark.
+                Experience the authentic certification testing format. Questions are weighted strictly across all 4 domains with 90-minute timing and 85% passing mark.
               </p>
             </div>
           </div>
@@ -280,7 +350,7 @@ export const MockExam: React.FC<MockExamProps> = ({
               </p>
               <div className="space-y-1 text-xs font-['Courier_Prime'] text-zinc-700 pt-2 border-t-2 border-zinc-200">
                 <div>⏱️ Time Limit: 90 Minutes</div>
-                <div>🎯 Passing Score: 75%</div>
+                <div>🎯 Passing Score: 85%</div>
                 <div>🚩 Flag for Review & Strike-out</div>
               </div>
             </div>
@@ -661,7 +731,7 @@ export const MockExam: React.FC<MockExamProps> = ({
                 {latestResult.passed ? 'PASSED 🏆' : 'NEEDS REVISION ⚠️'}
               </div>
               <span className="text-[11px] font-['Silkscreen'] text-zinc-500 mt-1.5">
-                PASS THRESHOLD: 75%
+                PASS THRESHOLD: 85%
               </span>
             </div>
           </div>
@@ -725,7 +795,7 @@ export const MockExam: React.FC<MockExamProps> = ({
                   <div className="w-full h-2 rounded-full bg-zinc-200 overflow-hidden border border-zinc-900">
                     <div
                       className={`h-full transition-all ${
-                        ds.percentage >= 75 ? 'bg-emerald-600' : 'bg-amber-600'
+                        ds.percentage >= 85 ? 'bg-emerald-600' : 'bg-amber-600'
                       }`}
                       style={{ width: `${ds.percentage}%` }}
                     />

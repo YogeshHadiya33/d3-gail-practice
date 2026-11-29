@@ -3,6 +3,8 @@ export interface StudySubtopic {
   points: {
     term: string;
     explanation: string;
+    subPoints?: string[];
+    subPointsOrdered?: boolean;
     exampleOrDetail?: string;
   }[];
   practicalTakeaway?: string;
@@ -135,12 +137,12 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           {
             term: 'Layer 3: Platforms',
             explanation: 'Development, testing, tuning, and operationalization environments.',
-            exampleOrDetail: 'Vertex AI (enterprise platform with Model Garden, Studio, endpoints, IAM governance) and Google AI Studio (fast web-based prototyping with API keys).',
+            exampleOrDetail: 'Vertex AI (Gemini Enterprise Agent Platform) (enterprise platform with Model Garden, Studio, endpoints, IAM governance) and Google AI Studio (fast web-based prototyping with API keys).',
           },
           {
             term: 'Layer 4: Agents',
             explanation: 'Autonomous goal-driven systems that combine reasoning loops, external tool execution (extensions, functions, data stores), memory, and orchestration.',
-            exampleOrDetail: 'Vertex AI Agent Builder, Customer Engagement Suite (CCAI), and custom multi-agent workflows.',
+            exampleOrDetail: 'Vertex AI (Gemini Enterprise Agent Platform) Agent Builder, Customer Engagement Suite (CCAI), and custom multi-agent workflows.',
           },
           {
             term: 'Layer 5: Applications',
@@ -148,7 +150,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
             exampleOrDetail: 'Gemini for Google Workspace (Docs, Sheets, Slides, Gmail), NotebookLM, Gemini Code Assist, and custom business portals.',
           },
         ],
-        practicalTakeaway: 'Exam Blueprint Tip: When a scenario asks which layer solves a problem, map the requirement: compute/chips = Infrastructure; Gemini/Gemma = Models; Vertex AI console/IAM = Platform; reasoning + tools = Agents; Workspace/NotebookLM = Applications.',
+        practicalTakeaway: 'Exam Blueprint Tip: When a scenario asks which layer solves a problem, map the requirement: compute/chips = Infrastructure; Gemini/Gemma = Models; Vertex AI (Gemini Enterprise Agent Platform) console/IAM = Platform; reasoning + tools = Agents; Workspace/NotebookLM = Applications.',
       },
     ],
     examFocusPoints: [
@@ -160,7 +162,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
     ],
     officialDocLinks: [
       { title: 'Google Cloud: What is Artificial Intelligence?', url: 'https://cloud.google.com/learn/what-is-artificial-intelligence' },
-      { title: 'Vertex AI Generative AI Overview', url: 'https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview' },
+      { title: 'Vertex AI (Gemini Enterprise Agent Platform) Generative AI Overview', url: 'https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview' },
       { title: 'Course 1 Slide Deck (Google Drive PDF)', url: 'https://drive.google.com/file/d/1vL_Aw9vHjL5axdcr3DZ5M8DhTtNkNaJn/view?usp=sharing' },
     ],
   },
@@ -200,7 +202,15 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           },
           {
             term: 'The 5 Stages of the ML Lifecycle on Google Cloud',
-            explanation: '1. Ingestion: Loading raw data via Cloud Storage or BigQuery.\n2. Preparation: Cleaning, labeling, and feature engineering via Dataprep or Vertex AI Feature Store.\n3. Training: Running distributed model training using Cloud TPUs or GPUs.\n4. Deployment: Hosting models on scalable serverless endpoints via Vertex AI Endpoints.\n5. Management: Continuous monitoring for data drift, latency, and throughput degradation.',
+            explanation: 'The end-to-end machine learning workflow consists of 5 sequential stages:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Ingestion: Loading raw data via Cloud Storage or BigQuery.',
+              'Preparation: Cleaning, labeling, and feature engineering via Dataprep or Vertex AI (Gemini Enterprise Agent Platform) Feature Store.',
+              'Training: Running distributed model training using Cloud TPUs or GPUs.',
+              'Deployment: Hosting models on scalable serverless endpoints via Vertex AI (Gemini Enterprise Agent Platform) Endpoints.',
+              'Management: Continuous monitoring for data drift, latency, and throughput degradation.',
+            ],
           },
         ],
       },
@@ -233,7 +243,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           {
             term: 'Tokens & Token Economics',
             explanation: 'The fundamental atomic units of natural language processed by language models. A token can be a single word, part of a word, or punctuation symbol (approximately 1 token ≈ 4 characters or 0.75 English words).',
-            exampleOrDetail: 'Vertex AI API consumption and compute costs are calculated based on input and output token counts.',
+            exampleOrDetail: 'Vertex AI (Gemini Enterprise Agent Platform) API consumption and compute costs are calculated based on input and output token counts.',
           },
           {
             term: 'Context Window Size',
@@ -262,7 +272,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           {
             term: 'Data Drift vs Concept Drift',
             explanation: 'Data Drift: Statistical distribution of inputs changes over time. Concept Drift: The underlying relationship between input data and expected target output shifts.',
-            exampleOrDetail: 'Monitored continuously using Vertex AI Model Monitoring with automated alerting.',
+            exampleOrDetail: 'Monitored continuously using Vertex AI (Gemini Enterprise Agent Platform) Model Monitoring with automated alerting.',
           },
         ],
       },
@@ -289,7 +299,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
       'Organizations must maintain continuous legal review covering privacy laws, non-discrimination, and model licensing.',
     ],
     officialDocLinks: [
-      { title: 'Vertex AI Generative AI Documentation', url: 'https://cloud.google.com/vertex-ai/generative-ai/docs' },
+      { title: 'Vertex AI (Gemini Enterprise Agent Platform) Generative AI Documentation', url: 'https://cloud.google.com/vertex-ai/generative-ai/docs' },
       { title: 'Course 2 Slide Deck (Google Drive PDF)', url: 'https://drive.google.com/file/d/1osba4LC4PWbHEYA9Q9-K_lnTh3kn3GHH/view?usp=sharing' },
     ],
   },
@@ -307,7 +317,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
     audioEmbedUrl: 'https://drive.google.com/file/d/1piDC9brzAKYEvMuWladLpcS0Bt67D9GI/preview',
     slideDeckUrl: 'https://drive.google.com/file/d/1CDjtzSPvnYKw8kC3b8LF4839IjKYfPae/view?usp=sharing',
     moduleOverview:
-      'Navigates Google Cloud\'s complete enterprise AI portfolio: AI Hypercomputer hardware (Cloud TPUs & NVIDIA GPUs), the Model Garden catalog (Gemini, Gemma, Imagen 3, Veo, open-weight and partner models), Google AI Studio vs Vertex AI Studio, the 3 discrete stages of RAG, sampling parameters, and cost optimization factors.',
+      'Navigates Google Cloud\'s complete enterprise AI portfolio: AI Hypercomputer hardware (Cloud TPUs & NVIDIA GPUs), the Model Garden catalog (Gemini, Gemma, Imagen 3, Veo, open-weight and partner models), Google AI Studio vs Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform), the 3 discrete stages of RAG, sampling parameters, and cost optimization factors.',
     subtopics: [
       {
         subtopicTitle: '1. AI-Optimized Infrastructure: TPUs & GPUs',
@@ -328,12 +338,17 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
         ],
       },
       {
-        subtopicTitle: '2. Google\'s Model Families & Vertex AI Model Garden',
+        subtopicTitle: '2. Google\'s Model Families & Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden)',
         points: [
           {
             term: 'Gemini Family (Proprietary / Managed API)',
-            explanation: 'Google\'s flagship multimodal models trained natively on text, code, images, audio, and video simultaneously.\n• Gemini Flash: Ultra-fast, cost-effective for high-frequency production tasks.\n• Gemini Pro: Designed for complex reasoning, math, and coding.\n• Gemini Nano: Lightweight model designed for edge devices and Android.',
-            exampleOrDetail: 'Important: Gemini models are accessed via API on Vertex AI. Model weights are never downloadable.',
+            explanation: 'Google\'s flagship multimodal models trained natively on text, code, images, audio, and video simultaneously:',
+            subPoints: [
+              'Gemini Flash: Ultra-fast, cost-effective for high-frequency production tasks.',
+              'Gemini Pro: Designed for complex reasoning, math, and coding.',
+              'Gemini Nano: Lightweight model designed for edge devices and Android.',
+            ],
+            exampleOrDetail: 'Important: Gemini models are accessed via API on Vertex AI (Gemini Enterprise Agent Platform). Model weights are never downloadable.',
           },
           {
             term: 'Gemma Family (Open-Weights)',
@@ -345,13 +360,19 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
             explanation: 'Imagen 3: State-of-the-art text-to-image foundation model generating photorealistic visuals with SynthID digital watermarking. Veo: Generative video model creating 1080p cinematic video clips with precise temporal consistency.',
           },
           {
-            term: 'Vertex AI Model Garden (150+ Models)',
-            explanation: 'Curated hub featuring: 1) Google First-Party (Gemini, Imagen, Veo), 2) Open-Weight Models (Gemma, Llama 3, Mistral), and 3) Partner Models (Anthropic Claude, AI21 Labs). Allows deploying open models with one click as managed serverless endpoints.',
+            term: 'Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) (150+ Models)',
+            explanation: 'Curated hub allowing teams to deploy open models with one click as managed serverless endpoints, featuring:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Google First-Party: Gemini, Imagen, and Veo.',
+              'Open-Weight Models: Gemma, Llama 3, and Mistral.',
+              'Partner Models: Anthropic Claude and AI21 Labs.',
+            ],
           },
         ],
       },
       {
-        subtopicTitle: '3. Development Platforms: Vertex AI Studio vs Google AI Studio',
+        subtopicTitle: '3. Development Platforms: Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) vs Google AI Studio',
         points: [
           {
             term: 'Google AI Studio',
@@ -359,12 +380,12 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
             exampleOrDetail: 'Best For: Fast idea validation, zero-friction prompt testing, and quick code prototyping.',
           },
           {
-            term: 'Vertex AI Studio',
+            term: 'Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)',
             explanation: 'Google Cloud\'s enterprise development console for generative AI. Fully integrated with GCP project governance, IAM permissions, private VPC endpoints, enterprise billing, and SLAs.',
             exampleOrDetail: 'Best For: Production deployment, enterprise compliance, fine-tuning, system instruction management, and multi-team collaboration.',
           },
         ],
-        practicalTakeaway: 'Exam Rule: Prototyping with an API key = Google AI Studio; Enterprise production with IAM, VPC, and SLAs = Vertex AI Studio.',
+        practicalTakeaway: 'Exam Rule: Prototyping with an API key = Google AI Studio; Enterprise production with IAM, VPC, and SLAs = Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform).',
       },
       {
         subtopicTitle: '4. The 3 Discrete Stages of RAG (Retrieval-Augmented Generation)',
@@ -392,7 +413,12 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
         points: [
           {
             term: 'Temperature (0.0 to 2.0)',
-            explanation: 'Controls the randomness of the model\'s next-token selection:\n• Low Temperature (0.0 - 0.2): Probability distribution is sharpened. Model chooses the highest-probability tokens. Ideal for code generation, mathematical analysis, and factual extraction.\n• Moderate Temperature (0.5 - 0.7): Balanced creativity and coherence for customer service and general summarization.\n• High Temperature (0.8 - 1.5+): Flattens probability distribution, introducing rare token choices. Ideal for creative brainstorming and advertising hooks.',
+            explanation: 'Controls the randomness of the model\'s next-token selection:',
+            subPoints: [
+              'Low Temperature (0.0 - 0.2): Probability distribution is sharpened. Model chooses the highest-probability tokens. Ideal for code generation, mathematical analysis, and factual extraction.',
+              'Moderate Temperature (0.5 - 0.7): Balanced creativity and coherence for customer service and general summarization.',
+              'High Temperature (0.8 - 1.5+): Flattens probability distribution, introducing rare token choices. Ideal for creative brainstorming and advertising hooks.',
+            ],
           },
           {
             term: 'Top-P (Nucleus Sampling)',
@@ -409,7 +435,14 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
         points: [
           {
             term: 'Customization Decision Tree',
-            explanation: '1. Prompt Engineering: Lowest cost, zero infrastructure. 2. Grounding / RAG: Best for dynamic private company knowledge. 3. Fine-Tuning (PEFT/LoRA): Best for teaching specialized domain style, tone, or niche code syntax. 4. Pre-training from Scratch: Highest cost/risk, reserved for novel scientific domains.',
+            explanation: 'Choose the lowest-cost customization approach that meets your accuracy and domain requirements:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Prompt Engineering: Lowest cost, zero infrastructure.',
+              'Grounding / RAG: Best for dynamic private company knowledge.',
+              'Fine-Tuning (PEFT/LoRA): Best for teaching specialized domain style, tone, or niche code syntax.',
+              'Pre-training from Scratch: Highest cost/risk, reserved for novel scientific domains.',
+            ],
           },
           {
             term: 'Cost Drivers in Gen AI Solutions',
@@ -417,7 +450,7 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
             exampleOrDetail: 'Exam Question: Which factor increases the cost of using a model? Larger context window / higher token volumes.',
           },
           {
-            term: 'Vertex AI Context Caching',
+            term: 'Vertex AI (Gemini Enterprise Agent Platform) Context Caching',
             explanation: 'Pre-computes and caches frequently queried context blocks (long manuals, legal repos) in memory, slashing input token billing by up to 75% and reducing latency.',
           },
         ],
@@ -427,11 +460,11 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
       'Cloud TPUs are Google ASICs; NVIDIA GPUs are industry GPUs for existing CUDA code.',
       'Gemini = Managed API (closed weights); Gemma = Open-weights (self-hostable).',
       'The 3 Stages of RAG: 1. Retrieval (fetching docs), 2. Augmentation (adding context to query), 3. Generation (creating response).',
-      'Google AI Studio = Fast developer web prototyping; Vertex AI Studio = Enterprise production with IAM.',
-      'Larger context windows increase model costs; Vertex AI Context Caching reduces costs by up to 75%.',
+      'Google AI Studio = Fast developer web prototyping; Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) = Enterprise production with IAM.',
+      'Larger context windows increase model costs; Vertex AI (Gemini Enterprise Agent Platform) Context Caching reduces costs by up to 75%.',
     ],
     officialDocLinks: [
-      { title: 'Vertex AI Model Garden', url: 'https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform' },
+      { title: 'Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden)', url: 'https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform' },
       { title: 'Google Cloud AI Hypercomputer', url: 'https://cloud.google.com/solutions/ai-hypercomputer' },
       { title: 'Course 3 Slide Deck (Google Drive PDF)', url: 'https://drive.google.com/file/d/1CDjtzSPvnYKw8kC3b8LF4839IjKYfPae/view?usp=sharing' },
     ],
@@ -579,7 +612,14 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           },
           {
             term: 'The Agent Reasoning Loop',
-            explanation: 'An iterative cognitive cycle: 1) Observe (perceive user input and environmental state), 2) Reason (evaluate goals, determine next step or sub-goal), 3) Act (execute tool, call API, or query database), 4) Evaluate (inspect tool results and refine).',
+            explanation: 'An iterative cognitive cycle that enables agents to solve multi-step tasks:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Observe: Perceive user input and environmental state.',
+              'Reason: Evaluate goals and determine the next step or sub-goal.',
+              'Act: Execute a tool, call an API, or query a database.',
+              'Evaluate: Inspect tool results and refine the plan.',
+            ],
             exampleOrDetail: 'Exam Question: The reasoning loop guides the agent through an iterative process of observation, internal reasoning, and decision-making to solve complex tasks.',
           },
         ],
@@ -652,7 +692,16 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
           },
           {
             term: 'The 6 SAIF Core Pillars',
-            explanation: '1. Expand strong security foundations to the AI ecosystem.\n2. Extend detection and response to bring AI into the threat universe.\n3. Automate defenses to keep pace with threats.\n4. Harmonize platform-level controls for consistent protection.\n5. Adapt controls to adjust mitigations and feedback loops.\n6. Contextualize AI system risks in business processes.',
+            explanation: 'Google\'s Secure AI Framework is built on 6 core pillars:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Expand strong security foundations to the AI ecosystem.',
+              'Extend detection and response to bring AI into the threat universe.',
+              'Automate defenses to keep pace with threats.',
+              'Harmonize platform-level controls for consistent protection.',
+              'Adapt controls to adjust mitigations and feedback loops.',
+              'Contextualize AI system risks in business processes.',
+            ],
           },
           {
             term: 'Securing the Training Phase',
@@ -665,16 +714,38 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
         points: [
           {
             term: 'Google\'s 7 AI Principles',
-            explanation: '1) Socially beneficial, 2) Avoid unfair bias, 3) Built & tested for safety, 4) Accountable to people, 5) Privacy design, 6) Scientific excellence, 7) Accord with principles.',
+            explanation: 'Google evaluates all AI applications against 7 foundational principles:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Be socially beneficial.',
+              'Avoid creating or reinforcing unfair bias.',
+              'Be built and tested for safety.',
+              'Be accountable to people.',
+              'Incorporate privacy design principles.',
+              'Uphold high standards of scientific excellence.',
+              'Be made available for uses that accord with these principles.',
+            ],
           },
           {
             term: 'Google\'s 4 Explicitly Prohibited AI Applications',
-            explanation: 'Google strictly prohibits designing or deploying AI in:\n1. Weapons or technologies whose principal purpose is to cause bodily injury.\n2. Technologies that cause or are likely to cause overall harm.\n3. Technologies that gather information for surveillance violating internationally accepted norms.\n4. Technologies whose purpose contravenes international law and human rights.',
+            explanation: 'Google strictly prohibits designing or deploying AI in:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Weapons or technologies whose principal purpose is to cause bodily injury.',
+              'Technologies that cause or are likely to cause overall harm.',
+              'Technologies that gather information for surveillance violating internationally accepted norms.',
+              'Technologies whose purpose contravenes international law and human rights.',
+            ],
             exampleOrDetail: 'Important Exam Fact: Google Cloud will never build or license autonomous weapons systems or unlawful surveillance tools.',
           },
           {
             term: 'Privacy Engineering: Data Anonymization vs Pseudonymization',
-            explanation: '• Data Anonymization: Irreversibly alters or removes personal identifiers so individuals can never be re-identified, even with auxiliary data.\n• Data Pseudonymization: Replaces direct identifiers with artificial pseudonyms/tokens. Individuals can only be re-identified by authorized personnel with separate, securely stored decryption keys.\n• Sensitive Data Protection (Cloud DLP): Automated Google Cloud service for discovering, classifying, masking, and tokenizing PII/PHI in training sets and user prompts.',
+            explanation: 'Key privacy-preserving techniques and tools in Google Cloud:',
+            subPoints: [
+              'Data Anonymization: Irreversibly alters or removes personal identifiers so individuals can never be re-identified, even with auxiliary data.',
+              'Data Pseudonymization: Replaces direct identifiers with artificial pseudonyms/tokens. Individuals can only be re-identified by authorized personnel with separate, securely stored decryption keys.',
+              'Sensitive Data Protection (Cloud DLP): Automated Google Cloud service for discovering, classifying, masking, and tokenizing PII/PHI in training sets and user prompts.',
+            ],
           },
         ],
       },
@@ -683,7 +754,13 @@ export const COMPREHENSIVE_STUDY_MODULES: ComprehensiveModule[] = [
         points: [
           {
             term: 'The 3-Step Impact Framework',
-            explanation: '1. Define key metrics (e.g. deflection rate, customer satisfaction, developer velocity).\n2. Collect and analyze data against baselines.\n3. Iterate and continuously improve models and prompt instructions.',
+            explanation: 'A structured cycle for measuring and improving Gen AI business value:',
+            subPointsOrdered: true,
+            subPoints: [
+              'Define key metrics (e.g. deflection rate, customer satisfaction, developer velocity).',
+              'Collect and analyze data against baselines.',
+              'Iterate and continuously improve models and prompt instructions.',
+            ],
           },
           {
             term: 'Prioritization Matrix (Value vs Feasibility)',

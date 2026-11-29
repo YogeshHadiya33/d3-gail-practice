@@ -204,7 +204,7 @@ export const EXAM_SECTIONS = [
           },
           {
             question: "How can enterprise architects best mitigate the limitation of model hallucinations?",
-            answer: "Architects mitigate hallucinations by grounding model responses using Vertex AI Search / RAG with authoritative enterprise documents, setting low temperature sampling (0.0 - 0.2), enabling Google Search grounding for real-time validation, and utilizing automated evaluation pipelines.",
+            answer: "Architects mitigate hallucinations by grounding model responses using Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) / RAG with authoritative enterprise documents, setting low temperature sampling (0.0 - 0.2), enabling Google Search grounding for real-time validation, and utilizing automated evaluation pipelines.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview"
           }
         ],
@@ -242,8 +242,8 @@ export const EXAM_SECTIONS = [
         title: "Overview",
         studyQA: [
           {
-            question: "What is Model Garden in Vertex AI?",
-            answer: "Model Garden is a curated collection of Google and third-party AI models available in Vertex AI, allowing users to discover, evaluate, and deploy models for various use cases without building from scratch.",
+            question: "What is Model Garden in Vertex AI (Gemini Enterprise Agent Platform)?",
+            answer: "Model Garden is a curated collection of Google and third-party AI models available in Vertex AI (Gemini Enterprise Agent Platform), allowing users to discover, evaluate, and deploy models for various use cases without building from scratch.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform"
           },
           {
@@ -278,8 +278,8 @@ export const EXAM_SECTIONS = [
         title: "Models",
         studyQA: [
           {
-            question: "What is Model Garden in Vertex AI?",
-            answer: "Model Garden is a curated collection of Google and third-party AI models available in Vertex AI, allowing users to discover, evaluate, and deploy models for various use cases without building from scratch.",
+            question: "What is Model Garden in Vertex AI (Gemini Enterprise Agent Platform)?",
+            answer: "Model Garden is a curated collection of Google and third-party AI models available in Vertex AI (Gemini Enterprise Agent Platform), allowing users to discover, evaluate, and deploy models for various use cases without building from scratch.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform"
           },
           {
@@ -422,20 +422,20 @@ export const EXAM_SECTIONS = [
                         },
                         {
                           id: "vertex-ai-studio",
-                          title: "Vertex AI Studio",
+                          title: "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)",
                           studyQA: [
                             {
-                              question: "What is the purpose of Chat mode in Vertex AI Studio?",
-                              answer: "Chat mode in Vertex AI Studio allows users to interact with generative models conversationally, test prompts, and prototype chat-based applications.",
+                              question: "What is the purpose of Chat mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)?",
+                              answer: "Chat mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) allows users to interact with generative models conversationally, test prompts, and prototype chat-based applications.",
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal"
                             },
                             {
-                              question: "What is the Image section of Vertex AI Studio used for?",
+                              question: "What is the Image section of Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) used for?",
                               answer: "The Image section is used to generate, edit, and experiment with images using GenAI models, supporting creative and design workflows.",
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/image/overview"
                             },
                             {
-                              question: "What is the role of the Video section in Vertex AI Studio?",
+                              question: "What is the role of the Video section in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)?",
                               answer: "The Video section enables users to generate and manipulate video content using GenAI, supporting tasks like video creation and editing.",
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/video/overview"
                             },
@@ -450,16 +450,16 @@ export const EXAM_SECTIONS = [
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/overview"
                             },
                             {
-                              question: "What does Live mode enable in Vertex AI Studio?",
+                              question: "What does Live mode enable in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)?",
                               answer: "Live mode enables real-time interaction and testing of GenAI models, supporting rapid prototyping and deployment of live applications.",
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal"
                             }
                           ],
                           concepts: [],
-                          examFocus: "Know the capabilities of each section in Vertex AI Studio. Exam tests ability to select the right tool for prototyping and content creation.",
+                          examFocus: "Know the capabilities of each section in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform). Exam tests ability to select the right tool for prototyping and content creation.",
                           traps: [],
                           officialDocs: [
-                            { title: "Vertex AI Studio", url: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal" }
+                            { title: "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)", url: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal" }
                           ]
                         },
                         {
@@ -468,7 +468,7 @@ export const EXAM_SECTIONS = [
                           studyQA: [
                             {
                               question: "What is the Agent Garden?",
-                              answer: "Agent Garden is a collection of pre-built and community-contributed agents in Vertex AI Agent Builder, allowing users to discover, test, and deploy agents for various use cases.",
+                              answer: "Agent Garden is a collection of pre-built and community-contributed agents in Vertex AI (Gemini Enterprise Agent Platform) Agent Builder, allowing users to discover, test, and deploy agents for various use cases.",
                               officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/agent-builder/overview"
                             },
                             {
@@ -521,8 +521,8 @@ export const EXAM_SECTIONS = [
                         officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview"
                       },
                       {
-                        question: "What is Vertex AI Search and what is it used for?",
-                        answer: "Vertex AI Search is a Google Cloud service that enables enterprise search across structured and unstructured data, supporting use cases like knowledge management, customer support, and grounding GenAI responses in enterprise data.",
+                        question: "What is Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) and what is it used for?",
+                        answer: "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) is a Google Cloud service that enables enterprise search across structured and unstructured data, supporting use cases like knowledge management, customer support, and grounding GenAI responses in enterprise data.",
                         officialSource: "https://cloud.google.com/vertex-ai/docs/search/overview"
                       },
                       {
@@ -536,17 +536,17 @@ export const EXAM_SECTIONS = [
                         officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview"
                       },
                       {
-                        question: "How does Vertex AI Search support enterprise grounding?",
-                        answer: "Vertex AI Search enables enterprise grounding by integrating with internal data sources, allowing GenAI models to cite and use company-specific knowledge for more accurate and relevant responses.",
+                        question: "How does Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) support enterprise grounding?",
+                        answer: "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables enterprise grounding by integrating with internal data sources, allowing GenAI models to cite and use company-specific knowledge for more accurate and relevant responses.",
                         officialSource: "https://cloud.google.com/vertex-ai/docs/search/overview"
                       }
                     ],
                     concepts: [],
-                    examFocus: "Know when to use RAG, grounding, and Vertex AI Search. Exam tests ability to select the right approach for data freshness and reliability.",
+                    examFocus: "Know when to use RAG, grounding, and Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform). Exam tests ability to select the right approach for data freshness and reliability.",
                     traps: [],
                     officialDocs: [
                       { title: "Grounding overview", url: "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview" },
-                      { title: "Vertex AI Search overview", url: "https://cloud.google.com/vertex-ai/docs/search/overview" }
+                      { title: "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) overview", url: "https://cloud.google.com/vertex-ai/docs/search/overview" }
                     ]
                   },
             {
@@ -579,7 +579,7 @@ export const EXAM_SECTIONS = [
               traps: [],
               officialDocs: [
                 { title: "TPU documentation", url: "https://cloud.google.com/tpu/docs/tpus" },
-                { title: "Vertex AI ML use cases", url: "https://cloud.google.com/vertex-ai/docs/general/ml-use-cases" }
+                { title: "Vertex AI (Gemini Enterprise Agent Platform) ML use cases", url: "https://cloud.google.com/vertex-ai/docs/general/ml-use-cases" }
               ]
             },
             {
@@ -622,66 +622,66 @@ export const EXAM_SECTIONS = [
             },
       {
         id: "vertex-ai-overview",
-        title: "Vertex AI Platform",
+        title: "Vertex AI Platform (Gemini Enterprise Agent Platform)",
         studyQA: [
           {
-            question: "What is Vertex AI and what core services does it offer for Generative AI?",
-            answer: "Vertex AI is Google Cloud's enterprise machine learning platform that unifies the end-to-end GenAI lifecycle. Core services include Model Garden (access to 150+ Google, open-source, and third-party models), Vertex AI Studio (prompt prototyping and testing), Vertex AI Search & Conversation / Agent Builder, and ML Pipelines for production operationalization.",
+            question: "What is Vertex AI (Gemini Enterprise Agent Platform) and what core services does it offer for Generative AI?",
+            answer: "Vertex AI (Gemini Enterprise Agent Platform) is Google Cloud's enterprise machine learning platform that unifies the end-to-end GenAI lifecycle. Core services include Model Garden (access to 150+ Google, open-source, and third-party models), Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) (prompt prototyping and testing), Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) & Conversation / Agent Builder, and ML Pipelines for production operationalization.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform"
           },
           {
             question: "What is Model Garden and how does it benefit enterprise architects?",
-            answer: "Model Garden is a managed model repository in Vertex AI where organizations can discover, test, customize, and deploy foundation models (Gemini, Imagen, Codey, Gemma, Claude, Llama, and partner models) with turnkey enterprise security, IAM controls, and one-click endpoints.",
+            answer: "Model Garden is a managed model repository in Vertex AI (Gemini Enterprise Agent Platform) where organizations can discover, test, customize, and deploy foundation models (Gemini, Imagen, Codey, Gemma, Claude, Llama, and partner models) with turnkey enterprise security, IAM controls, and one-click endpoints.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform"
           }
         ],
         concepts: [
           "Unified ML platform for GenAI",
           "Model Garden: Access to models",
-          "Vertex AI Studio: Prototyping interface",
-          "Vertex AI Search and Conversation",
+          "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform): Prototyping interface",
+          "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) and Conversation",
           "Agent Builder capabilities",
-          "Vertex AI Pipelines for workflow automation",
+          "Vertex AI (Gemini Enterprise Agent Platform) Pipelines for workflow automation",
           "Feature Store for ML feature management",
           "Model Registry for versioning",
         ],
         examFocus:
           "Know the purpose of each component. Exam tests product selection based on requirements, not feature memorization.",
         traps: [
-          "Confusing Vertex AI Studio with Google AI Studio",
+          "Confusing Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) with Google AI Studio",
           "Not knowing when to use Model Garden vs direct API",
           "Mixing up Agent Builder vs custom agent development",
         ],
         officialDocs: [
           {
-            title: "Vertex AI overview",
+            title: "Vertex AI (Gemini Enterprise Agent Platform) overview",
             url: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform",
           },
         ],
       },
       {
         id: "vertex-vs-google-ai-studio",
-        title: "Vertex AI Studio vs Google AI Studio",
+        title: "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) vs Google AI Studio",
         studyQA: [
           {
-            question: "What are the primary differences between Vertex AI Studio and Google AI Studio?",
-            answer: "Google AI Studio is a fast, web-based prototyping environment for individual developers using simple API keys, outside Google Cloud project boundaries. Vertex AI Studio is enterprise-ready within Google Cloud, featuring IAM role-based security, VPC Service Controls, Customer-Managed Encryption Keys (CMEK), enterprise SLAs, and a contractual guarantee that customer data is never used to train base models.",
+            question: "What are the primary differences between Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) and Google AI Studio?",
+            answer: "Google AI Studio is a fast, web-based prototyping environment for individual developers using simple API keys, outside Google Cloud project boundaries. Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) is enterprise-ready within Google Cloud, featuring IAM role-based security, VPC Service Controls, Customer-Managed Encryption Keys (CMEK), enterprise SLAs, and a contractual guarantee that customer data is never used to train base models.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal"
           },
           {
-            question: "When must an organization migrate from Google AI Studio to Vertex AI?",
-            answer: "Migration to Vertex AI is required as soon as the project moves to production, processes customer PII, requires private VPC networking, needs enterprise compliance (HIPAA, SOC2, FedRAMP), or requires team-based IAM access controls.",
+            question: "When must an organization migrate from Google AI Studio to Vertex AI (Gemini Enterprise Agent Platform)?",
+            answer: "Migration to Vertex AI (Gemini Enterprise Agent Platform) is required as soon as the project moves to production, processes customer PII, requires private VPC networking, needs enterprise compliance (HIPAA, SOC2, FedRAMP), or requires team-based IAM access controls.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal"
           }
         ],
         concepts: [
-          "Vertex AI Studio: Enterprise, in GCP, production-ready",
+          "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform): Enterprise, in GCP, production-ready",
           "Google AI Studio: Consumer-focused, quick prototyping",
           "API key differences and security implications",
           "When to migrate from Google AI Studio to Vertex",
         ],
         examFocus:
-          "Major exam topic. Enterprise scenarios = Vertex AI. Quick demos/personal projects = Google AI Studio. Security requirements always point to Vertex.",
+          "Major exam topic. Enterprise scenarios = Vertex AI (Gemini Enterprise Agent Platform). Quick demos/personal projects = Google AI Studio. Security requirements always point to Vertex.",
         traps: [
           "Assuming they are interchangeable",
           "Using Google AI Studio API keys in production",
@@ -689,7 +689,7 @@ export const EXAM_SECTIONS = [
         ],
         officialDocs: [
           {
-            title: "Vertex AI Studio",
+            title: "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)",
             url: "https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart-multimodal",
           },
           { title: "Google AI Studio", url: "https://ai.google.dev/gemini-api/docs/ai-studio-quickstart" },
@@ -700,8 +700,8 @@ export const EXAM_SECTIONS = [
         title: "Grounding and RAG",
         studyQA: [
           {
-            question: "What is Grounding in Vertex AI and how does it prevent hallucinations?",
-            answer: "Grounding anchors the model's responses in verifiable, authoritative sources of truth (such as Google Search or enterprise databases indexed by Vertex AI Search). It prevents hallucinations by providing the model with fresh reference documents during inference and generating citations linking claims to evidence.",
+            question: "What is Grounding in Vertex AI (Gemini Enterprise Agent Platform) and how does it prevent hallucinations?",
+            answer: "Grounding anchors the model's responses in verifiable, authoritative sources of truth (such as Google Search or enterprise databases indexed by Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)). It prevents hallucinations by providing the model with fresh reference documents during inference and generating citations linking claims to evidence.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview"
           },
           {
@@ -714,7 +714,7 @@ export const EXAM_SECTIONS = [
           "Grounding: Connecting responses to real data sources",
           "RAG: Retrieval-Augmented Generation pattern",
           "RAG steps: Retrieval → Augmentation → Generation",
-          "Vertex AI Search for enterprise search",
+          "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) for enterprise search",
           "Vector databases for semantic search",
           "When grounding vs fine-tuning vs RAG",
         ],
@@ -737,8 +737,8 @@ export const EXAM_SECTIONS = [
         title: "Agents and GenAI Applications",
         studyQA: [
           {
-            question: "What is Vertex AI Agent Builder and when is it preferred over raw LLM prompts?",
-            answer: "Vertex AI Agent Builder enables low-code creation of intelligent conversational and workflow agents that can execute multi-step business logic, query enterprise data via Vertex AI Search, call external APIs using OpenAPI tool extensions, and follow step-by-step playbooks. It is preferred when applications need to perform external actions rather than just generating static text.",
+            question: "What is Vertex AI (Gemini Enterprise Agent Platform) Agent Builder and when is it preferred over raw LLM prompts?",
+            answer: "Vertex AI (Gemini Enterprise Agent Platform) Agent Builder enables low-code creation of intelligent conversational and workflow agents that can execute multi-step business logic, query enterprise data via Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform), call external APIs using OpenAPI tool extensions, and follow step-by-step playbooks. It is preferred when applications need to perform external actions rather than just generating static text.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/agent-builder/overview"
           },
           {
@@ -774,8 +774,8 @@ export const EXAM_SECTIONS = [
         title: "Security and Data Protection",
         studyQA: [
           {
-            question: "What is Google Cloud's data governance guarantee for Vertex AI customer data?",
-            answer: "Google Cloud guarantees that customer prompts, generated responses, and cached context in Vertex AI are NEVER used to train Google's foundation models, are never accessible to other customers, and remain customer-owned within their defined Google Cloud tenant project.",
+            question: "What is Google Cloud's data governance guarantee for Vertex AI (Gemini Enterprise Agent Platform) customer data?",
+            answer: "Google Cloud guarantees that customer prompts, generated responses, and cached context in Vertex AI (Gemini Enterprise Agent Platform) are NEVER used to train Google's foundation models, are never accessible to other customers, and remain customer-owned within their defined Google Cloud tenant project.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/generative-ai/data-governance"
           },
           {
@@ -859,7 +859,7 @@ export const EXAM_SECTIONS = [
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/models/tune-models"
           },
           {
-            question: "What is Model Distillation in Vertex AI?",
+            question: "What is Model Distillation in Vertex AI (Gemini Enterprise Agent Platform)?",
             answer: "Distillation trains a smaller, faster 'student' model (e.g. Gemini 1.5 Flash) using probability outputs and reasoning steps generated by a larger 'teacher' model (Gemini 1.5 Pro). This preserves high reasoning quality while delivering low latency and lower cost in production.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/models/distillation-overview"
           }
@@ -887,8 +887,8 @@ export const EXAM_SECTIONS = [
         title: "Model Evaluation",
         studyQA: [
           {
-            question: "How does the Vertex AI Gen AI Evaluation Service assess response quality?",
-            answer: "Vertex AI Evaluation combines computational metrics (ROUGE, BLEU, Exact Match) with Auto-Evaluation using a powerful foundation model as an evaluator judge. It scores responses across key criteria: Groundedness/Faithfulness, Coherence, Safety, and Question Answering Quality.",
+            question: "How does the Vertex AI (Gemini Enterprise Agent Platform) Gen AI Evaluation Service assess response quality?",
+            answer: "Vertex AI (Gemini Enterprise Agent Platform) Evaluation combines computational metrics (ROUGE, BLEU, Exact Match) with Auto-Evaluation using a powerful foundation model as an evaluator judge. It scores responses across key criteria: Groundedness/Faithfulness, Coherence, Safety, and Question Answering Quality.",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluate-models"
           },
           {
@@ -1009,7 +1009,7 @@ export const EXAM_SECTIONS = [
           },
           {
             question: "How should an enterprise mitigate unfair algorithmic bias in customer-facing GenAI?",
-            answer: "Mitigate bias by evaluating models with diverse demographic datasets, tracking quantitative fairness metrics, applying safety attribute thresholds in Vertex AI Studio, and keeping human reviewers in the loop for sensitive outcomes.",
+            answer: "Mitigate bias by evaluating models with diverse demographic datasets, tracking quantitative fairness metrics, applying safety attribute thresholds in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform), and keeping human reviewers in the loop for sensitive outcomes.",
             officialSource: "https://cloud.google.com/responsible-ai"
           }
         ],
@@ -1036,8 +1036,8 @@ export const EXAM_SECTIONS = [
         title: "Cost and Performance Tradeoffs",
         studyQA: [
           {
-            question: "What factors primarily determine inference cost and latency in Vertex AI?",
-            answer: "Key factors include: 1) Token volume (prompt input tokens + generated output tokens), 2) Model size class (Gemini 1.5 Flash vs Gemini 1.5 Pro), 3) Hardware accelerator (TPUs vs GPUs), and 4) Request pattern (synchronous online calls vs asynchronous Vertex AI Batch Prediction which offers substantial cost discounts).",
+            question: "What factors primarily determine inference cost and latency in Vertex AI (Gemini Enterprise Agent Platform)?",
+            answer: "Key factors include: 1) Token volume (prompt input tokens + generated output tokens), 2) Model size class (Gemini 1.5 Flash vs Gemini 1.5 Pro), 3) Hardware accelerator (TPUs vs GPUs), and 4) Request pattern (synchronous online calls vs asynchronous Vertex AI (Gemini Enterprise Agent Platform) Batch Prediction which offers substantial cost discounts).",
             officialSource: "https://cloud.google.com/vertex-ai/generative-ai/pricing"
           },
           {
@@ -1128,8 +1128,8 @@ export const EXAM_SECTIONS = [
             officialSource: "https://cloud.google.com/vertex-ai/docs/featurestore/overview"
           },
           {
-            question: "How does Vertex AI Search process unstructured enterprise data?",
-            answer: "Vertex AI Search automatically ingests unstructured formats (PDFs, Word docs, HTML, audio, video) from Cloud Storage, extracts text via OCR, chunks content into semantic units, generates high-dimensional embeddings, and builds a vector index for semantic retrieval.",
+            question: "How does Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) process unstructured enterprise data?",
+            answer: "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) automatically ingests unstructured formats (PDFs, Word docs, HTML, audio, video) from Cloud Storage, extracts text via OCR, chunks content into semantic units, generates high-dimensional embeddings, and builds a vector index for semantic retrieval.",
             officialSource: "https://cloud.google.com/vertex-ai/docs/search/overview"
           },
           {
@@ -1152,7 +1152,7 @@ export const EXAM_SECTIONS = [
           "Assuming GenAI only works with structured data",
           "Forgetting about data privacy requirements",
         ],
-        officialDocs: [{ title: "Vertex AI Feature Store", url: "https://cloud.google.com/vertex-ai/docs/featurestore/overview" }],
+        officialDocs: [{ title: "Vertex AI (Gemini Enterprise Agent Platform) Feature Store", url: "https://cloud.google.com/vertex-ai/docs/featurestore/overview" }],
       }
     ],
   },
@@ -1179,7 +1179,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Your organization requires full control over model weights for compliance reasons and wants to host the model in their own infrastructure. Which Google AI model family should you recommend?",
     options: [
-      "Gemini Pro via Vertex AI API",
+      "Gemini Pro via Vertex AI (Gemini Enterprise Agent Platform) API",
       "Gemma open weights models",
       "PaLM 2 via Google AI Studio",
       "Gemini via Google AI Studio API",
@@ -1188,7 +1188,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     explanation:
       "Gemma models are open-weight, meaning organizations can download, host, and customize them on their own infrastructure. This provides full control required for strict compliance scenarios.",
     whyOthersWrong: [
-      "Gemini Pro via Vertex AI is API-accessed only; you cannot access or control the model weights.",
+      "Gemini Pro via Vertex AI (Gemini Enterprise Agent Platform) is API-accessed only; you cannot access or control the model weights.",
       "PaLM 2 via Google AI Studio does not provide access to model weights and is not the current recommended approach.",
       "Gemini via Google AI Studio is consumer-focused and API-only; no weight access.",
     ],
@@ -1202,18 +1202,18 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A startup wants to quickly prototype a chatbot for a demo next week. They have no Google Cloud account yet. What should they use?",
     options: [
-      "Vertex AI Studio with a new GCP project",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) with a new GCP project",
       "Google AI Studio with a Google account",
       "Deploy Gemma on Cloud Run",
-      "Use Vertex AI Agent Builder",
+      "Use Vertex AI (Gemini Enterprise Agent Platform) Agent Builder",
     ],
     correctIndex: 1,
     explanation:
       "Google AI Studio allows quick prototyping with just a Google account, no GCP setup required. Ideal for demos and rapid iteration.",
     whyOthersWrong: [
-      "Vertex AI Studio requires GCP account setup, billing configuration, and more time than available.",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) requires GCP account setup, billing configuration, and more time than available.",
       "Deploying Gemma requires infrastructure setup, far too complex for a quick demo.",
-      "Agent Builder requires Vertex AI access and GCP project, overkill for a simple prototype.",
+      "Agent Builder requires Vertex AI (Gemini Enterprise Agent Platform) access and GCP project, overkill for a simple prototype.",
     ],
     officialDoc: "https://ai.google.dev/gemini-api/docs/ai-studio-quickstart",
     difficulty: "easy",
@@ -1292,16 +1292,16 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "grounding-rag",
     question:
-      "You want responses to include citations from your company knowledge base. Which Vertex AI feature directly supports this?",
+      "You want responses to include citations from your company knowledge base. Which Vertex AI (Gemini Enterprise Agent Platform) feature directly supports this?",
     options: [
       "Model fine-tuning with knowledge base data",
-      "Grounding with Vertex AI Search",
+      "Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
       "Increasing context window size",
       "Using system instructions only",
     ],
     correctIndex: 1,
     explanation:
-      "Grounding with Vertex AI Search connects model responses to your enterprise data and provides citations. Purpose-built for this use case.",
+      "Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) connects model responses to your enterprise data and provides citations. Purpose-built for this use case.",
     whyOthersWrong: [
       "Fine-tuning embeds knowledge but does not provide live citations or ensure current data.",
       "Larger context can hold more data but does not provide citation mechanisms.",
@@ -1406,20 +1406,20 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "vertex-ai-overview",
     question:
-      "Which Vertex AI feature allows you to browse and access a variety of AI models including third-party models?",
+      "Which Vertex AI (Gemini Enterprise Agent Platform) feature allows you to browse and access a variety of AI models including third-party models?",
     options: [
-      "Vertex AI Studio",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)",
       "Model Garden",
       "Agent Builder",
-      "Vertex AI Pipelines"
+      "Vertex AI (Gemini Enterprise Agent Platform) Pipelines"
     ],
     correctIndex: 1,
     explanation:
-      "Model Garden is the Vertex AI feature that provides access to a curated collection of AI models, including Google models and third-party models.",
+      "Model Garden is the Vertex AI (Gemini Enterprise Agent Platform) feature that provides access to a curated collection of AI models, including Google models and third-party models.",
     whyOthersWrong: [
-      "Vertex AI Studio is for prototyping and testing, not for browsing model catalogs.",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) is for prototyping and testing, not for browsing model catalogs.",
       "Agent Builder is for creating conversational AI agents, not model discovery.",
-      "Vertex AI Pipelines is for ML workflow automation, not model browsing.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Pipelines is for ML workflow automation, not model browsing.",
     ],
     officialDoc: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform",
     difficulty: "easy",
@@ -1590,20 +1590,20 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "vertex-ai-overview",
     question:
-      "Which Vertex AI tool helps automate and manage ML workflows?",
+      "Which Vertex AI (Gemini Enterprise Agent Platform) tool helps automate and manage ML workflows?",
     options: [
       "Model Garden",
       "Agent Builder",
-      "Vertex AI Pipelines",
-      "Vertex AI Studio"
+      "Vertex AI (Gemini Enterprise Agent Platform) Pipelines",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)"
     ],
     correctIndex: 2,
     explanation:
-      "Vertex AI Pipelines allows you to orchestrate and automate ML workflows, making it easier to build, deploy, and manage ML systems.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Pipelines allows you to orchestrate and automate ML workflows, making it easier to build, deploy, and manage ML systems.",
     whyOthersWrong: [
       "Model Garden is for model discovery and access, not workflow automation.",
       "Agent Builder is for conversational AI, not ML pipeline orchestration.",
-      "Vertex AI Studio is for prototyping, not workflow automation.",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) is for prototyping, not workflow automation.",
     ],
     officialDoc: "https://cloud.google.com/vertex-ai/docs/pipelines/introduction",
     difficulty: "easy",
@@ -1664,7 +1664,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Large-scale enterprise deployments",
       "Edge deployment on devices like smartphones",
       "Training new models from scratch",
-      "Replacing Vertex AI in the cloud"
+      "Replacing Vertex AI (Gemini Enterprise Agent Platform) in the cloud"
     ],
     correctIndex: 1,
     explanation:
@@ -1774,7 +1774,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "vertex-ai-overview",
     question:
-      "What is Vertex AI Feature Store used for?",
+      "What is Vertex AI (Gemini Enterprise Agent Platform) Feature Store used for?",
     options: [
       "Storing model weights and parameters",
       "Managing and serving ML features consistently across training and serving",
@@ -1783,7 +1783,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Vertex AI Feature Store is used to manage, share, and serve ML features consistently, ensuring that the same feature transformations are applied during both training and inference.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Feature Store is used to manage, share, and serve ML features consistently, ensuring that the same feature transformations are applied during both training and inference.",
     whyOthersWrong: [
       "Model weights are stored in Model Registry, not Feature Store.",
       "It's for ML features, not web application hosting.",
@@ -2008,7 +2008,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "NotebookLM",
       "Gemini app",
-      "Vertex AI Search",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
       "Google Workspace with Gemini"
     ],
     correctIndex: 0,
@@ -2016,7 +2016,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "NotebookLM is specifically designed for analyzing multiple documents, finding connections, and organizing insights. It grounds AI responses in your uploaded documents for research and summarization.",
     whyOthersWrong: [
       "Gemini app is for general queries, not deep document analysis.",
-      "Vertex AI Search is for enterprise search, not document analysis.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) is for enterprise search, not document analysis.",
       "Google Workspace with Gemini helps with productivity but isn't specialized for multi-document research.",
     ],
     officialDoc: "https://notebooklm.google/",
@@ -2031,12 +2031,12 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Google Workspace with Gemini",
       "Gemini Enterprise",
-      "Vertex AI Search",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
       "Conversational Agents"
     ],
     correctIndex: 2,
     explanation:
-      "Vertex AI Search provides enterprise search capabilities that can connect to multiple internal data sources and provide unified search with AI-powered understanding across all systems.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) provides enterprise search capabilities that can connect to multiple internal data sources and provide unified search with AI-powered understanding across all systems.",
     whyOthersWrong: [
       "Google Workspace with Gemini is for productivity tools, not enterprise data search.",
       "Gemini Enterprise is for employee productivity, not cross-system data search.",
@@ -2053,13 +2053,13 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A tech company has separate teams using different tools for their machine learning projects, causing duplicated work and scaling issues. They need a central platform to manage all their AI development, deployment, and monitoring efficiently. Which Google Cloud offering should they use?",
     options: [
       "Cloud Functions",
-      "Vertex AI",
+      "Vertex AI (Gemini Enterprise Agent Platform)",
       "Gemini Enterprise",
       "BigQuery"
     ],
     correctIndex: 1,
     explanation:
-      "Vertex AI is Google's unified ML platform that provides centralized tools for AI development, training, deployment, and monitoring, eliminating fragmentation and duplication.",
+      "Vertex AI (Gemini Enterprise Agent Platform) is Google's unified ML platform that provides centralized tools for AI development, training, deployment, and monitoring, eliminating fragmentation and duplication.",
     whyOthersWrong: [
       "Cloud Functions is for serverless computing, not ML management.",
       "Gemini Enterprise is for end-user productivity, not ML development.",
@@ -2167,18 +2167,18 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A growing retail company with fragmented phone, email, and basic website chat support needs a unified cloud solution. They require integrated communication channels, consistent customer experiences, and scalable support that ensures security and privacy. Which Google Cloud offering should they use?",
     options: [
-      "Vertex AI Platform",
+      "Vertex AI Platform (Gemini Enterprise Agent Platform)",
       "Google Cloud Contact Center as a Service",
       "Conversational AI",
-      "Vertex AI Search"
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)"
     ],
     correctIndex: 1,
     explanation:
       "Google Cloud Contact Center as a Service (CCAI) provides an integrated solution for unifying communication channels (phone, email, chat) with AI-powered capabilities and enterprise security.",
     whyOthersWrong: [
-      "Vertex AI Platform is for ML development, not contact center operations.",
+      "Vertex AI Platform (Gemini Enterprise Agent Platform) is for ML development, not contact center operations.",
       "Conversational AI is a component, not a complete contact center solution.",
-      "Vertex AI Search is for enterprise search, not customer support operations.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) is for enterprise search, not customer support operations.",
     ],
     officialDoc: "https://cloud.google.com/solutions/contact-center",
     difficulty: "medium",
@@ -2379,7 +2379,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     ],
     correctIndex: 2,
     explanation:
-      "Google Cloud democratizes AI through accessible tools like Vertex AI Studio (low-code), pre-trained models via Model Garden, and simple APIs that don't require deep ML expertise.",
+      "Google Cloud democratizes AI through accessible tools like Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) (low-code), pre-trained models via Model Garden, and simple APIs that don't require deep ML expertise.",
     whyOthersWrong: [
       "Google Cloud's approach is inclusive, not exclusive to high spenders.",
       "Some technical input is still required; it's not fully automated.",
@@ -2533,14 +2533,14 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A biomedical lab wants to reduce the manual effort spent reviewing clinical trial documents by enabling researchers to ask natural language questions and receive summarized answers. The solution should require minimal coding. What should the team use?",
     options: [
-      "Use Vertex AI Agent Builder to create a custom AI agent.",
+      "Use Vertex AI (Gemini Enterprise Agent Platform) Agent Builder to create a custom AI agent.",
       "Use Cloud Vision API to extract images and diagrams from the research files.",
       "Use Gemini for Workspace to enable AI-powered document editing and suggestions.",
       "Use BigQuery ML to generate summaries based on word frequency patterns."
     ],
     correctIndex: 0,
     explanation:
-      "Vertex AI Agent Builder enables teams to create conversational agents that can access, understand, and summarize enterprise data—such as research papers—using natural language. It's designed for low-code development and is well-suited for R&D environments.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Agent Builder enables teams to create conversational agents that can access, understand, and summarize enterprise data—such as research papers—using natural language. It's designed for low-code development and is well-suited for R&D environments.",
     whyOthersWrong: [
       "Cloud Vision API extracts visual content, not textual summaries or answers.",
       "Gemini for Workspace enhances productivity tools like Docs and Sheets, but doesn't enable custom agent creation or document querying.",
@@ -2834,12 +2834,12 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Cloud Run",
       "Gemini in Google Sheets",
-      "Vertex AI",
+      "Vertex AI (Gemini Enterprise Agent Platform)",
       "Google Cloud Pub/Sub"
     ],
     correctIndex: 2,
     explanation:
-      "Vertex AI offers a comprehensive platform to unify the AI lifecycle—including training, tuning, deploying, and monitoring ML models. It reduces redundancy, promotes collaboration across teams, and supports both custom and foundation models with scalable MLOps capabilities.",
+      "Vertex AI (Gemini Enterprise Agent Platform) offers a comprehensive platform to unify the AI lifecycle—including training, tuning, deploying, and monitoring ML models. It reduces redundancy, promotes collaboration across teams, and supports both custom and foundation models with scalable MLOps capabilities.",
     whyOthersWrong: [
       "Cloud Run is for deploying containerized applications but does not manage the full AI/ML workflow.",
       "Gemini in Google Sheets provides assistance within spreadsheets but isn't suitable for managing enterprise AI pipelines.",
@@ -3088,11 +3088,11 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Google Cloud Vision",
       "Gemini Code Assist",
       "Gemini for Google Workspace",
-      "Vertex AI Search"
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)"
     ],
     correctIndex: 3,
     explanation:
-      "Vertex AI Search enables organizations to connect and index multiple internal data sources and use generative AI to deliver relevant, context-aware search results across systems. It improves operational efficiency by offering a central access point for structured and unstructured information.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables organizations to connect and index multiple internal data sources and use generative AI to deliver relevant, context-aware search results across systems. It improves operational efficiency by offering a central access point for structured and unstructured information.",
     whyOthersWrong: [
       "Google Cloud Vision is used for image analysis and doesn't facilitate cross-system text-based data access.",
       "Gemini Code Assist is intended for code generation and developer support, not enterprise search integration.",
@@ -3108,7 +3108,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A support administrator at a telecom provider is tasked with improving customer service operations across live chat, email, and voice channels. The company wants to modernize its contact center using AI to ensure secure, seamless, and scalable interactions across all support methods. What Google Cloud offering should they use?",
     options: [
-      "Vertex AI Platform",
+      "Vertex AI Platform (Gemini Enterprise Agent Platform)",
       "Dialogflow CX",
       "Google Cloud Contact Center as a Service",
       "BigQuery Studio"
@@ -3117,7 +3117,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     explanation:
       "Google Cloud Contact Center AI (CCAI) offers a unified solution that integrates multiple communication channels with generative AI-powered automation. It enables secure, scalable, and consistent customer support while reducing operational overhead.",
     whyOthersWrong: [
-      "Vertex AI Platform is focused on the full ML lifecycle but is not designed for contact center operations or communication integration.",
+      "Vertex AI Platform (Gemini Enterprise Agent Platform) is focused on the full ML lifecycle but is not designed for contact center operations or communication integration.",
       "Dialogflow CX powers conversational interfaces but doesn't offer full contact center capabilities like telephony integration or omnichannel support.",
       "BigQuery Studio is for data analytics and AI/ML development, not customer communication workflows.",
     ],
@@ -3175,7 +3175,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "grounding-rag",
     question:
-      "A technical team at a legal firm wants to build a generative AI assistant that answers questions by referencing their internal legal documents, trusted third-party compliance sources, and Google's knowledge base. What does Vertex AI Search enable them to do?",
+      "A technical team at a legal firm wants to build a generative AI assistant that answers questions by referencing their internal legal documents, trusted third-party compliance sources, and Google's knowledge base. What does Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enable them to do?",
     options: [
       "Generate search rankings based on law firm popularity and public sentiment.",
       "Ground LLM responses with first-party data, third-party data, and Google's knowledge graph.",
@@ -3184,11 +3184,11 @@ export const PRACTICE_QUESTIONS: Question[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Vertex AI Search enables grounding of generative AI output using enterprise documents (first-party), trusted partner sources (third-party), and Google's knowledge graph. This allows for accurate, context-aware answers using authoritative data.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables grounding of generative AI output using enterprise documents (first-party), trusted partner sources (third-party), and Google's knowledge graph. This allows for accurate, context-aware answers using authoritative data.",
     whyOthersWrong: [
-      "Vertex AI Search does not rank content by popularity or sentiment.",
-      "Indexing public legal websites is not a core function of Vertex AI Search.",
-      "Summaries generated by Vertex AI Search are grounded in configured sources, not global content trends.",
+      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) does not rank content by popularity or sentiment.",
+      "Indexing public legal websites is not a core function of Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform).",
+      "Summaries generated by Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) are grounded in configured sources, not global content trends.",
     ],
     officialDoc: "https://cloud.google.com/vertex-ai/docs/search/overview",
     difficulty: "hard",
@@ -3226,7 +3226,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Google Cloud offers services like Pub/Sub, Cloud SQL, and Cloud Storage.",
       "Document AI pipelines are ideal for real-time structured and streaming data.",
       "Gemini Advanced handles all forms of automated data intake.",
-      "Vertex AI Studio is used to collect all project data types directly."
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) is used to collect all project data types directly."
     ],
     correctIndex: 0,
     explanation:
@@ -3234,7 +3234,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     whyOthersWrong: [
       "Document AI is designed for processing documents, not ingesting live or structured data.",
       "Gemini Advanced enhances productivity but doesn't handle raw data ingestion.",
-      "Vertex AI Studio supports model exploration, not ingestion of diverse data formats.",
+      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) supports model exploration, not ingestion of diverse data formats.",
     ],
     officialDoc: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform",
     difficulty: "easy",
@@ -3345,7 +3345,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     ],
     correctIndex: 0,
     explanation:
-      "Google Cloud democratizes AI by offering platforms like Vertex AI and tools such as Model Garden, PaLM API, and Generative AI Studio. These solutions allow users—regardless of technical background—to build, test, and deploy AI-powered applications through accessible interfaces, pre-built models, and minimal coding.",
+      "Google Cloud democratizes AI by offering platforms like Vertex AI (Gemini Enterprise Agent Platform) and tools such as Model Garden, PaLM API, and Generative AI Studio. These solutions allow users—regardless of technical background—to build, test, and deploy AI-powered applications through accessible interfaces, pre-built models, and minimal coding.",
     whyOthersWrong: [
       "While advanced users can fine-tune models manually, this is not required for adopting AI through Google Cloud's democratized tooling.",
       "On-premises infrastructure does not align with Google Cloud's focus on scalable, cloud-native AI services.",
@@ -3408,16 +3408,16 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A retail chain wants to help employees and customers find inventory details and product specs faster across their website and internal systems. Which Google Cloud gen AI solution best supports this?",
     options: [
       "Gemini for Workspace",
-      "Vertex AI Translation API",
-      "Pre-built RAG with Vertex AI Search",
+      "Vertex AI (Gemini Enterprise Agent Platform) Translation API",
+      "Pre-built RAG with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
       "Cloud Vision API"
     ],
     correctIndex: 2,
     explanation:
-      "Pre-built retrieval-augmented generation (RAG) with Vertex AI Search enhances search capabilities by grounding responses in structured and unstructured business data, improving relevance for both internal and customer queries. It's ideal for dynamic product catalogs or large knowledge bases.",
+      "Pre-built retrieval-augmented generation (RAG) with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enhances search capabilities by grounding responses in structured and unstructured business data, improving relevance for both internal and customer queries. It's ideal for dynamic product catalogs or large knowledge bases.",
     whyOthersWrong: [
       "Gemini for Workspace enhances productivity tools, not search capabilities.",
-      "Vertex AI Translation API translates content but doesn't improve search relevance.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Translation API translates content but doesn't improve search relevance.",
       "Cloud Vision API analyzes images, not text or search queries.",
     ],
     officialDoc: "https://cloud.google.com/vertex-ai/docs/search/overview",
@@ -3431,7 +3431,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A publishing startup is building a gen AI tool to summarize tech blogs and news from across the web in real time. What solution should they use to ensure summaries are timely and accurate?",
     options: [
       "Gemini Advanced with Gems",
-      "Vertex AI Model Garden",
+      "Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden)",
       "Grounding with Google Search",
       "AutoML Tables"
     ],
@@ -3455,7 +3455,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Looker Studio",
       "Google Cloud Agentspace",
-      "Vertex AI Model Garden",
+      "Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden)",
       "Gemma"
     ],
     correctIndex: 1,
@@ -3463,7 +3463,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Agentspace enables organizations to build AI agents that integrate with enterprise systems and data sources, helping employees access and interact with internal information easily using natural language. This improves productivity by turning scattered knowledge into actionable insights.",
     whyOthersWrong: [
       "Looker Studio is a BI and visualization tool used to create dashboards, not AI-powered agents or conversational access to data.",
-      "Vertex AI Model Garden is a model hub for selecting, testing, and fine-tuning models but doesn't provide custom agent interaction with enterprise data.",
+      "Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) is a model hub for selecting, testing, and fine-tuning models but doesn't provide custom agent interaction with enterprise data.",
       "Gemma is a family of lightweight open models for text generation, but it does not provide orchestration or enterprise integration features like Agentspace.",
     ],
     officialDoc: "https://cloud.google.com/agentspace",
@@ -3478,7 +3478,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Gemini for Google Chat",
       "NotebookLM",
-      "Vertex AI Agent Builder",
+      "Vertex AI (Gemini Enterprise Agent Platform) Agent Builder",
       "Document AI"
     ],
     correctIndex: 1,
@@ -3486,7 +3486,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "NotebookLM is designed to help users synthesize, organize, and generate insights from large volumes of source documents. It allows analysts to upload files, ask questions about them, and automatically generate summaries and connections across documents—making it ideal for research-heavy tasks.",
     whyOthersWrong: [
       "Gemini for Google Chat enhances productivity in chat environments but lacks the document-centric research capability of NotebookLM.",
-      "Vertex AI Agent Builder is intended for building conversational agents and not primarily for research synthesis.",
+      "Vertex AI (Gemini Enterprise Agent Platform) Agent Builder is intended for building conversational agents and not primarily for research synthesis.",
       "Document AI focuses on structured document processing like form parsing and OCR, not contextual synthesis and insight generation.",
     ],
     officialDoc: "https://notebooklm.google/",
@@ -3616,12 +3616,12 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Train a large foundation model using AutoML with historical inventory logs.",
       "Use Gemini Advanced to manually check stock through chat prompts.",
-      "Use Google Cloud databases and Vertex AI for the agent to get live data.",
+      "Use Google Cloud databases and Vertex AI (Gemini Enterprise Agent Platform) for the agent to get live data.",
       "Fine-tune a custom model with JSON snapshots of inventory files."
     ],
     correctIndex: 2,
     explanation:
-      "Connecting Vertex AI agents with Google Cloud databases allows real-time access to inventory without expensive fine-tuning. This setup is cost-effective and scalable, enabling the agent to retrieve and act on live data instantly.",
+      "Connecting Vertex AI (Gemini Enterprise Agent Platform) agents with Google Cloud databases allows real-time access to inventory without expensive fine-tuning. This setup is cost-effective and scalable, enabling the agent to retrieve and act on live data instantly.",
     whyOthersWrong: [
       "AutoML training is more expensive and unnecessary when real-time data access is needed.",
       "Gemini Advanced is not designed for direct integration with cloud databases.",
@@ -3773,7 +3773,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "vertex-ai-overview",
     question:
-      "You are configuring a custom AI agent on Google Cloud Vertex AI. The agent needs to call an external shipping carrier's REST API to retrieve real-time tracking numbers and generate return labels. Which category of agent tool should you configure?",
+      "You are configuring a custom AI agent on Google Cloud Vertex AI (Gemini Enterprise Agent Platform). The agent needs to call an external shipping carrier's REST API to retrieve real-time tracking numbers and generate return labels. Which category of agent tool should you configure?",
     options: [
       "Extensions",
       "Functions",
@@ -3796,7 +3796,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     sectionId: "google-cloud-offerings",
     topicId: "vertex-ai-overview",
     question:
-      "You are developing an AI agent on Vertex AI and need to enable it to perform client-side computational calculations and trigger local transactional code routines. Which category of agent tool is engineered for defining specific actions and tasks?",
+      "You are developing an AI agent on Vertex AI (Gemini Enterprise Agent Platform) and need to enable it to perform client-side computational calculations and trigger local transactional code routines. Which category of agent tool is engineered for defining specific actions and tasks?",
     options: [
       "Extensions",
       "Functions",
@@ -3985,7 +3985,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Gems in Gemini",
       "Gemini in Security Command Center",
       "BigQuery Studio SQL Queries",
-      "Vertex AI Model Monitoring"
+      "Vertex AI (Gemini Enterprise Agent Platform) Model Monitoring"
     ],
     correctIndex: 0,
     explanation:
@@ -3993,10 +3993,171 @@ export const PRACTICE_QUESTIONS: Question[] = [
     whyOthersWrong: [
       "Security Command Center is a cloud security and threat detection platform.",
       "BigQuery Studio is designed for SQL analytics, data warehousing, and tabular data transformation.",
-      "Vertex AI Model Monitoring is an MLOps tool for detecting feature drift and prediction skew in production model endpoints."
+      "Vertex AI (Gemini Enterprise Agent Platform) Model Monitoring is an MLOps tool for detecting feature drift and prediction skew in production model endpoints."
     ],
     officialDoc: "https://support.google.com/gemini/answer/15235889",
     difficulty: "easy",
+  },
+  {
+    id: "q124",
+    sectionId: "google-cloud-offerings",
+    topicId: "agents-applications",
+    question:
+      "A multinational enterprise is modernizing operations: (1) Marketing wants to quickly draft video storyboards from text prompts, (2) Engineering needs a central hub to discover and deploy both open-weight and proprietary foundation models, and (3) Autonomous internal agents must communicate across different frameworks with partner agents. Which combination of Google Cloud capabilities fits best?",
+    options: [
+      "Google Vids for video storyboarding; Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) for model discovery; Agent-to-Agent (A2A) protocol for cross-framework agent collaboration",
+      "Vertex AI Agent Builder for video generation; BigQuery ML for foundation model browsing; Model Garden for agent networking",
+      "Google Vids for multi-agent routing; Cloud SQL for model discovery; Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) for cross-framework communication",
+      "Model Garden for marketing video creation; A2A for model fine-tuning; Google Vids for agent security"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Google Vids is Workspace's AI-powered video creation app for storyboarding and drafting workplace videos from prompts. Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) is the centralized catalog for discovering, testing, and deploying first-party, open-weight, and partner models. The A2A (Agent-to-Agent) protocol enables independent agents built on different frameworks to discover capabilities and collaborate securely.",
+    whyOthersWrong: [
+      "BigQuery ML runs SQL-based tabular ML models rather than serving as a foundation model catalog, and Model Garden does not handle agent networking.",
+      "Google Vids is an end-user Workspace video app, not a multi-agent routing engine.",
+      "Model Garden discovers and deploys models (not video creation), and A2A is an agent interoperability protocol rather than a tuning method."
+    ],
+    officialDoc: "https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform",
+    difficulty: "medium",
+  },
+  {
+    id: "q125",
+    sectionId: "google-cloud-offerings",
+    topicId: "agents-applications",
+    question:
+      "An engineering team has built a multi-step customer support AI agent using an open-source framework and now needs a fully managed Google Cloud runtime to deploy, scale, and manage agent sessions and memory in production without managing Kubernetes clusters. Which service should they use?",
+    options: [
+      "Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform)",
+      "Google AI Studio",
+      "Cloud Storage",
+      "BigQuery ML"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform) is a managed runtime environment designed to deploy, manage, and scale production AI agents with built-in session/memory management, evaluation, and enterprise security—without manual infrastructure orchestration.",
+    whyOthersWrong: [
+      "Google AI Studio is a lightweight web prototyping sandbox for individual developers, not a managed production agent runtime.",
+      "Cloud Storage is object storage for unstructured files, not an execution runtime for agents.",
+      "BigQuery ML is for training and running tabular ML models using SQL inside BigQuery."
+    ],
+    officialDoc: "https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview",
+    difficulty: "medium",
+  },
+  {
+    id: "q126",
+    sectionId: "business-strategies",
+    topicId: "responsible-ai",
+    question:
+      "An enterprise leadership team wants granular access control over who in the organization can view, deploy, and manage specific foundation models and generative AI resources on Google Cloud. Which Google Cloud service should they primarily configure for this governance?",
+    options: [
+      "Identity and Access Management (IAM)",
+      "Google AI Studio API Keys",
+      "Cloud Translation API",
+      "Vertex AI (Gemini Enterprise Agent Platform) Context Caching"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Identity and Access Management (IAM) provides centralized, granular role-based access control (RBAC) across Google Cloud projects and Vertex AI (Gemini Enterprise Agent Platform) resources, ensuring only authorized teams can deploy, invoke, or administer models.",
+    whyOthersWrong: [
+      "Google AI Studio API keys are designed for quick developer prototyping and lack enterprise-wide granular IAM governance.",
+      "Cloud Translation API translates text between languages and does not manage access control.",
+      "Context Caching optimizes token cost and latency for repeated prompts, not access governance."
+    ],
+    officialDoc: "https://cloud.google.com/vertex-ai/docs/general/access-control",
+    difficulty: "easy",
+  },
+  {
+    id: "q127",
+    sectionId: "google-cloud-offerings",
+    topicId: "vertex-ai-studio",
+    question:
+      "A product team is prototyping a real-time voice and video customer assistant where users can speak naturally, interrupt mid-sentence, and share live camera feeds for troubleshooting. Which mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) supports testing this low-latency bidirectional interaction?",
+    options: [
+      "Live mode (Multimodal Live API)",
+      "Batch Prediction mode",
+      "Data Labeling mode",
+      "BigQuery SQL mode"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Live mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) leverages the Multimodal Live API to enable real-time, low-latency bidirectional streaming of audio, video, and text—including natural barge-in/interruptions.",
+    whyOthersWrong: [
+      "Batch Prediction is for asynchronous, high-volume offline processing where latency is not critical.",
+      "Data Labeling is for annotating training datasets, not real-time voice/video interaction.",
+      "BigQuery SQL is for querying structured relational datasets."
+    ],
+    officialDoc: "https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/multimodal-live",
+    difficulty: "medium",
+  },
+  {
+    id: "q128",
+    sectionId: "google-cloud-offerings",
+    topicId: "agent-builder",
+    question:
+      "A logistics company uses an internal procurement agent built on Google Cloud and wants it to securely negotiate shipping rates with an external carrier's autonomous agent built on a different vendor's framework. Which open standard/protocol addresses this cross-agent interoperability?",
+    options: [
+      "Agent-to-Agent (A2A) protocol",
+      "LoRA (Low-Rank Adaptation)",
+      "RLHF (Reinforcement Learning from Human Feedback)",
+      "Top-K Sampling"
+    ],
+    correctIndex: 0,
+    explanation:
+      "The Agent-to-Agent (A2A) protocol is an open standard championed by Google Cloud that enables independent AI agents across different frameworks, vendors, and clouds to discover each other's capabilities (via Agent Cards) and collaborate securely on multi-step tasks.",
+    whyOthersWrong: [
+      "LoRA is a parameter-efficient fine-tuning technique for adapting model weights.",
+      "RLHF is a training alignment technique using human preference feedback.",
+      "Top-K Sampling is an inference parameter that limits token selection to the K most likely next tokens."
+    ],
+    officialDoc: "https://cloud.google.com/blog/products/ai-machine-learning/agent2agent-a2a-protocol",
+    difficulty: "medium",
+  },
+  {
+    id: "q129",
+    sectionId: "google-cloud-offerings",
+    topicId: "engagement-suite",
+    question:
+      "A telecommunications company wants to analyze thousands of recorded customer support calls to automatically detect trending billing complaints, measure customer sentiment shifts, and flag potential compliance violations. Which Google Cloud Customer Engagement Suite capability is designed for this?",
+    options: [
+      "Conversational Insights (Contact Center Insights)",
+      "Imagen 3",
+      "Gemini Nano",
+      "Google Vids"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Conversational Insights (part of Google Cloud Customer Engagement Suite / CCAI) applies natural language understanding and generative AI analytics across recorded voice and chat interactions to surface call drivers, sentiment trends, and compliance risks.",
+    whyOthersWrong: [
+      "Imagen 3 is a text-to-image generation model.",
+      "Gemini Nano is a lightweight on-device model for mobile/edge hardware.",
+      "Google Vids is a Workspace app for creating workplace videos."
+    ],
+    officialDoc: "https://cloud.google.com/contact-center/insights/docs",
+    difficulty: "easy",
+  },
+  {
+    id: "q130",
+    sectionId: "business-strategies",
+    topicId: "data-quality",
+    question:
+      "A healthcare analytics team needs to share patient records with an external AI research partner for model training. Regulations require that individuals can NEVER be re-identified from the shared dataset, even if combined with auxiliary external data. Which privacy technique must be applied?",
+    options: [
+      "Data Anonymization",
+      "Data Pseudonymization",
+      "Prompt Chaining",
+      "Context Caching"
+    ],
+    correctIndex: 0,
+    explanation:
+      "Data Anonymization irreversibly alters or strips personal identifiers so that individuals cannot be re-identified by any party, even when cross-referenced with auxiliary datasets. By contrast, Data Pseudonymization replaces identifiers with tokens that can still be reversed using a separate decryption key.",
+    whyOthersWrong: [
+      "Data Pseudonymization allows authorized personnel with a separate key to re-identify individuals, which violates the strict requirement that re-identification must be impossible.",
+      "Prompt Chaining is a technique for breaking complex tasks into sequential LLM prompts.",
+      "Context Caching is a cost and latency optimization feature for reusing large prompt prefixes."
+    ],
+    officialDoc: "https://cloud.google.com/sensitive-data-protection/docs",
+    difficulty: "medium",
   },
 ]
 
@@ -4117,22 +4278,22 @@ export const GLOSSARY: { term: string; definition: string; category: string }[] 
   },
   // Products
   {
-    term: "Vertex AI",
+    term: "Vertex AI (Gemini Enterprise Agent Platform)",
     definition: "Google Cloud's unified ML platform including GenAI services, model training, and deployment.",
     category: "Products",
   },
   { 
     term: "Model Garden", 
-    definition: "Vertex AI feature providing access to various AI models including Google and third-party models.", 
+    definition: "Vertex AI (Gemini Enterprise Agent Platform) feature providing access to various AI models including Google and third-party models.", 
     category: "Products" 
   },
   { 
     term: "Agent Builder", 
-    definition: "Vertex AI tool for building conversational AI agents with playbooks and external tools.", 
+    definition: "Vertex AI (Gemini Enterprise Agent Platform) tool for building conversational AI agents with playbooks and external tools.", 
     category: "Products" 
   },
   {
-    term: "Vertex AI Studio",
+    term: "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)",
     definition: "Enterprise prototyping interface for testing and developing with generative AI models in GCP.",
     category: "Products",
   },
@@ -4142,12 +4303,12 @@ export const GLOSSARY: { term: string; definition: string; category: string }[] 
     category: "Products",
   },
   {
-    term: "Vertex AI Pipelines",
+    term: "Vertex AI (Gemini Enterprise Agent Platform) Pipelines",
     definition: "Tool for orchestrating and automating ML workflows.",
     category: "Products",
   },
   {
-    term: "Vertex AI Feature Store",
+    term: "Vertex AI (Gemini Enterprise Agent Platform) Feature Store",
     definition: "Service for managing, sharing, and serving ML features consistently across training and inference.",
     category: "Products",
   },
@@ -4294,7 +4455,7 @@ export const GLOSSARY: { term: string; definition: string; category: string }[] 
   },
   {
     term: "Gen AI Landscape Layers",
-    definition: "The 5 core tiers of generative AI architecture: 1. Infrastructure (TPUs/GPUs), 2. Models (Gemini/Gemma), 3. Platforms (Vertex AI), 4. Agents (Agent Builder), 5. Applications (Workspace).",
+    definition: "The 5 core tiers of generative AI architecture: 1. Infrastructure (TPUs/GPUs), 2. Models (Gemini/Gemma), 3. Platforms (Vertex AI (Gemini Enterprise Agent Platform)), 4. Agents (Agent Builder), 5. Applications (Workspace).",
     category: "Architecture",
   },
   {

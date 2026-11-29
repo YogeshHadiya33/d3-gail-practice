@@ -37,7 +37,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   );
 
   const getReadinessLevel = () => {
-    if (readinessIndex >= 80) return { label: 'CERT READY 🏆', badgeClass: 'pixel-badge-green' };
+    if (readinessIndex >= 85) return { label: 'CERT READY 🏆', badgeClass: 'pixel-badge-green' };
     if (readinessIndex >= 60) return { label: 'ALMOST THERE ⚡', badgeClass: 'pixel-badge-amber' };
     return { label: 'TRAINING IN PROGRESS 📖', badgeClass: 'pixel-badge-blue' };
   };
@@ -93,8 +93,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
               ESTIMATED READINESS HP
             </span>
 
-            <div className="my-3 text-5xl sm:text-6xl font-bold font-['Silkscreen'] text-zinc-900">
-              {readinessIndex}%
+            <div className="my-3 text-5xl sm:text-6xl font-bold font-['Courier_Prime'] tracking-tight text-zinc-900">
+              {readinessIndex} <span className="text-2xl sm:text-3xl text-zinc-500">HP</span>
             </div>
 
             <div className={`pixel-badge ${readiness.badgeClass} text-xs px-3 py-1`}>
@@ -144,7 +144,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                   {totalExamsTaken}
                 </span>
                 <span className="text-[10px] text-zinc-500 block mt-1 font-['Courier_Prime']">
-                  {passedExams} Passed (≥75%)
+                  {passedExams} Passed (≥85%)
                 </span>
               </div>
             </div>

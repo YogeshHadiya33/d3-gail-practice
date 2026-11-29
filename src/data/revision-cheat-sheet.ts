@@ -55,7 +55,7 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
           },
           {
             boldTerm: 'The 5 Core Layers of the Gen AI Landscape',
-            quickFact: '1. Infrastructure (TPUs/GPUs/Datacenters) -> 2. Models (Gemini/Gemma/Imagen/Veo) -> 3. Platforms (Vertex AI/Google AI Studio) -> 4. Agents (Agent Builder/CCAI) -> 5. Applications (Workspace/NotebookLM).',
+            quickFact: '1. Infrastructure (TPUs/GPUs/Datacenters) -> 2. Models (Gemini/Gemma/Imagen/Veo) -> 3. Platforms (Vertex AI (Gemini Enterprise Agent Platform)/Google AI Studio) -> 4. Agents (Agent Builder/CCAI) -> 5. Applications (Workspace/NotebookLM).',
             examTip: 'Exam Strategy: Align any described business need directly to its corresponding architectural layer.',
           },
         ],
@@ -172,21 +172,21 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
         ],
       },
       {
-        categoryTitle: 'Vertex AI Platform & Studio',
+        categoryTitle: 'Vertex AI Platform (Gemini Enterprise Agent Platform) & Studio',
         bulletPoints: [
           {
-            boldTerm: 'Vertex AI Model Garden',
+            boldTerm: 'Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden)',
             quickFact: 'Enterprise catalog with 150+ models: Google first-party (Gemini, Imagen, Veo), Open-source (Gemma, Llama 3, Mistral), and Partners (Claude).',
             examTip: 'Model Garden enables serverless one-click testing, evaluation, and deployment without managing VM clusters.',
           },
           {
-            boldTerm: 'Vertex AI Studio',
+            boldTerm: 'Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)',
             quickFact: 'Google Cloud Console playground for prompt design, testing system instructions, multimodal testing, and tuning under enterprise IAM & billing.',
           },
           {
             boldTerm: 'Google AI Studio',
             quickFact: 'Free, fast, web-based prototyping sandbox with an API key. For individual developers prototyping before enterprise GCP onboarding.',
-            examTip: 'Exam trap: Google AI Studio is for quick web prototyping; Vertex AI Studio is for enterprise production with GCP security and billing.',
+            examTip: 'Exam trap: Google AI Studio is for quick web prototyping; Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) is for enterprise production with GCP security and billing.',
           },
         ],
       },
@@ -194,13 +194,13 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
         categoryTitle: 'Agent Builder & Customer Solutions',
         bulletPoints: [
           {
-            boldTerm: 'Vertex AI Agent Builder',
+            boldTerm: 'Vertex AI (Gemini Enterprise Agent Platform) Agent Builder',
             quickFact: 'No-code / low-code console to build grounded enterprise search engines and conversational virtual agents connected to corporate data.',
           },
           {
-            boldTerm: 'Vertex AI Search (Out-of-the-Box RAG)',
+            boldTerm: 'Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) (Out-of-the-Box RAG)',
             quickFact: 'Turn-key enterprise search over Cloud Storage, BigQuery, Jira, and websites. Provides verifiable citations and respects document ACLs.',
-            examTip: 'Always recommend Vertex AI Search when business teams need grounded internal search without coding custom vector databases.',
+            examTip: 'Always recommend Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) when business teams need grounded internal search without coding custom vector databases.',
           },
           {
             boldTerm: 'Customer Engagement Suite (CCAI)',
@@ -298,7 +298,7 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
           },
           {
             boldTerm: 'Grounding with Google Search',
-            quickFact: 'Direct toggle in Vertex AI Studio that queries the live web for breaking news and fresh world events beyond training cutoffs.',
+            quickFact: 'Direct toggle in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) that queries the live web for breaking news and fresh world events beyond training cutoffs.',
           },
           {
             boldTerm: 'Retrieval-Augmented Generation (RAG)',
@@ -312,7 +312,7 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
           },
           {
             boldTerm: 'Citations & Auditability',
-            quickFact: 'Vertex AI Search provides clickable source links and page numbers alongside generated answers for compliance audit trails.',
+            quickFact: 'Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) provides clickable source links and page numbers alongside generated answers for compliance audit trails.',
           },
         ],
       },
@@ -448,7 +448,7 @@ export const REVISION_CHEAT_SHEET: CheatSheetSection[] = [
           },
           {
             boldTerm: 'Context Caching',
-            quickFact: 'Vertex AI feature that caches repeated large prompt context in memory, reducing input token billing costs by up to 75%.',
+            quickFact: 'Vertex AI (Gemini Enterprise Agent Platform) feature that caches repeated large prompt context in memory, reducing input token billing costs by up to 75%.',
           },
           {
             boldTerm: 'Total Cost of Ownership (TCO)',

@@ -13,8 +13,13 @@ import {
   Menu,
   X,
   Type,
+  Sun,
+  Moon,
 } from 'lucide-react';
 import type { UserProgress } from '../types';
+import { EXAM_TRAPS } from '../data/cheat-sheets';
+import { COMPREHENSIVE_STUDY_MODULES } from '../data/curated-study-notes';
+import { GLOSSARY } from '../data/exam-data';
 
 interface HeaderProps {
   currentTab: string;
@@ -33,6 +38,25 @@ export const Header: React.FC<HeaderProps> = ({
   const [fontTheme, setFontTheme] = useState<string>(() => {
     return localStorage.getItem('gail_font_theme') || 'neo-brutalist';
   });
+  const [colorTheme, setColorTheme] = useState<'light' | 'dark'>(() => {
+    const saved = localStorage.getItem('gail_color_theme');
+    return saved === 'dark' ? 'dark' : 'light';
+  });
+
+  useEffect(() => {
+    if (colorTheme === 'dark') {
+      document.documentElement.classList.add('theme-dark');
+      document.body.classList.add('theme-dark');
+    } else {
+      document.documentElement.classList.remove('theme-dark');
+      document.body.classList.remove('theme-dark');
+    }
+    localStorage.setItem('gail_color_theme', colorTheme);
+  }, [colorTheme]);
+
+  const toggleColorTheme = () => {
+    setColorTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
 
   useEffect(() => {
     const fontClasses = [
@@ -65,12 +89,12 @@ export const Header: React.FC<HeaderProps> = ({
   const location = useLocation();
 
   const tabs = [
-    { id: 'notebook', path: '/notes', label: 'Course Notes', icon: BookOpen, badge: `${masteredCount}/5`, stage: 'STG 01' },
+    { id: 'notebook', path: '/notes', label: 'Course Notes', icon: BookOpen, badge: `${masteredCount}/${COMPREHENSIVE_STUDY_MODULES.length}`, stage: 'STG 01' },
     { id: 'mock-exam', path: '/mock-exam', label: 'Mock Exam', icon: Award, badge: examCount > 0 ? `${bestScore}%` : '55 Qs', stage: 'SIM 90M' },
     { id: 'practice', path: '/practice', label: 'Question Bank', icon: HelpCircle, badge: `${totalQuestions}`, stage: 'DRILL' },
     { id: 'cheat-sheet', path: '/cheat-sheet', label: 'Revision Cheat Sheet', icon: FileText, badge: 'High Yield', stage: 'RECAP' },
-    { id: 'traps', path: '/traps', label: 'Exam Traps', icon: AlertTriangle, badge: '10 Traps', stage: 'TRAPS' },
-    { id: 'glossary', path: '/glossary', label: 'Glossary', icon: Sparkles, badge: '40+', stage: 'INDEX' },
+    { id: 'traps', path: '/traps', label: 'Exam Traps', icon: AlertTriangle, badge: `${EXAM_TRAPS.length} Traps`, stage: 'TRAPS' },
+    { id: 'glossary', path: '/glossary', label: 'Glossary', icon: Sparkles, badge: `${GLOSSARY.length}`, stage: 'INDEX' },
     { id: 'dashboard', path: '/dashboard', label: 'Progress Log', icon: BarChart3, badge: `${readinessIndex}%`, stage: 'STATUS' },
   ];
 
@@ -98,13 +122,33 @@ export const Header: React.FC<HeaderProps> = ({
 
             <div>
               <h1 className="text-lg sm:text-2xl font-bold font-sans tracking-tight text-zinc-900 group-hover:text-zinc-700 leading-tight">
-                GAIL Preparation
+                D3 GAIL Practice
               </h1>
             </div>
           </Link>
 
           {/* Desktop Right Quick Stats & Font Profile Switcher */}
           <div className="hidden md:flex items-center gap-2 font-['Courier_Prime'] text-xs sm:text-sm">
+            {/* Light / Dark Mode Toggle */}
+            <button
+              onClick={toggleColorTheme}
+              className="retro-btn px-2.5 py-1.5 text-xs font-['Courier_Prime'] font-bold flex items-center gap-1.5"
+              title={colorTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+              aria-label={colorTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            >
+              {colorTheme === 'dark' ? (
+                <>
+                  <Sun className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                  <span>Light</span>
+                </>
+              ) : (
+                <>
+                  <Moon className="w-3.5 h-3.5 text-zinc-800 shrink-0" />
+                  <span>Dark</span>
+                </>
+              )}
+            </button>
+
             {/* Live Retro Font Switcher */}
             <div className="flex items-center gap-1.5 px-2.5 py-1.5 rounded border-2 border-zinc-900 bg-white shadow-[2px_2px_0px_#18181B]">
               <Type className="w-3.5 h-3.5 text-zinc-800 shrink-0" />
@@ -138,8 +182,20 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
           </div>
 
-          {/* Mobile Menu Button (Tactile Retro Machine Button) */}
-          <div className="md:hidden">
+          {/* Mobile Controls: Theme Toggle + Menu Button */}
+          <div className="md:hidden flex items-center gap-2">
+            <button
+              onClick={toggleColorTheme}
+              className="retro-btn p-2 text-xs"
+              title={colorTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+              aria-label={colorTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            >
+              {colorTheme === 'dark' ? (
+                <Sun className="w-4 h-4 text-amber-400" />
+              ) : (
+                <Moon className="w-4 h-4 text-zinc-900" />
+              )}
+            </button>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="retro-btn px-3.5 py-2 text-xs sm:text-sm flex items-center gap-1.5 font-['Silkscreen'] text-zinc-900"
@@ -163,7 +219,7 @@ export const Header: React.FC<HeaderProps> = ({
         {/* ========================================================
             DESKTOP TAB NAVIGATION (Game Cartridges & Notebook Tabs)
             ======================================================== */}
-        <nav className="hidden md:flex items-center gap-2 pt-2.5 border-t border-zinc-200 mt-2.5 overflow-x-auto scrollbar-none">
+        <nav className="hidden md:flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-zinc-200 mt-2.5">
           {tabs.map((tab) => {
             const Icon = tab.icon;
             const active = isTabActive(tab);
@@ -173,17 +229,17 @@ export const Header: React.FC<HeaderProps> = ({
                 key={tab.id}
                 to={tab.path}
                 onClick={() => onTabChange(tab.id)}
-                className={`flex items-center gap-2 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-md transition-all cursor-pointer border-2 ${
+                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-1.5 text-xs font-semibold rounded-md transition-all cursor-pointer border-2 whitespace-nowrap shrink-0 ${
                   active
                     ? 'bg-zinc-900 text-white border-zinc-900 shadow-[2px_2px_0px_#52525B]'
                     : 'bg-white text-zinc-700 border-zinc-300 hover:border-zinc-900 hover:bg-zinc-50'
                 }`}
               >
-                <Icon className={`w-4 h-4 ${active ? 'text-emerald-400' : 'text-zinc-500'}`} />
+                <Icon className={`w-3.5 h-3.5 shrink-0 ${active ? 'text-emerald-400' : 'text-zinc-500'}`} />
                 <span>{tab.label}</span>
                 {tab.badge && (
                   <span
-                    className={`text-[10px] px-1.5 py-0.5 rounded font-['Silkscreen'] ${
+                    className={`text-[10px] px-1.5 py-0.5 rounded font-['Silkscreen'] whitespace-nowrap shrink-0 ${
                       active
                         ? 'bg-zinc-800 text-emerald-400 border border-zinc-700'
                         : 'bg-zinc-100 text-zinc-600 border border-zinc-300'

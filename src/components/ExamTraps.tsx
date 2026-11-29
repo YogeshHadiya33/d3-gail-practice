@@ -38,10 +38,10 @@ export const ExamTraps: React.FC = () => {
               <span className="font-['Courier_Prime'] text-xs text-zinc-500">D3 GAIL Preparation</span>
             </div>
             <h2 className="text-xl sm:text-2xl font-bold font-sans text-zinc-900 mt-1 flex items-center gap-2">
-              <span>⚠️</span> Top 10 Exam Traps & Tricky Scenarios
+              <span>⚠️</span> Top {EXAM_TRAPS.length} Exam Traps & Tricky Scenarios
             </h2>
             <p className="text-xs sm:text-sm text-zinc-600 mt-1">
-              Google Cloud exam questions deliberately include tempting distractors. Master these 10 scenario patterns so you never fall for tricky answers.
+              Google Cloud exam questions deliberately include tempting distractors. Master these {EXAM_TRAPS.length} scenario patterns so you never fall for tricky answers.
             </p>
           </div>
         </div>
