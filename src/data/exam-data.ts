@@ -1569,7 +1569,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Why is human evaluation still important for assessing generative AI outputs?",
     options: [
-      "Automatic metrics are always inaccurate for text tasks",
+      "Automatic metrics measure token cost rather than output quality",
       "Automatic metrics miss nuance, tone, and appropriateness",
       "Human evaluation is faster and cheaper than automation",
       "Industry regulators prohibit automated model evaluation"
@@ -1891,10 +1891,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A company is evaluating the use of large language models (LLMs) to enhance its operations and customer interactions. What is a primary characteristic of LLMs?",
     options: [
-      "LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise",
-      "LLMs learn and generalize effectively from very small datasets for niche applications",
-      "LLMs have strong inherent logical reasoning abilities without any extra prompting",
-      "LLMs train on vast datasets, enabling broad language understanding across many tasks"
+      "LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise across isolated systems",
+      "LLMs learn and generalize effectively from small, uncurated datasets for specialized niche enterprise apps",
+      "LLMs have strong inherent logical reasoning and problem-solving abilities without needing extra prompting",
+      "LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks"
     ],
     correctIndex: 3,
     explanation:
@@ -1939,7 +1939,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "To provide the computing power for training and running advanced AI models",
       "To serve as the primary user interface for interacting with AI models",
-      "To analyze situations, use tools, and make decisions to reach goals",
+      "To be a smart system that can analyze, use tools, and make decisions to reach goals",
       "To act as a central storage repository for the data that AI models use"
     ],
     correctIndex: 2,
@@ -2190,10 +2190,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "An organization is seeking to improve how its employees access and use internal company information scattered across various systems. They want to provide their knowledge workers with tools that can understand and use this data to enhance productivity and decision-making. What is a key benefit of using Gemini Enterprise in this scenario?",
     options: [
-      "Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots.",
-      "Gemini Enterprise directly manages the underlying hardware clusters required for foundation model training.",
-      "Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.",
-      "Gemini Enterprise is mainly designed for building and deploying custom predictive ML models over SQL tables."
+      "Gemini Enterprise primarily focuses on enhancing external customer engagement through public-facing AI chatbots, automated voice portals, and marketing outreach.",
+      "Gemini Enterprise directly manages the underlying compute infrastructure, network routing, and accelerator hardware required for custom foundation model training.",
+      "Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources.",
+      "Gemini Enterprise is mainly designed for building, tuning, and deploying custom predictive machine learning models over structured relational SQL data tables."
     ],
     correctIndex: 2,
     explanation:
@@ -2257,10 +2257,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     topicId: "llm-basics",
     question: "What is the definition of a generative AI model?",
     options: [
-      "A physical device that houses the hardware components of a gen AI system",
+      "A fixed set of handwritten rules and decision guidelines programmed to evaluate data.",
       "A complex algorithm trained on vast amounts of data to learn patterns and relationships",
-      "A user interface that allows users to interact with a gen AI system",
-      "A set of rules and guidelines governing responsible development and use of gen AI"
+      "A cloud software tool used for managing and optimizing large enterprise SQL databases.",
+      "A physical hardware processor chip specifically designed to accelerate AI workloads."
     ],
     correctIndex: 1,
     explanation:
@@ -2326,10 +2326,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A research scientist wants to use Veo to visualize live, fluctuating data streams on a real-time dashboard. Why would Veo be a poor choice for this particular task?",
     options: [
-      "Veo creates clips from prompts and cannot dynamically visualize live data",
-      "Veo lacks the specific scientific chart styles needed for data plots",
-      "Veo requires excessive compute resources for real-time rendering",
-      "Veo is limited to short clips rather than continuous live displays"
+      "Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data",
+      "Veo lacks the specialized scientific chart rendering styles needed for accurate real-time data representation",
+      "Veo requires excessive dedicated GPU compute resources for continuous real-time dashboard rendering workflows",
+      "Veo is designed strictly for short-form marketing clips rather than continuous, long-duration live data displays"
     ],
     correctIndex: 0,
     explanation:
@@ -2349,10 +2349,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A company sells custom-designed phone cases on their website. How should Imagen be effectively used?",
     options: [
-      "To generate realistic images of phone cases from text descriptions",
-      "To analyze customer feedback and identify popular design trends",
-      "To forecast future demand for phone case designs from sales data",
-      "To transcribe customer audio feedback on phone case prototypes"
+      "To generate realistic images of phone cases on devices from text descriptions of designs",
+      "To analyze historical customer feedback and identify popular phone case design trends",
+      "To forecast future demand for different phone case designs based on past sales data",
+      "To transcribe customer audio feedback on early prototypes of phone case designs"
     ],
     correctIndex: 0,
     explanation:
@@ -2372,10 +2372,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A company lacks extensive in-house machine learning and AI expertise. How does Google Cloud democratize AI?",
     options: [
-      "By offering exclusive access to its most powerful AI models for high-spending clients",
-      "By providing fully automated AI solutions that require no technical user input at all",
-      "By offering a unified platform with low-code tools, pre-trained models, and simple APIs",
-      "By providing free custom AI solution development and deployment for all businesses"
+      "By offering exclusive access to its most powerful foundation models primarily for high-spending enterprise clients",
+      "By providing fully automated AI solutions that require no configuration or technical input from any team",
+      "By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs",
+      "By offering free custom AI model development, hosting, and ongoing maintenance for all commercial businesses"
     ],
     correctIndex: 2,
     explanation:
@@ -2395,10 +2395,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A marketing team is brainstorming creative ideas for a new social media campaign. They want to quickly generate various taglines and initial post drafts to explore different angles and messaging options. They need a Google Cloud prebuilt generative AI tool without additional setup that allows for rapid content creation and experimentation. What should the team do?",
     options: [
-      "Use NotebookLM to upload past successful campaigns and analyze their key elements",
-      "Use Google Workspace with Gemini within Google Slides to prepare a presentation outlining their social media campaign strategy",
+      "Use NotebookLM to upload past successful marketing campaigns and analyze their core strategic elements.",
+      "Use Gemini for Google Workspace within Google Slides to structure a full campaign strategy deck.",
       "Use the Gemini app to create taglines and social media post drafts that align with their campaign goals and target audience",
-      "Create a custom Gem in Gemini Advanced with specific brand guidelines and target audience profiles"
+      "Create a custom Gem in Gemini Advanced preloaded with brand guidelines and target audience profiles."
     ],
     correctIndex: 2,
     explanation:
@@ -2488,7 +2488,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A news organization built a generative AI system to create article summaries. They want to measure how well their model's summaries capture the essential information from the original articles compared to summaries written by professional editors. They have a test set of 1,000 articles with editor-written summaries. What evaluation approach should they use?",
     options: [
       "Compare BLEU scores against editor summaries",
-      "Measure only the model inference latency",
+      "Measure the model inference latency and token throughput",
       "Count the total words in generated summaries",
       "Check if summaries contain the article title"
     ],
@@ -2649,7 +2649,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A data scientist at a hospital is deploying a gen AI model to help radiologists identify anomalies in imaging results. To ensure the solution aligns with responsible AI principles and earns clinician trust, which consideration is most essential?",
     options: [
       "Allowing the model to override clinician judgment for faster decisions",
-      "Optimizing the model only for novel and creative diagnoses",
+      "Optimizing the model primarily for novel and creative diagnoses",
       "Ensuring the system provides explanations for its recommendations",
       "Avoiding visibility into the model's internal logic to simplify compliance"
     ],
@@ -2717,10 +2717,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A data scientist at a publishing company is using an LLM to answer customer inquiries about newly released books. However, the model returns outdated information due to its training cutoff. What should the team implement to fix this issue?",
     options: [
-      "RAG applies auto-labeling to newly published content for classification.",
-      "RAG reduces token usage by compressing historical data into prompt templates.",
+      "Set the model temperature parameter to zero for deterministic token predictions.",
+      "Retrain the base foundation model from scratch using historical publishing data.",
       "RAG enables the LLM to retrieve relevant and up-to-date information from knowledge sources.",
-      "RAG uses feedback loops to continuously adjust the model's creativity settings."
+      "Deploy a smaller, faster model variant with lower parameter counts for quicker replies."
     ],
     correctIndex: 2,
     explanation:
@@ -3062,10 +3062,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A healthcare startup is deploying a generative AI tool to assist clinicians by summarizing patient records and suggesting follow-up actions. To support responsible AI use, what should the team prioritize to ensure accountability in decision-making?",
     options: [
-      "Ensure the model's internal logic remains confidential to prevent user influence",
+      "Disable model output caching so clinicians manually re-enter every patient prompt.",
       "Implement explainability features that help users understand how the system reaches its conclusions",
-      "Allow the model to generate suggestions autonomously without requiring human validation",
-      "Focus exclusively on generating innovative summaries, regardless of factual accuracy"
+      "Keep the model weights proprietary to prevent unauthorized external inspection.",
+      "Limit the tool to generating static summaries without suggesting clinical actions."
     ],
     correctIndex: 1,
     explanation:
@@ -3269,7 +3269,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A financial services company is deploying a generative AI model to assist with customer onboarding and wants to reduce the risk of prompt injection attacks and unauthorized data exposure. Which Google-recommended security strategy should they implement to protect their AI systems end-to-end?",
     options: [
-      "Store model training data only in a local spreadsheet for simplicity",
+      "Store model training data in a shared local spreadsheet for quick team access",
       "Disable all IAM roles to avoid complex misconfiguration issues",
       "Adopt the Secure AI Framework to embed end-to-end AI protections",
       "Rely solely on rate limiting to mitigate prompt manipulation attacks"
@@ -3523,7 +3523,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "An AI project manager at a digital publishing company has deployed a generative AI tool to help editors generate article summaries faster. According to Google Cloud-recommended best practices, how should the team assess the effectiveness of this deployment?",
     options: [
       "Track how often editors interact with the tool, regardless of result quality",
-      "Assume the tool improves productivity based on internal feedback alone",
+      "Measure system infrastructure metrics like API latency and service availability",
       "Compare the solution's performance against predefined business metrics and KPIs",
       "Measure only system metrics like latency and availability"
     ],
@@ -3639,7 +3639,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Google Cloud's emphasis on an open approach within its AI offerings.",
       "Google Cloud's use of pre-trained agents only within Workspace environments.",
-      "Google Cloud's preference for single-stack proprietary models for performance.",
+      "Google Cloud's use of pre-trained agents integrated within Workspace environments.",
       "Google Cloud's focus on bundling AI features exclusively with managed databases."
     ],
     correctIndex: 0,
@@ -3683,10 +3683,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is the officially recommended organizational approach for enterprises to effectively implement generative AI across their operations?",
     options: [
-      "Adopt a purely top-down strategy exclusively driven and dictated by executive leadership.",
-      "Rely strictly on grassroots bottom-up experimentation without an overarching corporate governance plan.",
+      "A top-down executive mandate instructing all departments to deploy standardized AI tools immediately.",
+      "A bottom-up innovation model where engineering teams build isolated prototypes without oversight.",
       "Combine a top-down strategic vision from leadership with bottom-up input and use-case discovery from frontline teams.",
-      "Immediately adopt the newest generative AI model released on the market regardless of business alignment."
+      "Outsourcing all generative AI strategy and operational workflows to third-party consulting vendors."
     ],
     correctIndex: 2,
     explanation:
@@ -3709,7 +3709,7 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "They have limited understanding of daily operations and provide an external perspective.",
       "Their proximity to daily workflows helps identify real friction points and high-value uses.",
       "They should be tasked solely with managing low-level GPU hardware provisioning and networking.",
-      "They ensure that generative AI models operate completely without any human oversight."
+      "They ensure that generative AI models operate autonomously with minimal human review."
     ],
     correctIndex: 1,
     explanation:
@@ -3936,10 +3936,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A global retail bank is building a Customer Experience (CX) virtual agent using Google Cloud. The leadership wants to ensure strict regulatory compliance and exact identity verification while maintaining conversational flexibility. What is the primary advantage of adopting a 'hybrid' approach that combines deterministic dialogue rules with generative AI?",
     options: [
-      "It eliminates the need for human agents across the entire contact center.",
+      "It replaces live human escalation workflows across most customer channels.",
       "It restricts the virtual agent to static scripts, removing natural dialogue.",
       "It pairs deterministic compliance control with generative conversational flexibility.",
-      "It bypasses data security checks and reduces infrastructure memory usage to zero."
+      "It defers security validation checks to minimize infrastructure memory overhead."
     ],
     correctIndex: 2,
     explanation:

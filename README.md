@@ -245,12 +245,12 @@ Pre-training is the initial phase where a model learns from vast amounts of data
 
 #### Q11. A company is evaluating the use of large language models (LLMs) to enhance its operations and customer interactions. What is a primary characteristic of LLMs?
 
-- [ ] **A)** LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise
-- [ ] **B)** LLMs learn and generalize effectively from very small datasets for niche applications
-- [ ] **C)** LLMs have strong inherent logical reasoning abilities without any extra prompting
-- [x] **D)** LLMs train on vast datasets, enabling broad language understanding across many tasks
+- [ ] **A)** LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise across isolated systems
+- [ ] **B)** LLMs learn and generalize effectively from small, uncurated datasets for specialized niche enterprise apps
+- [ ] **C)** LLMs have strong inherent logical reasoning and problem-solving abilities without needing extra prompting
+- [x] **D)** LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks
 
-**✅ Correct Answer:** **D) LLMs train on vast datasets, enabling broad language understanding across many tasks**
+**✅ Correct Answer:** **D) LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks**
 
 **💡 Official Solution Rationale:**
 The defining characteristic of LLMs is their training on massive datasets, which enables broad language understanding and the ability to generalize across many different tasks.
@@ -378,10 +378,10 @@ Labeled data consists of examples that have been tagged with the correct answer 
 
 #### Q18. What is the definition of a generative AI model?
 
-- [ ] **A)** A physical device that houses the hardware components of a gen AI system
+- [ ] **A)** A fixed set of handwritten rules and decision guidelines programmed to evaluate data.
 - [x] **B)** A complex algorithm trained on vast amounts of data to learn patterns and relationships
-- [ ] **C)** A user interface that allows users to interact with a gen AI system
-- [ ] **D)** A set of rules and guidelines governing responsible development and use of gen AI
+- [ ] **C)** A cloud software tool used for managing and optimizing large enterprise SQL databases.
+- [ ] **D)** A physical hardware processor chip specifically designed to accelerate AI workloads.
 
 **✅ Correct Answer:** **B) A complex algorithm trained on vast amounts of data to learn patterns and relationships**
 
@@ -397,12 +397,12 @@ A generative AI model is a complex algorithm trained on vast datasets to learn p
 
 #### Q19. A research scientist wants to use Veo to visualize live, fluctuating data streams on a real-time dashboard. Why would Veo be a poor choice for this particular task?
 
-- [x] **A)** Veo creates clips from prompts and cannot dynamically visualize live data
-- [ ] **B)** Veo lacks the specific scientific chart styles needed for data plots
-- [ ] **C)** Veo requires excessive compute resources for real-time rendering
-- [ ] **D)** Veo is limited to short clips rather than continuous live displays
+- [x] **A)** Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data
+- [ ] **B)** Veo lacks the specialized scientific chart rendering styles needed for accurate real-time data representation
+- [ ] **C)** Veo requires excessive dedicated GPU compute resources for continuous real-time dashboard rendering workflows
+- [ ] **D)** Veo is designed strictly for short-form marketing clips rather than continuous, long-duration live data displays
 
-**✅ Correct Answer:** **A) Veo creates clips from prompts and cannot dynamically visualize live data**
+**✅ Correct Answer:** **A) Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data**
 
 **💡 Official Solution Rationale:**
 Veo is designed to generate videos from static inputs (text or images), not to process or display live, dynamic data streams. It's not a real-time visualization tool.
@@ -416,12 +416,12 @@ Veo is designed to generate videos from static inputs (text or images), not to p
 
 #### Q20. A company sells custom-designed phone cases on their website. How should Imagen be effectively used?
 
-- [x] **A)** To generate realistic images of phone cases from text descriptions
-- [ ] **B)** To analyze customer feedback and identify popular design trends
-- [ ] **C)** To forecast future demand for phone case designs from sales data
-- [ ] **D)** To transcribe customer audio feedback on phone case prototypes
+- [x] **A)** To generate realistic images of phone cases on devices from text descriptions of designs
+- [ ] **B)** To analyze historical customer feedback and identify popular phone case design trends
+- [ ] **C)** To forecast future demand for different phone case designs based on past sales data
+- [ ] **D)** To transcribe customer audio feedback on early prototypes of phone case designs
 
-**✅ Correct Answer:** **A) To generate realistic images of phone cases from text descriptions**
+**✅ Correct Answer:** **A) To generate realistic images of phone cases on devices from text descriptions of designs**
 
 **💡 Official Solution Rationale:**
 Imagen is a text-to-image model designed to generate photorealistic images from text descriptions. Generating product images from design descriptions is its core use case.
@@ -876,10 +876,10 @@ Agentspace is a centralized platform that allows organizations to manage AI agen
 
 - [ ] **A)** To provide the computing power for training and running advanced AI models
 - [ ] **B)** To serve as the primary user interface for interacting with AI models
-- [x] **C)** To analyze situations, use tools, and make decisions to reach goals
+- [x] **C)** To be a smart system that can analyze, use tools, and make decisions to reach goals
 - [ ] **D)** To act as a central storage repository for the data that AI models use
 
-**✅ Correct Answer:** **C) To analyze situations, use tools, and make decisions to reach goals**
+**✅ Correct Answer:** **C) To be a smart system that can analyze, use tools, and make decisions to reach goals**
 
 **💡 Official Solution Rationale:**
 An AI agent is a smart system that can analyze situations, use available tools, and make autonomous decisions to achieve specified goals. This is their core function in GenAI systems.
@@ -988,12 +988,12 @@ Google Cloud Contact Center as a Service (CCAI) provides an integrated solution 
 
 #### Q50. An organization is seeking to improve how its employees access and use internal company information scattered across various systems. They want to provide their knowledge workers with tools that can understand and use this data to enhance productivity and decision-making. What is a key benefit of using Gemini Enterprise in this scenario?
 
-- [ ] **A)** Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots.
-- [ ] **B)** Gemini Enterprise directly manages the underlying hardware clusters required for foundation model training.
-- [x] **C)** Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.
-- [ ] **D)** Gemini Enterprise is mainly designed for building and deploying custom predictive ML models over SQL tables.
+- [ ] **A)** Gemini Enterprise primarily focuses on enhancing external customer engagement through public-facing AI chatbots, automated voice portals, and marketing outreach.
+- [ ] **B)** Gemini Enterprise directly manages the underlying compute infrastructure, network routing, and accelerator hardware required for custom foundation model training.
+- [x] **C)** Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources.
+- [ ] **D)** Gemini Enterprise is mainly designed for building, tuning, and deploying custom predictive machine learning models over structured relational SQL data tables.
 
-**✅ Correct Answer:** **C) Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.**
+**✅ Correct Answer:** **C) Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources.**
 
 **💡 Official Solution Rationale:**
 Gemini Enterprise enables employees to access and leverage internal company data through AI-powered tools and custom agents that can understand enterprise data sources.
@@ -1045,12 +1045,12 @@ A code agent is specialized for software development tasks like writing, reviewi
 
 #### Q53. A company lacks extensive in-house machine learning and AI expertise. How does Google Cloud democratize AI?
 
-- [ ] **A)** By offering exclusive access to its most powerful AI models for high-spending clients
-- [ ] **B)** By providing fully automated AI solutions that require no technical user input at all
-- [x] **C)** By offering a unified platform with low-code tools, pre-trained models, and simple APIs
-- [ ] **D)** By providing free custom AI solution development and deployment for all businesses
+- [ ] **A)** By offering exclusive access to its most powerful foundation models primarily for high-spending enterprise clients
+- [ ] **B)** By providing fully automated AI solutions that require no configuration or technical input from any team
+- [x] **C)** By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs
+- [ ] **D)** By offering free custom AI model development, hosting, and ongoing maintenance for all commercial businesses
 
-**✅ Correct Answer:** **C) By offering a unified platform with low-code tools, pre-trained models, and simple APIs**
+**✅ Correct Answer:** **C) By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs**
 
 **💡 Official Solution Rationale:**
 Google Cloud democratizes AI through accessible tools like Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) (low-code), pre-trained models via Model Garden, and simple APIs that don't require deep ML expertise.
@@ -1064,10 +1064,10 @@ Google Cloud democratizes AI through accessible tools like Vertex AI Studio (Age
 
 #### Q54. A marketing team is brainstorming creative ideas for a new social media campaign. They want to quickly generate various taglines and initial post drafts to explore different angles and messaging options. They need a Google Cloud prebuilt generative AI tool without additional setup that allows for rapid content creation and experimentation. What should the team do?
 
-- [ ] **A)** Use NotebookLM to upload past successful campaigns and analyze their key elements
-- [ ] **B)** Use Google Workspace with Gemini within Google Slides to prepare a presentation outlining their social media campaign strategy
+- [ ] **A)** Use NotebookLM to upload past successful marketing campaigns and analyze their core strategic elements.
+- [ ] **B)** Use Gemini for Google Workspace within Google Slides to structure a full campaign strategy deck.
 - [x] **C)** Use the Gemini app to create taglines and social media post drafts that align with their campaign goals and target audience
-- [ ] **D)** Create a custom Gem in Gemini Advanced with specific brand guidelines and target audience profiles
+- [ ] **D)** Create a custom Gem in Gemini Advanced preloaded with brand guidelines and target audience profiles.
 
 **✅ Correct Answer:** **C) Use the Gemini app to create taglines and social media post drafts that align with their campaign goals and target audience**
 
@@ -1427,7 +1427,7 @@ Connecting Vertex AI (Gemini Enterprise Agent Platform) agents with Google Cloud
 
 - [x] **A)** Google Cloud's emphasis on an open approach within its AI offerings.
 - [ ] **B)** Google Cloud's use of pre-trained agents only within Workspace environments.
-- [ ] **C)** Google Cloud's preference for single-stack proprietary models for performance.
+- [ ] **C)** Google Cloud's use of pre-trained agents integrated within Workspace environments.
 - [ ] **D)** Google Cloud's focus on bundling AI features exclusively with managed databases.
 
 **✅ Correct Answer:** **A) Google Cloud's emphasis on an open approach within its AI offerings.**
@@ -1520,10 +1520,10 @@ Plugins in Google Cloud agent architecture enable teams to add new modular skill
 
 #### Q78. A global retail bank is building a Customer Experience (CX) virtual agent using Google Cloud. The leadership wants to ensure strict regulatory compliance and exact identity verification while maintaining conversational flexibility. What is the primary advantage of adopting a 'hybrid' approach that combines deterministic dialogue rules with generative AI?
 
-- [ ] **A)** It eliminates the need for human agents across the entire contact center.
+- [ ] **A)** It replaces live human escalation workflows across most customer channels.
 - [ ] **B)** It restricts the virtual agent to static scripts, removing natural dialogue.
 - [x] **C)** It pairs deterministic compliance control with generative conversational flexibility.
-- [ ] **D)** It bypasses data security checks and reduces infrastructure memory usage to zero.
+- [ ] **D)** It defers security validation checks to minimize infrastructure memory overhead.
 
 **✅ Correct Answer:** **C) It pairs deterministic compliance control with generative conversational flexibility.**
 
@@ -1712,7 +1712,7 @@ Fine-tuning is appropriate when the model needs to learn specific behaviors, sty
 
 #### Q88. Why is human evaluation still important for assessing generative AI outputs?
 
-- [ ] **A)** Automatic metrics are always inaccurate for text tasks
+- [ ] **A)** Automatic metrics measure token cost rather than output quality
 - [x] **B)** Automatic metrics miss nuance, tone, and appropriateness
 - [ ] **C)** Human evaluation is faster and cheaper than automation
 - [ ] **D)** Industry regulators prohibit automated model evaluation
@@ -1846,7 +1846,7 @@ Low temperature (close to 0) makes the model deterministic and consistent, choos
 #### Q95. A news organization built a generative AI system to create article summaries. They want to measure how well their model's summaries capture the essential information from the original articles compared to summaries written by professional editors. They have a test set of 1,000 articles with editor-written summaries. What evaluation approach should they use?
 
 - [x] **A)** Compare BLEU scores against editor summaries
-- [ ] **B)** Measure only the model inference latency
+- [ ] **B)** Measure the model inference latency and token throughput
 - [ ] **C)** Count the total words in generated summaries
 - [ ] **D)** Check if summaries contain the article title
 
@@ -1883,10 +1883,10 @@ Grounding ensures the model only pulls information from the company's internal s
 
 #### Q97. A data scientist at a publishing company is using an LLM to answer customer inquiries about newly released books. However, the model returns outdated information due to its training cutoff. What should the team implement to fix this issue?
 
-- [ ] **A)** RAG applies auto-labeling to newly published content for classification.
-- [ ] **B)** RAG reduces token usage by compressing historical data into prompt templates.
+- [ ] **A)** Set the model temperature parameter to zero for deterministic token predictions.
+- [ ] **B)** Retrain the base foundation model from scratch using historical publishing data.
 - [x] **C)** RAG enables the LLM to retrieve relevant and up-to-date information from knowledge sources.
-- [ ] **D)** RAG uses feedback loops to continuously adjust the model's creativity settings.
+- [ ] **D)** Deploy a smaller, faster model variant with lower parameter counts for quicker replies.
 
 **✅ Correct Answer:** **C) RAG enables the LLM to retrieve relevant and up-to-date information from knowledge sources.**
 
@@ -2247,7 +2247,7 @@ Free-form natural-language text doesn't follow a fixed schema: sentences vary in
 #### Q116. A data scientist at a hospital is deploying a gen AI model to help radiologists identify anomalies in imaging results. To ensure the solution aligns with responsible AI principles and earns clinician trust, which consideration is most essential?
 
 - [ ] **A)** Allowing the model to override clinician judgment for faster decisions
-- [ ] **B)** Optimizing the model only for novel and creative diagnoses
+- [ ] **B)** Optimizing the model primarily for novel and creative diagnoses
 - [x] **C)** Ensuring the system provides explanations for its recommendations
 - [ ] **D)** Avoiding visibility into the model's internal logic to simplify compliance
 
@@ -2284,10 +2284,10 @@ Transparency and explainability are critical for building trust in automated sys
 
 #### Q118. A healthcare startup is deploying a generative AI tool to assist clinicians by summarizing patient records and suggesting follow-up actions. To support responsible AI use, what should the team prioritize to ensure accountability in decision-making?
 
-- [ ] **A)** Ensure the model's internal logic remains confidential to prevent user influence
+- [ ] **A)** Disable model output caching so clinicians manually re-enter every patient prompt.
 - [x] **B)** Implement explainability features that help users understand how the system reaches its conclusions
-- [ ] **C)** Allow the model to generate suggestions autonomously without requiring human validation
-- [ ] **D)** Focus exclusively on generating innovative summaries, regardless of factual accuracy
+- [ ] **C)** Keep the model weights proprietary to prevent unauthorized external inspection.
+- [ ] **D)** Limit the tool to generating static summaries without suggesting clinical actions.
 
 **✅ Correct Answer:** **B) Implement explainability features that help users understand how the system reaches its conclusions**
 
@@ -2379,7 +2379,7 @@ Labeled data refers to datasets that include input-output pairs, where each data
 
 #### Q123. A financial services company is deploying a generative AI model to assist with customer onboarding and wants to reduce the risk of prompt injection attacks and unauthorized data exposure. Which Google-recommended security strategy should they implement to protect their AI systems end-to-end?
 
-- [ ] **A)** Store model training data only in a local spreadsheet for simplicity
+- [ ] **A)** Store model training data in a shared local spreadsheet for quick team access
 - [ ] **B)** Disable all IAM roles to avoid complex misconfiguration issues
 - [x] **C)** Adopt the Secure AI Framework to embed end-to-end AI protections
 - [ ] **D)** Rely solely on rate limiting to mitigate prompt manipulation attacks
@@ -2437,7 +2437,7 @@ A structured change management and training plan ensures employees are equipped 
 #### Q126. An AI project manager at a digital publishing company has deployed a generative AI tool to help editors generate article summaries faster. According to Google Cloud-recommended best practices, how should the team assess the effectiveness of this deployment?
 
 - [ ] **A)** Track how often editors interact with the tool, regardless of result quality
-- [ ] **B)** Assume the tool improves productivity based on internal feedback alone
+- [ ] **B)** Measure system infrastructure metrics like API latency and service availability
 - [x] **C)** Compare the solution's performance against predefined business metrics and KPIs
 - [ ] **D)** Measure only system metrics like latency and availability
 
@@ -2455,10 +2455,10 @@ Evaluating the impact of a generative AI solution requires tying performance to 
 
 #### Q127. What is the officially recommended organizational approach for enterprises to effectively implement generative AI across their operations?
 
-- [ ] **A)** Adopt a purely top-down strategy exclusively driven and dictated by executive leadership.
-- [ ] **B)** Rely strictly on grassroots bottom-up experimentation without an overarching corporate governance plan.
+- [ ] **A)** A top-down executive mandate instructing all departments to deploy standardized AI tools immediately.
+- [ ] **B)** A bottom-up innovation model where engineering teams build isolated prototypes without oversight.
 - [x] **C)** Combine a top-down strategic vision from leadership with bottom-up input and use-case discovery from frontline teams.
-- [ ] **D)** Immediately adopt the newest generative AI model released on the market regardless of business alignment.
+- [ ] **D)** Outsourcing all generative AI strategy and operational workflows to third-party consulting vendors.
 
 **✅ Correct Answer:** **C) Combine a top-down strategic vision from leadership with bottom-up input and use-case discovery from frontline teams.**
 
@@ -2477,7 +2477,7 @@ Google Cloud recommends combining a top-down strategic vision (executive alignme
 - [ ] **A)** They have limited understanding of daily operations and provide an external perspective.
 - [x] **B)** Their proximity to daily workflows helps identify real friction points and high-value uses.
 - [ ] **C)** They should be tasked solely with managing low-level GPU hardware provisioning and networking.
-- [ ] **D)** They ensure that generative AI models operate completely without any human oversight.
+- [ ] **D)** They ensure that generative AI models operate autonomously with minimal human review.
 
 **✅ Correct Answer:** **B) Their proximity to daily workflows helps identify real friction points and high-value uses.**
 
