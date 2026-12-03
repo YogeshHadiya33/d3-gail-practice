@@ -1294,10 +1294,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "You want responses to include citations from your company knowledge base. Which Vertex AI (Gemini Enterprise Agent Platform) feature directly supports this?",
     options: [
-      "Model fine-tuning with knowledge base data",
-      "Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
-      "Increasing context window size",
-      "Using system instructions only",
+      "Model fine-tuning with internal knowledge base data",
+      "Grounding with Vertex AI Search",
+      "Increasing the model context window size for prompts",
+      "Using detailed system instructions without retrieval"
     ],
     correctIndex: 1,
     explanation:
@@ -1317,10 +1317,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Your GenAI application will make loan approval recommendations. Which responsible AI consideration is MOST critical?",
     options: [
-      "Minimizing token costs",
+      "Minimizing token inference costs",
       "Ensuring fairness and bias mitigation",
-      "Maximizing response speed",
-      "Using the largest available model",
+      "Maximizing model response speed",
+      "Using the largest available model"
     ],
     correctIndex: 1,
     explanation:
@@ -1339,10 +1339,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     topicId: "llm-basics",
     question: "What happens when you set temperature to 0 in a Gemini API call?",
     options: [
-      "The model refuses to generate responses",
-      "Responses become more deterministic and consistent",
-      "The model generates longer responses",
-      "Token costs are reduced",
+      "The model refuses to generate any responses",
+      "Responses become deterministic and consistent",
+      "The model generates much longer responses",
+      "Input and output token costs are reduced"
     ],
     correctIndex: 1,
     explanation:
@@ -1385,10 +1385,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is the primary purpose of tokenization in large language models?",
     options: [
-      "To encrypt the input data for security",
-      "To break text into smaller units the model can process",
+      "To encrypt the input prompt data for security",
+      "To split text into smaller units for processing",
       "To translate text into different languages",
-      "To compress the data for faster processing"
+      "To compress the data for faster transmission"
     ],
     correctIndex: 1,
     explanation:
@@ -1431,10 +1431,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "When should you consider fine-tuning a model instead of using prompt engineering?",
     options: [
-      "When you need quick results with minimal setup",
-      "When the model needs to learn a specific style, domain, or task that prompts cannot achieve",
-      "When you want to reduce token costs",
-      "When you need to update the model's knowledge cutoff"
+      "When you need quick results with minimal engineering setup",
+      "When the model needs specialized style or syntax that prompts miss",
+      "When you want to reduce per-token API inference costs",
+      "When you need to update the model with breaking news facts"
     ],
     correctIndex: 1,
     explanation:
@@ -1477,10 +1477,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Which statement best describes the difference between Gemini and Gemma models?",
     options: [
-      "Gemini is for text only, Gemma is multimodal",
-      "Gemini is API-accessed and managed, Gemma is open-weight for self-hosting",
-      "Gemma is more powerful than Gemini",
-      "Gemini requires on-premise deployment, Gemma is cloud-only"
+      "Gemini is for text only, while Gemma is fully multimodal",
+      "Gemini is managed via API; Gemma is open-weight for self-hosting",
+      "Gemma is larger and more capable than Gemini Pro",
+      "Gemini requires on-premise servers, while Gemma is cloud-only"
     ],
     correctIndex: 1,
     explanation:
@@ -1501,9 +1501,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "In a RAG (Retrieval-Augmented Generation) system, what happens during the 'Augmentation' step?",
     options: [
       "The model is fine-tuned with retrieved data",
-      "Retrieved information is added to the prompt context",
+      "Retrieved facts are added to the prompt context",
       "The model generates multiple response options",
-      "Data is stored in a vector database"
+      "Raw documents are stored in a vector database"
     ],
     correctIndex: 1,
     explanation:
@@ -1546,10 +1546,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is a 'context window' in large language models?",
     options: [
-      "The user interface for entering prompts",
-      "The maximum number of tokens (input + output) a model can process in one call",
-      "The time limit for API responses",
-      "The number of users who can access the model simultaneously"
+      "The web user interface used for entering and testing prompts",
+      "The maximum combined input and output tokens in one call",
+      "The timeout duration limit for model API responses",
+      "The maximum concurrent users allowed to query the model"
     ],
     correctIndex: 1,
     explanation:
@@ -1569,10 +1569,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Why is human evaluation still important for assessing generative AI outputs?",
     options: [
-      "Automatic metrics are always inaccurate",
-      "Automatic metrics cannot capture all aspects of quality like creativity and appropriateness",
-      "Human evaluation is faster than automatic metrics",
-      "Regulators require only human evaluation"
+      "Automatic metrics are always inaccurate for text tasks",
+      "Automatic metrics miss nuance, tone, and appropriateness",
+      "Human evaluation is faster and cheaper than automation",
+      "Industry regulators prohibit automated model evaluation"
     ],
     correctIndex: 1,
     explanation:
@@ -1592,10 +1592,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Which Vertex AI (Gemini Enterprise Agent Platform) tool helps automate and manage ML workflows?",
     options: [
-      "Model Garden",
-      "Agent Builder",
-      "Vertex AI (Gemini Enterprise Agent Platform) Pipelines",
-      "Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)"
+      "Vertex AI Model Garden (Model catalog)",
+      "Vertex AI Agent Builder (Agent studio)",
+      "Vertex AI Pipelines (ML workflow orchestration)",
+      "Vertex AI Studio (Prompt prototyping console)"
     ],
     correctIndex: 2,
     explanation:
@@ -1615,10 +1615,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is 'prompt chaining'?",
     options: [
-      "Using multiple API keys for redundancy",
-      "Creating complex interactions where each prompt builds on the output of the previous one",
-      "Encrypting prompts for security",
-      "Running multiple models in parallel"
+      "Using multiple API keys for high-availability redundancy",
+      "Linking sequential prompts where each output feeds the next",
+      "Encrypting prompt payloads for end-to-end data security",
+      "Running multiple foundation models in parallel on one input"
     ],
     correctIndex: 1,
     explanation:
@@ -1638,10 +1638,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is 'HITL' in the context of AI systems?",
     options: [
-      "High-Intensity Training Loop",
-      "Human-In-The-Loop: human oversight in AI processes",
-      "Hybrid Intelligence Transfer Learning",
-      "Hardware Integration Testing Layer"
+      "High-Intensity Training Loop for neural networks",
+      "Human-In-The-Loop oversight in AI workflows",
+      "Hybrid Intelligence Transfer Learning pipelines",
+      "Hardware Integration Testing Layer for TPUs"
     ],
     correctIndex: 1,
     explanation:
@@ -1684,10 +1684,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is the ReAct framework in prompt engineering?",
     options: [
-      "A JavaScript library for AI interfaces",
-      "A framework combining Reasoning and Acting for dynamic problem-solving",
-      "A method for reducing model response time",
-      "A technique for training reactive models"
+      "A JavaScript library for building AI chat interfaces",
+      "A framework combining Reasoning and Acting with tools",
+      "A caching method for reducing model response latency",
+      "A training technique for building reactive classifiers"
     ],
     correctIndex: 1,
     explanation:
@@ -1707,10 +1707,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Which framework does Google Cloud provide for building and maintaining secure AI systems?",
     options: [
-      "HITL Framework",
+      "HITL (Human-In-The-Loop Framework)",
       "SAIF (Secure AI Framework)",
-      "RLHF Protocol",
-      "RAG Security Model"
+      "RLHF (Human Feedback Protocol)",
+      "DLP (Data Loss Prevention Model)"
     ],
     correctIndex: 1,
     explanation:
@@ -1730,10 +1730,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is NotebookLM?",
     options: [
-      "A Jupyter notebook extension for Google Cloud",
-      "An AI-first notebook grounded in your own documents for research and summarization",
-      "A code editor for machine learning",
-      "A model training interface"
+      "A managed Jupyter notebook extension for Google Cloud",
+      "A source-grounded AI notebook for research and synthesis",
+      "A cloud IDE code editor for machine learning engineers",
+      "A graphical interface for distributed model pre-training"
     ],
     correctIndex: 1,
     explanation:
@@ -1753,10 +1753,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is the difference between pre-training and fine-tuning?",
     options: [
-      "Pre-training uses labeled data, fine-tuning uses unlabeled data",
-      "Pre-training is initial training on large datasets, fine-tuning adapts the model to specific tasks",
-      "Pre-training is faster than fine-tuning",
-      "There is no difference; they are the same process"
+      "Pre-training uses labeled data; fine-tuning uses unlabeled data",
+      "Pre-training builds broad knowledge; fine-tuning adapts to a task",
+      "Pre-training is faster and cheaper than parameter fine-tuning",
+      "There is no difference; both terms refer to the same process"
     ],
     correctIndex: 1,
     explanation:
@@ -1776,10 +1776,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is Vertex AI (Gemini Enterprise Agent Platform) Feature Store used for?",
     options: [
-      "Storing model weights and parameters",
-      "Managing and serving ML features consistently across training and serving",
-      "Hosting web applications",
-      "Version control for code"
+      "Storing foundation model weights and checkpoints",
+      "Managing and serving ML features for training and inference",
+      "Hosting static web applications and frontend assets",
+      "Providing distributed Git version control for ML code"
     ],
     correctIndex: 1,
     explanation:
@@ -1822,10 +1822,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is LoRA in the context of model fine-tuning?",
     options: [
-      "A type of neural network architecture",
-      "Low-Rank Adaptation: a parameter-efficient fine-tuning method",
-      "A learning rate adjustment technique",
-      "A model evaluation metric"
+      "A type of transformer neural network architecture",
+      "Low-Rank Adaptation for parameter-efficient fine-tuning",
+      "A dynamic learning-rate scheduling technique",
+      "An automated metric for evaluating text summarization"
     ],
     correctIndex: 1,
     explanation:
@@ -1845,10 +1845,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "What is Agentspace in Google Cloud?",
     options: [
-      "A development environment for coding",
-      "A centralized platform to manage AI agents using company data",
-      "A virtual machine hosting service",
-      "A database management system"
+      "A cloud-based IDE environment for software coding",
+      "A central platform for AI agents over enterprise data",
+      "A managed virtual machine hosting infrastructure service",
+      "A relational database management system for SQL"
     ],
     correctIndex: 1,
     explanation:
@@ -1891,10 +1891,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A company is evaluating the use of large language models (LLMs) to enhance its operations and customer interactions. What is a primary characteristic of LLMs?",
     options: [
-      "LLMs excel in highly specific technical tasks requiring deep, singular domain expertise",
-      "LLMs learn and generalize effectively from small datasets for niche applications",
-      "LLMs have strong inherent logical reasoning and problem-solving abilities without extra prompting",
-      "LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks"
+      "LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise",
+      "LLMs learn and generalize effectively from very small datasets for niche applications",
+      "LLMs have strong inherent logical reasoning abilities without any extra prompting",
+      "LLMs train on vast datasets, enabling broad language understanding across many tasks"
     ],
     correctIndex: 3,
     explanation:
@@ -1938,9 +1938,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A company wants to use generative AI to automate complex workflows and improve decision-making across its various departments. They are considering implementing AI agents as a key component of their strategy. What is the primary function of an AI agent in a gen AI system?",
     options: [
       "To provide the computing power for training and running advanced AI models",
-      "To be the user interface for interacting with AI models",
-      "To be a smart system that can analyze, use tools, and make decisions to reach goals",
-      "To be a central storage place for the data that AI models use"
+      "To serve as the primary user interface for interacting with AI models",
+      "To analyze situations, use tools, and make decisions to reach goals",
+      "To act as a central storage repository for the data that AI models use"
     ],
     correctIndex: 2,
     explanation:
@@ -2029,10 +2029,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A grocery store chain has data in several internal systems like sales, inventory, and marketing. Employees waste time searching these systems for information on product performance, stock, and campaign effectiveness. They need a central way to easily access and understand data across these systems for better decisions and efficiency. Which Google Cloud offering should they use?",
     options: [
-      "Google Workspace with Gemini",
-      "Gemini Enterprise",
-      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
-      "Conversational Agents"
+      "Google Workspace with Gemini (Productivity apps)",
+      "Gemini Enterprise (Custom agent workspace)",
+      "Vertex AI Search (Enterprise Agent Search)",
+      "Conversational Agents (Contact center chatbots)"
     ],
     correctIndex: 2,
     explanation:
@@ -2052,10 +2052,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A tech company has separate teams using different tools for their machine learning projects, causing duplicated work and scaling issues. They need a central platform to manage all their AI development, deployment, and monitoring efficiently. Which Google Cloud offering should they use?",
     options: [
-      "Cloud Functions",
+      "Cloud Functions (Event-driven serverless functions)",
       "Vertex AI (Gemini Enterprise Agent Platform)",
-      "Gemini Enterprise",
-      "BigQuery"
+      "Gemini Enterprise (Knowledge worker portal)",
+      "BigQuery (Serverless SQL analytics warehouse)"
     ],
     correctIndex: 1,
     explanation:
@@ -2075,8 +2075,8 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A software company's AI chatbot struggles to answer customer questions about recently released features because this information is not in its original training data. Customers are getting inaccurate answers, increasing support agent workload. The company wants the chatbot to use the latest product documentation to give accurate, up-to-date responses without retraining the entire model. Which technique should they use?",
     options: [
-      "Fine-tuning",
-      "Prompt engineering",
+      "Supervised fine-tuning (SFT)",
+      "Prompt engineering (Zero-shot)",
       "Retrieval-augmented generation (RAG)",
       "Human-in-the-loop (HITL)"
     ],
@@ -2190,10 +2190,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "An organization is seeking to improve how its employees access and use internal company information scattered across various systems. They want to provide their knowledge workers with tools that can understand and use this data to enhance productivity and decision-making. What is a key benefit of using Gemini Enterprise in this scenario?",
     options: [
-      "Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots",
-      "Gemini Enterprise directly manages the underlying infrastructure and hardware required for AI model training",
-      "Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources",
-      "Gemini Enterprise is mainly designed for building and deploying custom machine learning models for predictive analytics"
+      "Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots.",
+      "Gemini Enterprise directly manages the underlying hardware clusters required for foundation model training.",
+      "Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.",
+      "Gemini Enterprise is mainly designed for building and deploying custom predictive ML models over SQL tables."
     ],
     correctIndex: 2,
     explanation:
@@ -2326,10 +2326,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A research scientist wants to use Veo to visualize live, fluctuating data streams on a real-time dashboard. Why would Veo be a poor choice for this particular task?",
     options: [
-      "Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data",
-      "Veo may lack specific scientific visualization styles needed for accurate data representation",
-      "Veo use for this scenario would require too many computational resources",
-      "Veo is designed for short-form video, not continuous, long-duration live data displays"
+      "Veo creates clips from prompts and cannot dynamically visualize live data",
+      "Veo lacks the specific scientific chart styles needed for data plots",
+      "Veo requires excessive compute resources for real-time rendering",
+      "Veo is limited to short clips rather than continuous live displays"
     ],
     correctIndex: 0,
     explanation:
@@ -2349,10 +2349,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A company sells custom-designed phone cases on their website. How should Imagen be effectively used?",
     options: [
-      "To generate realistic images of phone cases on devices from text descriptions of designs",
-      "To analyze customer feedback to identify popular phone case design trends",
-      "To predict demand for different phone case designs based on sales data",
-      "To transcribe customer audio feedback on prototypes of phone case designs"
+      "To generate realistic images of phone cases from text descriptions",
+      "To analyze customer feedback and identify popular design trends",
+      "To forecast future demand for phone case designs from sales data",
+      "To transcribe customer audio feedback on phone case prototypes"
     ],
     correctIndex: 0,
     explanation:
@@ -2373,9 +2373,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A company lacks extensive in-house machine learning and AI expertise. How does Google Cloud democratize AI?",
     options: [
       "By offering exclusive access to its most powerful AI models for high-spending clients",
-      "By providing fully automated AI solutions requiring no technical user input",
-      "By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs",
-      "By offering free custom AI solution development and deployment for all businesses"
+      "By providing fully automated AI solutions that require no technical user input at all",
+      "By offering a unified platform with low-code tools, pre-trained models, and simple APIs",
+      "By providing free custom AI solution development and deployment for all businesses"
     ],
     correctIndex: 2,
     explanation:
@@ -2419,9 +2419,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A healthcare company has a large language model that performs well on general medical queries but struggles with their specific internal medical coding system. They have a dataset of 10,000 correctly coded patient records. The company wants to adapt the model to accurately use their internal coding system while maintaining its general medical knowledge. Which approach should they use?",
     options: [
       "Supervised fine-tuning with their internal coding dataset",
-      "Increasing the model's temperature parameter",
+      "Increasing the model temperature sampling parameter",
       "Using prompt engineering with few-shot examples",
-      "Switching to a larger pre-trained model"
+      "Switching to a larger general pre-trained model"
     ],
     correctIndex: 0,
     explanation:
@@ -2464,10 +2464,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A legal firm uses a language model to draft standard contract clauses. They need the output to be highly consistent and predictable, using well-established legal language with minimal variation. Which temperature setting should they use?",
     options: [
-      "Temperature = 0.0 (or very low, e.g., 0.1)",
+      "Temperature = 0.0 (deterministic)",
       "Temperature = 0.5 (moderate)",
-      "Temperature = 1.0 (high)",
-      "Temperature = 2.0 (very high)"
+      "Temperature = 1.0 (balanced)",
+      "Temperature = 2.0 (creative)"
     ],
     correctIndex: 0,
     explanation:
@@ -2487,10 +2487,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A news organization built a generative AI system to create article summaries. They want to measure how well their model's summaries capture the essential information from the original articles compared to summaries written by professional editors. They have a test set of 1,000 articles with editor-written summaries. What evaluation approach should they use?",
     options: [
-      "Compare BLEU scores between generated and editor summaries",
-      "Only measure the model's inference speed",
-      "Count the number of words in generated summaries",
-      "Check if generated summaries contain the article title"
+      "Compare BLEU scores against editor summaries",
+      "Measure only the model inference latency",
+      "Count the total words in generated summaries",
+      "Check if summaries contain the article title"
     ],
     correctIndex: 0,
     explanation:
@@ -2533,10 +2533,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A biomedical lab wants to reduce the manual effort spent reviewing clinical trial documents by enabling researchers to ask natural language questions and receive summarized answers. The solution should require minimal coding. What should the team use?",
     options: [
-      "Use Vertex AI (Gemini Enterprise Agent Platform) Agent Builder to create a custom AI agent.",
-      "Use Cloud Vision API to extract images and diagrams from the research files.",
-      "Use Gemini for Workspace to enable AI-powered document editing and suggestions.",
-      "Use BigQuery ML to generate summaries based on word frequency patterns."
+      "Use Vertex AI Agent Builder to create a custom AI agent.",
+      "Use Cloud Vision API to extract diagrams from the files.",
+      "Use Gemini for Workspace for AI document editing.",
+      "Use BigQuery ML to summarize based on word frequency."
     ],
     correctIndex: 0,
     explanation:
@@ -2604,8 +2604,8 @@ export const PRACTICE_QUESTIONS: Question[] = [
     options: [
       "Use few-shot prompting.",
       "Adjust the top-p parameter.",
-      "Ground the model using their internal documents.",
-      "Fine-tune with external datasets."
+      "Ground with internal docs.",
+      "Fine-tune on external data."
     ],
     correctIndex: 2,
     explanation:
@@ -2671,10 +2671,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "An AI product manager at a logistics firm is exploring the use of large language models (LLMs) to improve customer communication and automate responses to shipment queries. What is a core capability that makes LLMs suitable for this task?",
     options: [
-      "LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks.",
-      "LLMs rely on small, curated datasets for better precision in domain-specific scenarios.",
-      "LLMs specialize in scientific and mathematical problem solving without needing real-world examples.",
-      "LLMs automatically self-optimize their outputs over time without fine-tuning or intervention."
+      "LLMs train on vast datasets, enabling broad language understanding across tasks.",
+      "LLMs rely on small, curated datasets for better precision in niche scenarios.",
+      "LLMs specialize in mathematical solving without needing real-world examples.",
+      "LLMs self-optimize their weights over time without fine-tuning or prompts."
     ],
     correctIndex: 0,
     explanation:
@@ -2832,10 +2832,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A machine learning engineer at a healthcare startup notices that different teams are independently training models, storing datasets in separate environments, and using inconsistent evaluation methods. The organization wants a unified platform to streamline model development, training, deployment, and monitoring. What should they adopt?",
     options: [
-      "Cloud Run",
-      "Gemini in Google Sheets",
+      "Cloud Run (Managed serverless container platform)",
+      "Gemini in Google Sheets (Spreadsheet AI assistant)",
       "Vertex AI (Gemini Enterprise Agent Platform)",
-      "Google Cloud Pub/Sub"
+      "Google Cloud Pub/Sub (Asynchronous messaging bus)"
     ],
     correctIndex: 2,
     explanation:
@@ -3085,10 +3085,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A data engineer at a transportation company wants employees to easily access insights spread across dispatch logs, maintenance reports, and customer feedback tools. Currently, staff must manually check each system, slowing response times. What should the engineer implement to unify data access across platforms using gen AI?",
     options: [
-      "Google Cloud Vision",
-      "Gemini Code Assist",
-      "Gemini for Google Workspace",
-      "Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)"
+      "Google Cloud Vision (Image analysis & OCR API)",
+      "Gemini Code Assist (IDE developer coding copilot)",
+      "Gemini for Google Workspace (Docs, Gmail & Slides AI)",
+      "Vertex AI Search (Enterprise Agent Search)"
     ],
     correctIndex: 3,
     explanation:
@@ -3108,10 +3108,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A support administrator at a telecom provider is tasked with improving customer service operations across live chat, email, and voice channels. The company wants to modernize its contact center using AI to ensure secure, seamless, and scalable interactions across all support methods. What Google Cloud offering should they use?",
     options: [
-      "Vertex AI Platform (Gemini Enterprise Agent Platform)",
-      "Dialogflow CX",
-      "Google Cloud Contact Center as a Service",
-      "BigQuery Studio"
+      "Vertex AI Platform (ML lifecycle)",
+      "Dialogflow CX (Conversational flows)",
+      "Google Cloud CCaaS (Contact center)",
+      "BigQuery Studio (SQL analytics)"
     ],
     correctIndex: 2,
     explanation:
@@ -3131,10 +3131,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "An e-commerce data analyst proposes using multimodal search features—such as visual, voice, and text input—to help customers find products more easily. What is a primary business outcome of this strategy?",
     options: [
-      "Improved customer engagement and product discovery leading to increased satisfaction and potential sales.",
-      "Reduced time spent by employees tagging product metadata for SEO optimization.",
-      "Enhanced backend integration between inventory systems and product catalogs.",
-      "Improved fraud detection and prevention for high-value product transactions."
+      "Improved customer engagement and product discovery driving sales.",
+      "Reduced time spent by employees tagging metadata for SEO.",
+      "Enhanced backend integration between inventory and catalogs.",
+      "Improved fraud detection for high-value product transactions."
     ],
     correctIndex: 0,
     explanation:
@@ -3155,9 +3155,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A media company is using generative AI to summarize customer reviews for its video streaming service. The summaries often miss subtle humor or exaggeration, leading to misrepresentation of the reviewer's tone. What should the team do to improve the accuracy of these summaries?",
     options: [
       "Apply few-shot prompting to shorten and simplify customer feedback.",
-      "Incorporate a human-in-the-loop (HITL) process to refine the model's output.",
-      "Lower the top-p value to reduce the randomness of the generated summaries.",
-      "Fine-tune the model on factual news articles for better summarization control."
+      "Incorporate a human-in-the-loop process to review and refine outputs.",
+      "Lower the top-p value to reduce the randomness of generated summaries.",
+      "Fine-tune the model on factual news articles for tighter style control."
     ],
     correctIndex: 1,
     explanation:
@@ -3200,10 +3200,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A legal tech startup deploys a generative AI assistant to help law firms answer client questions about recent case rulings. The assistant is producing outdated or incomplete answers because it lacks access to recent court documents. The team wants a solution that allows the assistant to use current legal sources without retraining the model. What approach should they take?",
     options: [
-      "Model distillation",
-      "Embedding visualization",
-      "Retrieval-augmented generation (RAG)",
-      "Data labeling"
+      "Knowledge model distillation",
+      "Vector embedding visualization",
+      "Retrieval-augmented generation",
+      "Supervised data labeling"
     ],
     correctIndex: 2,
     explanation:
@@ -3270,9 +3270,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A financial services company is deploying a generative AI model to assist with customer onboarding and wants to reduce the risk of prompt injection attacks and unauthorized data exposure. Which Google-recommended security strategy should they implement to protect their AI systems end-to-end?",
     options: [
       "Store model training data only in a local spreadsheet for simplicity",
-      "Disable all IAM roles to avoid misconfiguration issues",
-      "Adopt the Secure AI Framework (SAIF) to embed protections throughout the AI lifecycle",
-      "Rely solely on rate limiting to mitigate advanced prompt manipulation"
+      "Disable all IAM roles to avoid complex misconfiguration issues",
+      "Adopt the Secure AI Framework to embed end-to-end AI protections",
+      "Rely solely on rate limiting to mitigate prompt manipulation attacks"
     ],
     correctIndex: 2,
     explanation:
@@ -3316,9 +3316,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A system administrator is helping the HR department build an AI assistant that can answer questions about HR policies, PTO rules, and remote work procedures. These documents are frequently updated and stored in Google Cloud Storage. What is the main advantage of using RAG APIs for this use case?",
     options: [
       "They automatically group similar employee questions to reduce duplicate chatbot responses.",
-      "They allow the team to analyze user behavior and improve the chatbot's personality settings.",
-      "They enable the generative AI model to retrieve the most up-to-date and relevant information from the policy documents in real-time.",
-      "They fine-tune the model using internal documentation to generate more personalized summaries."
+      "They allow the team to analyze user behavior and adjust the chatbot's personality settings.",
+      "They let the model retrieve up-to-date, relevant facts from policy documents in real time.",
+      "They fine-tune the model weights using internal docs to generate personalized summaries."
     ],
     correctIndex: 2,
     explanation:
@@ -3338,10 +3338,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A regional healthcare organization with limited technical staff wants to integrate AI into their patient support system. They hope to leverage AI capabilities without hiring a team of machine learning engineers. How does Google Cloud support such organizations in adopting AI?",
     options: [
-      "By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs",
-      "By requiring users to manually fine-tune foundation models using Python-based notebooks",
-      "By offering an on-premises AI infrastructure package with custom GPU configurations",
-      "By limiting AI access to certified developers with verified experience in MLOps"
+      "By offering a unified platform with low-code tools, pre-trained models, and APIs",
+      "By requiring teams to manually fine-tune foundation models in Python notebooks",
+      "By offering an on-premises AI infrastructure package with custom GPU clusters",
+      "By limiting AI access to certified developers with deep MLOps experience"
     ],
     correctIndex: 0,
     explanation:
@@ -3407,10 +3407,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A retail chain wants to help employees and customers find inventory details and product specs faster across their website and internal systems. Which Google Cloud gen AI solution best supports this?",
     options: [
-      "Gemini for Workspace",
-      "Vertex AI (Gemini Enterprise Agent Platform) Translation API",
-      "Pre-built RAG with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)",
-      "Cloud Vision API"
+      "Gemini for Google Workspace (Productivity & office AI)",
+      "Vertex AI Translation API (Multilingual text translation)",
+      "Pre-built RAG with Vertex AI Search (Enterprise search)",
+      "Cloud Vision API (Pre-trained image labeling & OCR)"
     ],
     correctIndex: 2,
     explanation:
@@ -3545,10 +3545,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A government agency is deploying an AI chatbot to provide up-to-date information about policies and legal procedures. The LLM used has a knowledge cutoff and sometimes returns outdated answers. How can the agency solve this?",
     options: [
-      "RAG helps filter sensitive content from the model's outputs.",
-      "RAG allows the model to retrieve real-time and current information from external sources.",
-      "RAG enhances response formatting using zero-shot prompting.",
-      "RAG boosts creativity by sampling from earlier conversation threads."
+      "RAG automatically filters sensitive PII content from model outputs.",
+      "RAG lets the model retrieve current facts from external sources.",
+      "RAG enforces strict JSON formatting using zero-shot prompting.",
+      "RAG boosts creativity by sampling from earlier chat threads."
     ],
     correctIndex: 1,
     explanation:
@@ -3568,10 +3568,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A human resources team is launching an AI assistant to answer employee questions about benefits and leave policies, which are stored in Google Cloud Storage and updated weekly. What is the main benefit of using RAG APIs?",
     options: [
-      "They fine-tune the model using employee chat logs and usage behavior.",
-      "They allow the model to retrieve accurate and current information directly from source documents.",
-      "They generate visual dashboards of employee policy usage patterns.",
-      "They convert PDF documents into structured tables for analysis."
+      "They fine-tune the model using employee chat logs and behavior.",
+      "They let the model retrieve current facts directly from source docs.",
+      "They generate visual dashboards of employee policy usage trends.",
+      "They convert unstructured PDFs into relational tables for SQL."
     ],
     correctIndex: 1,
     explanation:
@@ -3615,9 +3615,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "An AI engineer at a retail chain wants to build a generative AI agent that can check current stock levels from a Cloud SQL database and respond to supply chain queries. What is the most cost-effective solution for live data access?",
     options: [
       "Train a large foundation model using AutoML with historical inventory logs.",
-      "Use Gemini Advanced to manually check stock through chat prompts.",
-      "Use Google Cloud databases and Vertex AI (Gemini Enterprise Agent Platform) for the agent to get live data.",
-      "Fine-tune a custom model with JSON snapshots of inventory files."
+      "Use Gemini Advanced to manually look up stock levels through chat prompts.",
+      "Connect Vertex AI agents directly to live Google Cloud SQL databases.",
+      "Fine-tune a custom model periodically with JSON snapshots of inventory."
     ],
     correctIndex: 2,
     explanation:
@@ -3660,10 +3660,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A CEO is hesitant to invest in generative AI because they believe it is merely a technology for building customer service chatbots. Which of the following examples best demonstrates to executive leadership that generative AI offers far greater strategic capabilities for their business?",
     options: [
-      "Counting the daily number of website visitors and graphing their geographic IP locations.",
-      "Scheduling team calendar invites and generating recurring reminders.",
-      "Creating photorealistic 3D imagery of new product prototypes based on text prompts and generating synthetic testing data.",
-      "Providing scripted, generic canned responses to all incoming customer email tickets."
+      "Counting daily website visitors and graphing their geographic IP locations.",
+      "Scheduling team calendar invites and generating recurring meeting reminders.",
+      "Creating 3D product prototypes from text and generating synthetic test data.",
+      "Providing scripted, generic canned responses to incoming email tickets."
     ],
     correctIndex: 2,
     explanation:
@@ -3706,10 +3706,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "When formulating an enterprise generative AI adoption roadmap, why is it critical for mid-level managers and individual contributors to be actively involved in discovering and prioritizing use cases?",
     options: [
-      "They have limited understanding of daily operations and can provide an unbiased external perspective.",
-      "Their proximity to daily workflows allows them to identify authentic operational friction points and impactful solutions.",
-      "They should be tasked solely with managing low-level GPU hardware provisioning and cloud networking.",
-      "They ensure that generative AI models operate without any human oversight or intervention."
+      "They have limited understanding of daily operations and provide an external perspective.",
+      "Their proximity to daily workflows helps identify real friction points and high-value uses.",
+      "They should be tasked solely with managing low-level GPU hardware provisioning and networking.",
+      "They ensure that generative AI models operate completely without any human oversight."
     ],
     correctIndex: 1,
     explanation:
@@ -3752,9 +3752,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Which of the following best describes the function and purpose of a 'reasoning loop' within an enterprise generative AI agent?",
     options: [
-      "It enforces a hardcoded, static prompt template that prevents the agent from calling any APIs.",
-      "It restricts the agent to providing one-word answers to minimize token consumption.",
-      "It guides the agent through an iterative process of observing environmental state, evaluating goals, taking action with tools, and reviewing outcomes.",
+      "It enforces a static prompt template that prevents the agent from calling APIs.",
+      "It restricts the agent to one-word answers to minimize token consumption.",
+      "It guides the agent to observe state, evaluate goals, act with tools, and review.",
       "It automates continuous model re-training on new user queries in real time."
     ],
     correctIndex: 2,
@@ -3914,8 +3914,8 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "Which of the following scenarios best illustrates the concept and architectural pattern of a 'multi-agent system' in enterprise generative AI?",
     options: [
       "A single foundation model configured with multiple system instructions and prompt prefixes.",
-      "A chatbot that utilizes multiple tools, such as an SQL database and a calculator, within a single turn.",
-      "A system where multiple specialized AI agents collaborate toward a complex shared objective, such as one agent searching flights, a second booking hotels, and a third validating corporate travel policy.",
+      "A chatbot that utilizes multiple tools, such as an SQL database and a calculator, in one turn.",
+      "A system where multiple specialized AI agents collaborate toward a shared complex objective.",
       "An AI model whose temperature parameter dynamically fluctuates depending on user sentiment."
     ],
     correctIndex: 2,
@@ -3937,9 +3937,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A global retail bank is building a Customer Experience (CX) virtual agent using Google Cloud. The leadership wants to ensure strict regulatory compliance and exact identity verification while maintaining conversational flexibility. What is the primary advantage of adopting a 'hybrid' approach that combines deterministic dialogue rules with generative AI?",
     options: [
       "It eliminates the need for human agents across the entire contact center.",
-      "It restricts the virtual agent strictly to pre-written static scripts, eliminating any natural dialogue.",
-      "It enables strict, deterministic control over transactional business rules and compliance while leveraging generative AI for flexible natural language understanding and empathy.",
-      "It completely bypasses all data security standards and reduces infrastructure memory usage to zero."
+      "It restricts the virtual agent to static scripts, removing natural dialogue.",
+      "It pairs deterministic compliance control with generative conversational flexibility.",
+      "It bypasses data security checks and reduces infrastructure memory usage to zero."
     ],
     correctIndex: 2,
     explanation:
@@ -3959,10 +3959,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "Why is high-performance, high-throughput storage (such as Cloud Storage and Filestore) a critical architectural pillar for generative AI infrastructure on Google Cloud?",
     options: [
-      "To provide an interactive graphical user interface for non-technical business leaders.",
-      "To store and efficiently stream massive training datasets to Cloud TPUs and GPUs, preventing processor starvation and I/O bottlenecks.",
+      "To provide an interactive graphical UI for non-technical business leaders.",
+      "To stream massive datasets to TPUs and GPUs without I/O bottlenecks.",
       "To automate legal regulatory compliance approvals without human review.",
-      "To eliminate the need for parameter-efficient fine-tuning (PEFT) and vector search."
+      "To eliminate the need for parameter-efficient fine-tuning and vector search."
     ],
     correctIndex: 1,
     explanation:
@@ -4005,10 +4005,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A multinational enterprise is modernizing operations: (1) Marketing wants to quickly draft video storyboards from text prompts, (2) Engineering needs a central hub to discover and deploy both open-weight and proprietary foundation models, and (3) Autonomous internal agents must communicate across different frameworks with partner agents. Which combination of Google Cloud capabilities fits best?",
     options: [
-      "Google Vids for video storyboarding; Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) for model discovery; Agent-to-Agent (A2A) protocol for cross-framework agent collaboration",
-      "Vertex AI Agent Builder for video generation; BigQuery ML for foundation model browsing; Model Garden for agent networking",
-      "Google Vids for multi-agent routing; Cloud SQL for model discovery; Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) for cross-framework communication",
-      "Model Garden for marketing video creation; A2A for model fine-tuning; Google Vids for agent security"
+      "Google Vids for video storyboarding; Model Garden for model discovery; Agent-to-Agent protocol for cross-framework collaboration",
+      "Vertex AI Agent Builder for video generation; BigQuery ML for model browsing; Model Garden for cross-framework agent networking",
+      "Google Vids for multi-agent routing; Cloud SQL for model discovery; Vertex AI Search for cross-framework agent communication",
+      "Model Garden for marketing video creation; Agent-to-Agent for fine-tuning; Google Vids for cross-framework agent security"
     ],
     correctIndex: 0,
     explanation:
@@ -4029,9 +4029,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "An engineering team has built a multi-step customer support AI agent using an open-source framework and now needs a fully managed Google Cloud runtime to deploy, scale, and manage agent sessions and memory in production without managing Kubernetes clusters. Which service should they use?",
     options: [
       "Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform)",
-      "Google AI Studio",
-      "Cloud Storage",
-      "BigQuery ML"
+      "Google AI Studio (Web-based prototyping sandbox with API keys)",
+      "Cloud Storage (Durable object storage for unstructured data files)",
+      "BigQuery ML (SQL-based machine learning in the data warehouse)"
     ],
     correctIndex: 0,
     explanation:
@@ -4074,10 +4074,10 @@ export const PRACTICE_QUESTIONS: Question[] = [
     question:
       "A product team is prototyping a real-time voice and video customer assistant where users can speak naturally, interrupt mid-sentence, and share live camera feeds for troubleshooting. Which mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) supports testing this low-latency bidirectional interaction?",
     options: [
-      "Live mode (Multimodal Live API)",
-      "Batch Prediction mode",
-      "Data Labeling mode",
-      "BigQuery SQL mode"
+      "Live mode",
+      "Batch mode",
+      "Labeling mode",
+      "SQL mode"
     ],
     correctIndex: 0,
     explanation:
@@ -4121,9 +4121,9 @@ export const PRACTICE_QUESTIONS: Question[] = [
       "A telecommunications company wants to analyze thousands of recorded customer support calls to automatically detect trending billing complaints, measure customer sentiment shifts, and flag potential compliance violations. Which Google Cloud Customer Engagement Suite capability is designed for this?",
     options: [
       "Conversational Insights (Contact Center Insights)",
-      "Imagen 3",
-      "Gemini Nano",
-      "Google Vids"
+      "Imagen 3 (Photorealistic text-to-image model)",
+      "Gemini Nano (Lightweight on-device edge model)",
+      "Google Vids (Workspace AI video creation app)"
     ],
     correctIndex: 0,
     explanation:

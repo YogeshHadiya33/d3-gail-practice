@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { PRACTICE_QUESTIONS } from '../data/exam-data';
 import type { UserProgress } from '../types';
 import { toggleBookmarkQuestion } from '../utils/storage';
+import { shuffleQuestionOptions } from '../utils/shuffle';
 import {
   Search,
   Bookmark,
@@ -37,8 +38,14 @@ export const QuestionBank: React.FC<QuestionBankProps> = ({
   const [flashcardIndex, setFlashcardIndex] = useState<number>(0);
   const [isFlipped, setIsFlipped] = useState<boolean>(false);
 
+  // Shuffle answer options once per session so option positions never hint at the answer
+  const bankQuestions = useMemo(
+    () => PRACTICE_QUESTIONS.map(shuffleQuestionOptions),
+    []
+  );
+
   // Filter questions
-  const filteredQuestions = PRACTICE_QUESTIONS.filter((q) => {
+  const filteredQuestions = bankQuestions.filter((q) => {
     if (domainFilter !== 'all' && q.sectionId !== domainFilter) return false;
     if (difficultyFilter !== 'all' && q.difficulty !== difficultyFilter) return false;
     if (onlyBookmarked && !progress.bookmarkedQuestionIds.includes(q.id)) return false;

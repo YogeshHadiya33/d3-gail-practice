@@ -3,6 +3,7 @@ import confetti from 'canvas-confetti';
 import { PRACTICE_QUESTIONS, EXAM_SECTIONS } from '../data/exam-data';
 import type { PracticeQuestion, ExamResult, UserProgress } from '../types';
 import { recordExamResult, toggleBookmarkQuestion } from '../utils/storage';
+import { shuffleArray, shuffleQuestionOptions } from '../utils/shuffle';
 import {
   Award,
   Clock,
@@ -16,15 +17,6 @@ import {
 } from 'lucide-react';
 
 const SEEN_MOCK_KEY = 'gail_seen_mock_questions';
-
-function shuffleArray<T>(items: T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
 
 function loadSeenMockIds(): Set<string> {
   try {
@@ -170,6 +162,8 @@ export const MockExam: React.FC<MockExamProps> = ({
       }
       setSecondsRemaining(Math.min(pool.length * 90, 60 * 60));
     }
+
+    pool = pool.map(shuffleQuestionOptions);
 
     // Record selected questions as seen; if full bank exhausted, start a fresh cycle with only current exam's IDs
     const updatedSeen = new Set(seenIds);

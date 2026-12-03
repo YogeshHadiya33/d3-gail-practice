@@ -164,20 +164,20 @@ export const NotebookStudy: React.FC<NotebookStudyProps> = ({
           <div className="flex items-center gap-1.5 p-1 rounded-lg border-2 border-zinc-900 bg-zinc-100 text-xs font-['Courier_Prime']">
             <button
               onClick={() => setViewMode('notes')}
-              className={`px-3 py-1.5 rounded font-bold cursor-pointer transition-all ${
+              className={`px-3 py-1.5 rounded font-bold cursor-pointer transition-all border ${
                 viewMode === 'notes'
-                  ? 'bg-zinc-900 text-white shadow-[1px_1px_0px_#18181B]'
-                  : 'text-zinc-600 hover:text-zinc-900'
+                  ? 'bg-emerald-700 text-white border-zinc-900 shadow-[1px_1px_0px_#18181B]'
+                  : 'border-transparent text-zinc-600 hover:text-zinc-900'
               }`}
             >
               Detailed Notes
             </button>
             <button
               onClick={() => setViewMode('officialQA')}
-              className={`px-3 py-1.5 rounded font-bold cursor-pointer transition-all ${
+              className={`px-3 py-1.5 rounded font-bold cursor-pointer transition-all border ${
                 viewMode === 'officialQA'
-                  ? 'bg-blue-600 text-white shadow-[1px_1px_0px_#18181B]'
-                  : 'text-zinc-600 hover:text-zinc-900'
+                  ? 'bg-blue-600 text-white border-zinc-900 shadow-[1px_1px_0px_#18181B]'
+                  : 'border-transparent text-zinc-600 hover:text-zinc-900'
               }`}
             >
               Official Q&A

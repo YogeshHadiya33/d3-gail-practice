@@ -93,12 +93,12 @@ Chain-of-thought prompting encourages the model to show step-by-step reasoning, 
 
 #### Q3. What happens when you set temperature to 0 in a Gemini API call?
 
-- [ ] **A)** The model refuses to generate responses
-- [x] **B)** Responses become more deterministic and consistent
-- [ ] **C)** The model generates longer responses
-- [ ] **D)** Token costs are reduced
+- [ ] **A)** The model refuses to generate any responses
+- [x] **B)** Responses become deterministic and consistent
+- [ ] **C)** The model generates much longer responses
+- [ ] **D)** Input and output token costs are reduced
 
-**✅ Correct Answer:** **B) Responses become more deterministic and consistent**
+**✅ Correct Answer:** **B) Responses become deterministic and consistent**
 
 **💡 Official Solution Rationale:**
 Temperature controls randomness. At 0, the model consistently selects the highest-probability tokens, producing deterministic, repeatable outputs.
@@ -131,12 +131,12 @@ Role prompting assigns a persona to the model, guiding it to respond as a specif
 
 #### Q5. What is the primary purpose of tokenization in large language models?
 
-- [ ] **A)** To encrypt the input data for security
-- [x] **B)** To break text into smaller units the model can process
+- [ ] **A)** To encrypt the input prompt data for security
+- [x] **B)** To split text into smaller units for processing
 - [ ] **C)** To translate text into different languages
-- [ ] **D)** To compress the data for faster processing
+- [ ] **D)** To compress the data for faster transmission
 
-**✅ Correct Answer:** **B) To break text into smaller units the model can process**
+**✅ Correct Answer:** **B) To split text into smaller units for processing**
 
 **💡 Official Solution Rationale:**
 Tokenization breaks text into smaller units (tokens) that the model can process. Tokens can be words, subwords, or characters depending on the tokenizer.
@@ -150,12 +150,12 @@ Tokenization breaks text into smaller units (tokens) that the model can process.
 
 #### Q6. Which statement best describes the difference between Gemini and Gemma models?
 
-- [ ] **A)** Gemini is for text only, Gemma is multimodal
-- [x] **B)** Gemini is API-accessed and managed, Gemma is open-weight for self-hosting
-- [ ] **C)** Gemma is more powerful than Gemini
-- [ ] **D)** Gemini requires on-premise deployment, Gemma is cloud-only
+- [ ] **A)** Gemini is for text only, while Gemma is fully multimodal
+- [x] **B)** Gemini is managed via API; Gemma is open-weight for self-hosting
+- [ ] **C)** Gemma is larger and more capable than Gemini Pro
+- [ ] **D)** Gemini requires on-premise servers, while Gemma is cloud-only
 
-**✅ Correct Answer:** **B) Gemini is API-accessed and managed, Gemma is open-weight for self-hosting**
+**✅ Correct Answer:** **B) Gemini is managed via API; Gemma is open-weight for self-hosting**
 
 **💡 Official Solution Rationale:**
 Gemini is Google's proprietary, API-accessed model that is fully managed. Gemma is the open-weight family that organizations can download and run on their own infrastructure.
@@ -169,12 +169,12 @@ Gemini is Google's proprietary, API-accessed model that is fully managed. Gemma 
 
 #### Q7. What is a 'context window' in large language models?
 
-- [ ] **A)** The user interface for entering prompts
-- [x] **B)** The maximum number of tokens (input + output) a model can process in one call
-- [ ] **C)** The time limit for API responses
-- [ ] **D)** The number of users who can access the model simultaneously
+- [ ] **A)** The web user interface used for entering and testing prompts
+- [x] **B)** The maximum combined input and output tokens in one call
+- [ ] **C)** The timeout duration limit for model API responses
+- [ ] **D)** The maximum concurrent users allowed to query the model
 
-**✅ Correct Answer:** **B) The maximum number of tokens (input + output) a model can process in one call**
+**✅ Correct Answer:** **B) The maximum combined input and output tokens in one call**
 
 **💡 Official Solution Rationale:**
 A context window is the maximum number of tokens (combining input and output) that a model can handle in a single interaction.
@@ -188,12 +188,12 @@ A context window is the maximum number of tokens (combining input and output) th
 
 #### Q8. What is 'prompt chaining'?
 
-- [ ] **A)** Using multiple API keys for redundancy
-- [x] **B)** Creating complex interactions where each prompt builds on the output of the previous one
-- [ ] **C)** Encrypting prompts for security
-- [ ] **D)** Running multiple models in parallel
+- [ ] **A)** Using multiple API keys for high-availability redundancy
+- [x] **B)** Linking sequential prompts where each output feeds the next
+- [ ] **C)** Encrypting prompt payloads for end-to-end data security
+- [ ] **D)** Running multiple foundation models in parallel on one input
 
-**✅ Correct Answer:** **B) Creating complex interactions where each prompt builds on the output of the previous one**
+**✅ Correct Answer:** **B) Linking sequential prompts where each output feeds the next**
 
 **💡 Official Solution Rationale:**
 Prompt chaining creates complex workflows where the output of one prompt becomes input for the next, enabling multi-step reasoning and task decomposition.
@@ -207,12 +207,12 @@ Prompt chaining creates complex workflows where the output of one prompt becomes
 
 #### Q9. What is the ReAct framework in prompt engineering?
 
-- [ ] **A)** A JavaScript library for AI interfaces
-- [x] **B)** A framework combining Reasoning and Acting for dynamic problem-solving
-- [ ] **C)** A method for reducing model response time
-- [ ] **D)** A technique for training reactive models
+- [ ] **A)** A JavaScript library for building AI chat interfaces
+- [x] **B)** A framework combining Reasoning and Acting with tools
+- [ ] **C)** A caching method for reducing model response latency
+- [ ] **D)** A training technique for building reactive classifiers
 
-**✅ Correct Answer:** **B) A framework combining Reasoning and Acting for dynamic problem-solving**
+**✅ Correct Answer:** **B) A framework combining Reasoning and Acting with tools**
 
 **💡 Official Solution Rationale:**
 ReAct (Reason + Act) is a prompting framework that combines reasoning and action. The model thinks, acts (e.g., searches), observes results, and then responds.
@@ -226,12 +226,12 @@ ReAct (Reason + Act) is a prompting framework that combines reasoning and action
 
 #### Q10. What is the difference between pre-training and fine-tuning?
 
-- [ ] **A)** Pre-training uses labeled data, fine-tuning uses unlabeled data
-- [x] **B)** Pre-training is initial training on large datasets, fine-tuning adapts the model to specific tasks
-- [ ] **C)** Pre-training is faster than fine-tuning
-- [ ] **D)** There is no difference; they are the same process
+- [ ] **A)** Pre-training uses labeled data; fine-tuning uses unlabeled data
+- [x] **B)** Pre-training builds broad knowledge; fine-tuning adapts to a task
+- [ ] **C)** Pre-training is faster and cheaper than parameter fine-tuning
+- [ ] **D)** There is no difference; both terms refer to the same process
 
-**✅ Correct Answer:** **B) Pre-training is initial training on large datasets, fine-tuning adapts the model to specific tasks**
+**✅ Correct Answer:** **B) Pre-training builds broad knowledge; fine-tuning adapts to a task**
 
 **💡 Official Solution Rationale:**
 Pre-training is the initial phase where a model learns from vast amounts of data. Fine-tuning then adapts the pre-trained model to specific tasks or domains with additional training.
@@ -245,12 +245,12 @@ Pre-training is the initial phase where a model learns from vast amounts of data
 
 #### Q11. A company is evaluating the use of large language models (LLMs) to enhance its operations and customer interactions. What is a primary characteristic of LLMs?
 
-- [ ] **A)** LLMs excel in highly specific technical tasks requiring deep, singular domain expertise
-- [ ] **B)** LLMs learn and generalize effectively from small datasets for niche applications
-- [ ] **C)** LLMs have strong inherent logical reasoning and problem-solving abilities without extra prompting
-- [x] **D)** LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks
+- [ ] **A)** LLMs excel mainly in narrow technical tasks requiring deep, singular domain expertise
+- [ ] **B)** LLMs learn and generalize effectively from very small datasets for niche applications
+- [ ] **C)** LLMs have strong inherent logical reasoning abilities without any extra prompting
+- [x] **D)** LLMs train on vast datasets, enabling broad language understanding across many tasks
 
-**✅ Correct Answer:** **D) LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks**
+**✅ Correct Answer:** **D) LLMs train on vast datasets, enabling broad language understanding across many tasks**
 
 **💡 Official Solution Rationale:**
 The defining characteristic of LLMs is their training on massive datasets, which enables broad language understanding and the ability to generalize across many different tasks.
@@ -397,12 +397,12 @@ A generative AI model is a complex algorithm trained on vast datasets to learn p
 
 #### Q19. A research scientist wants to use Veo to visualize live, fluctuating data streams on a real-time dashboard. Why would Veo be a poor choice for this particular task?
 
-- [x] **A)** Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data
-- [ ] **B)** Veo may lack specific scientific visualization styles needed for accurate data representation
-- [ ] **C)** Veo use for this scenario would require too many computational resources
-- [ ] **D)** Veo is designed for short-form video, not continuous, long-duration live data displays
+- [x] **A)** Veo creates clips from prompts and cannot dynamically visualize live data
+- [ ] **B)** Veo lacks the specific scientific chart styles needed for data plots
+- [ ] **C)** Veo requires excessive compute resources for real-time rendering
+- [ ] **D)** Veo is limited to short clips rather than continuous live displays
 
-**✅ Correct Answer:** **A) Veo generates videos from static inputs like text or images and cannot process or dynamically visualize live data**
+**✅ Correct Answer:** **A) Veo creates clips from prompts and cannot dynamically visualize live data**
 
 **💡 Official Solution Rationale:**
 Veo is designed to generate videos from static inputs (text or images), not to process or display live, dynamic data streams. It's not a real-time visualization tool.
@@ -416,12 +416,12 @@ Veo is designed to generate videos from static inputs (text or images), not to p
 
 #### Q20. A company sells custom-designed phone cases on their website. How should Imagen be effectively used?
 
-- [x] **A)** To generate realistic images of phone cases on devices from text descriptions of designs
-- [ ] **B)** To analyze customer feedback to identify popular phone case design trends
-- [ ] **C)** To predict demand for different phone case designs based on sales data
-- [ ] **D)** To transcribe customer audio feedback on prototypes of phone case designs
+- [x] **A)** To generate realistic images of phone cases from text descriptions
+- [ ] **B)** To analyze customer feedback and identify popular design trends
+- [ ] **C)** To forecast future demand for phone case designs from sales data
+- [ ] **D)** To transcribe customer audio feedback on phone case prototypes
 
-**✅ Correct Answer:** **A) To generate realistic images of phone cases on devices from text descriptions of designs**
+**✅ Correct Answer:** **A) To generate realistic images of phone cases from text descriptions**
 
 **💡 Official Solution Rationale:**
 Imagen is a text-to-image model designed to generate photorealistic images from text descriptions. Generating product images from design descriptions is its core use case.
@@ -473,12 +473,12 @@ A generative AI model is a type of machine learning model trained on large datas
 
 #### Q23. An AI product manager at a logistics firm is exploring the use of large language models (LLMs) to improve customer communication and automate responses to shipment queries. What is a core capability that makes LLMs suitable for this task?
 
-- [x] **A)** LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks.
-- [ ] **B)** LLMs rely on small, curated datasets for better precision in domain-specific scenarios.
-- [ ] **C)** LLMs specialize in scientific and mathematical problem solving without needing real-world examples.
-- [ ] **D)** LLMs automatically self-optimize their outputs over time without fine-tuning or intervention.
+- [x] **A)** LLMs train on vast datasets, enabling broad language understanding across tasks.
+- [ ] **B)** LLMs rely on small, curated datasets for better precision in niche scenarios.
+- [ ] **C)** LLMs specialize in mathematical solving without needing real-world examples.
+- [ ] **D)** LLMs self-optimize their weights over time without fine-tuning or prompts.
 
-**✅ Correct Answer:** **A) LLMs are trained on vast datasets, enabling broad language and context understanding, and adaptability across many tasks.**
+**✅ Correct Answer:** **A) LLMs train on vast datasets, enabling broad language understanding across tasks.**
 
 **💡 Official Solution Rationale:**
 LLMs are designed to generalize across a wide range of inputs by learning from massive and diverse datasets. This gives them the ability to understand nuanced language, follow context across turns, and perform well on a variety of tasks without domain-specific fine-tuning.
@@ -625,12 +625,12 @@ Conversational agents are designed to interact with users in natural ways—usin
 
 #### Q31. A CEO is hesitant to invest in generative AI because they believe it is merely a technology for building customer service chatbots. Which of the following examples best demonstrates to executive leadership that generative AI offers far greater strategic capabilities for their business?
 
-- [ ] **A)** Counting the daily number of website visitors and graphing their geographic IP locations.
-- [ ] **B)** Scheduling team calendar invites and generating recurring reminders.
-- [x] **C)** Creating photorealistic 3D imagery of new product prototypes based on text prompts and generating synthetic testing data.
-- [ ] **D)** Providing scripted, generic canned responses to all incoming customer email tickets.
+- [ ] **A)** Counting daily website visitors and graphing their geographic IP locations.
+- [ ] **B)** Scheduling team calendar invites and generating recurring meeting reminders.
+- [x] **C)** Creating 3D product prototypes from text and generating synthetic test data.
+- [ ] **D)** Providing scripted, generic canned responses to incoming email tickets.
 
-**✅ Correct Answer:** **C) Creating photorealistic 3D imagery of new product prototypes based on text prompts and generating synthetic testing data.**
+**✅ Correct Answer:** **C) Creating 3D product prototypes from text and generating synthetic test data.**
 
 **💡 Official Solution Rationale:**
 Generative AI extends far beyond simple conversational chatbots. High-value enterprise applications include synthetic multimodal prototyping (such as photorealistic imagery generated by Imagen from concept descriptions), code generation and refactoring, document synthesis, and automated business workflows.
@@ -663,12 +663,12 @@ Standalone LLMs are passive next-token predictors that answer prompts in a singl
 
 #### Q33. Which of the following best describes the function and purpose of a 'reasoning loop' within an enterprise generative AI agent?
 
-- [ ] **A)** It enforces a hardcoded, static prompt template that prevents the agent from calling any APIs.
-- [ ] **B)** It restricts the agent to providing one-word answers to minimize token consumption.
-- [x] **C)** It guides the agent through an iterative process of observing environmental state, evaluating goals, taking action with tools, and reviewing outcomes.
+- [ ] **A)** It enforces a static prompt template that prevents the agent from calling APIs.
+- [ ] **B)** It restricts the agent to one-word answers to minimize token consumption.
+- [x] **C)** It guides the agent to observe state, evaluate goals, act with tools, and review.
 - [ ] **D)** It automates continuous model re-training on new user queries in real time.
 
-**✅ Correct Answer:** **C) It guides the agent through an iterative process of observing environmental state, evaluating goals, taking action with tools, and reviewing outcomes.**
+**✅ Correct Answer:** **C) It guides the agent to observe state, evaluate goals, act with tools, and review.**
 
 **💡 Official Solution Rationale:**
 The reasoning loop is the cognitive framework that allows an AI agent to tackle complex, multi-step tasks. It iteratively observes user input and tool outputs, reasons about what intermediate step is needed to reach the goal, executes an action (like calling an API), and evaluates the outcome until the objective is completed.
@@ -683,11 +683,11 @@ The reasoning loop is the cognitive framework that allows an AI agent to tackle 
 #### Q34. Which of the following scenarios best illustrates the concept and architectural pattern of a 'multi-agent system' in enterprise generative AI?
 
 - [ ] **A)** A single foundation model configured with multiple system instructions and prompt prefixes.
-- [ ] **B)** A chatbot that utilizes multiple tools, such as an SQL database and a calculator, within a single turn.
-- [x] **C)** A system where multiple specialized AI agents collaborate toward a complex shared objective, such as one agent searching flights, a second booking hotels, and a third validating corporate travel policy.
+- [ ] **B)** A chatbot that utilizes multiple tools, such as an SQL database and a calculator, in one turn.
+- [x] **C)** A system where multiple specialized AI agents collaborate toward a shared complex objective.
 - [ ] **D)** An AI model whose temperature parameter dynamically fluctuates depending on user sentiment.
 
-**✅ Correct Answer:** **C) A system where multiple specialized AI agents collaborate toward a complex shared objective, such as one agent searching flights, a second booking hotels, and a third validating corporate travel policy.**
+**✅ Correct Answer:** **C) A system where multiple specialized AI agents collaborate toward a shared complex objective.**
 
 **💡 Official Solution Rationale:**
 A multi-agent system consists of multiple discrete, specialized agents that communicate and collaborate to solve complex multi-faceted business tasks that exceed the scope of a single agent.
@@ -722,12 +722,12 @@ Google AI Studio allows quick prototyping with just a Google account, no GCP set
 
 #### Q36. You want responses to include citations from your company knowledge base. Which Vertex AI (Gemini Enterprise Agent Platform) feature directly supports this?
 
-- [ ] **A)** Model fine-tuning with knowledge base data
-- [x] **B)** Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)
-- [ ] **C)** Increasing context window size
-- [ ] **D)** Using system instructions only
+- [ ] **A)** Model fine-tuning with internal knowledge base data
+- [x] **B)** Grounding with Vertex AI Search
+- [ ] **C)** Increasing the model context window size for prompts
+- [ ] **D)** Using detailed system instructions without retrieval
 
-**✅ Correct Answer:** **B) Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)**
+**✅ Correct Answer:** **B) Grounding with Vertex AI Search**
 
 **💡 Official Solution Rationale:**
 Grounding with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) connects model responses to your enterprise data and provides citations. Purpose-built for this use case.
@@ -761,11 +761,11 @@ Model Garden is the Vertex AI (Gemini Enterprise Agent Platform) feature that pr
 #### Q38. In a RAG (Retrieval-Augmented Generation) system, what happens during the 'Augmentation' step?
 
 - [ ] **A)** The model is fine-tuned with retrieved data
-- [x] **B)** Retrieved information is added to the prompt context
+- [x] **B)** Retrieved facts are added to the prompt context
 - [ ] **C)** The model generates multiple response options
-- [ ] **D)** Data is stored in a vector database
+- [ ] **D)** Raw documents are stored in a vector database
 
-**✅ Correct Answer:** **B) Retrieved information is added to the prompt context**
+**✅ Correct Answer:** **B) Retrieved facts are added to the prompt context**
 
 **💡 Official Solution Rationale:**
 In RAG, the Augmentation step takes the retrieved information and incorporates it into the prompt, providing the model with additional context to generate more accurate responses.
@@ -779,12 +779,12 @@ In RAG, the Augmentation step takes the retrieved information and incorporates i
 
 #### Q39. Which Vertex AI (Gemini Enterprise Agent Platform) tool helps automate and manage ML workflows?
 
-- [ ] **A)** Model Garden
-- [ ] **B)** Agent Builder
-- [x] **C)** Vertex AI (Gemini Enterprise Agent Platform) Pipelines
-- [ ] **D)** Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform)
+- [ ] **A)** Vertex AI Model Garden (Model catalog)
+- [ ] **B)** Vertex AI Agent Builder (Agent studio)
+- [x] **C)** Vertex AI Pipelines (ML workflow orchestration)
+- [ ] **D)** Vertex AI Studio (Prompt prototyping console)
 
-**✅ Correct Answer:** **C) Vertex AI (Gemini Enterprise Agent Platform) Pipelines**
+**✅ Correct Answer:** **C) Vertex AI Pipelines (ML workflow orchestration)**
 
 **💡 Official Solution Rationale:**
 Vertex AI (Gemini Enterprise Agent Platform) Pipelines allows you to orchestrate and automate ML workflows, making it easier to build, deploy, and manage ML systems.
@@ -817,12 +817,12 @@ Gemini Nano is Google's most efficient, compact AI model designed for edge deplo
 
 #### Q41. What is NotebookLM?
 
-- [ ] **A)** A Jupyter notebook extension for Google Cloud
-- [x] **B)** An AI-first notebook grounded in your own documents for research and summarization
-- [ ] **C)** A code editor for machine learning
-- [ ] **D)** A model training interface
+- [ ] **A)** A managed Jupyter notebook extension for Google Cloud
+- [x] **B)** A source-grounded AI notebook for research and synthesis
+- [ ] **C)** A cloud IDE code editor for machine learning engineers
+- [ ] **D)** A graphical interface for distributed model pre-training
 
-**✅ Correct Answer:** **B) An AI-first notebook grounded in your own documents for research and summarization**
+**✅ Correct Answer:** **B) A source-grounded AI notebook for research and synthesis**
 
 **💡 Official Solution Rationale:**
 NotebookLM is an AI-first notebook that grounds AI responses in your uploaded documents, helping with research, summarization, and finding connections in your materials.
@@ -836,12 +836,12 @@ NotebookLM is an AI-first notebook that grounds AI responses in your uploaded do
 
 #### Q42. What is Vertex AI (Gemini Enterprise Agent Platform) Feature Store used for?
 
-- [ ] **A)** Storing model weights and parameters
-- [x] **B)** Managing and serving ML features consistently across training and serving
-- [ ] **C)** Hosting web applications
-- [ ] **D)** Version control for code
+- [ ] **A)** Storing foundation model weights and checkpoints
+- [x] **B)** Managing and serving ML features for training and inference
+- [ ] **C)** Hosting static web applications and frontend assets
+- [ ] **D)** Providing distributed Git version control for ML code
 
-**✅ Correct Answer:** **B) Managing and serving ML features consistently across training and serving**
+**✅ Correct Answer:** **B) Managing and serving ML features for training and inference**
 
 **💡 Official Solution Rationale:**
 Vertex AI (Gemini Enterprise Agent Platform) Feature Store is used to manage, share, and serve ML features consistently, ensuring that the same feature transformations are applied during both training and inference.
@@ -855,12 +855,12 @@ Vertex AI (Gemini Enterprise Agent Platform) Feature Store is used to manage, sh
 
 #### Q43. What is Agentspace in Google Cloud?
 
-- [ ] **A)** A development environment for coding
-- [x] **B)** A centralized platform to manage AI agents using company data
-- [ ] **C)** A virtual machine hosting service
-- [ ] **D)** A database management system
+- [ ] **A)** A cloud-based IDE environment for software coding
+- [x] **B)** A central platform for AI agents over enterprise data
+- [ ] **C)** A managed virtual machine hosting infrastructure service
+- [ ] **D)** A relational database management system for SQL
 
-**✅ Correct Answer:** **B) A centralized platform to manage AI agents using company data**
+**✅ Correct Answer:** **B) A central platform for AI agents over enterprise data**
 
 **💡 Official Solution Rationale:**
 Agentspace is a centralized platform that allows organizations to manage AI agents that work with company data, integrating with internal systems and acting as research assistants for employees.
@@ -875,11 +875,11 @@ Agentspace is a centralized platform that allows organizations to manage AI agen
 #### Q44. A company wants to use generative AI to automate complex workflows and improve decision-making across its various departments. They are considering implementing AI agents as a key component of their strategy. What is the primary function of an AI agent in a gen AI system?
 
 - [ ] **A)** To provide the computing power for training and running advanced AI models
-- [ ] **B)** To be the user interface for interacting with AI models
-- [x] **C)** To be a smart system that can analyze, use tools, and make decisions to reach goals
-- [ ] **D)** To be a central storage place for the data that AI models use
+- [ ] **B)** To serve as the primary user interface for interacting with AI models
+- [x] **C)** To analyze situations, use tools, and make decisions to reach goals
+- [ ] **D)** To act as a central storage repository for the data that AI models use
 
-**✅ Correct Answer:** **C) To be a smart system that can analyze, use tools, and make decisions to reach goals**
+**✅ Correct Answer:** **C) To analyze situations, use tools, and make decisions to reach goals**
 
 **💡 Official Solution Rationale:**
 An AI agent is a smart system that can analyze situations, use available tools, and make autonomous decisions to achieve specified goals. This is their core function in GenAI systems.
@@ -931,12 +931,12 @@ NotebookLM is specifically designed for analyzing multiple documents, finding co
 
 #### Q47. A grocery store chain has data in several internal systems like sales, inventory, and marketing. Employees waste time searching these systems for information on product performance, stock, and campaign effectiveness. They need a central way to easily access and understand data across these systems for better decisions and efficiency. Which Google Cloud offering should they use?
 
-- [ ] **A)** Google Workspace with Gemini
-- [ ] **B)** Gemini Enterprise
-- [x] **C)** Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)
-- [ ] **D)** Conversational Agents
+- [ ] **A)** Google Workspace with Gemini (Productivity apps)
+- [ ] **B)** Gemini Enterprise (Custom agent workspace)
+- [x] **C)** Vertex AI Search (Enterprise Agent Search)
+- [ ] **D)** Conversational Agents (Contact center chatbots)
 
-**✅ Correct Answer:** **C) Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)**
+**✅ Correct Answer:** **C) Vertex AI Search (Enterprise Agent Search)**
 
 **💡 Official Solution Rationale:**
 Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) provides enterprise search capabilities that can connect to multiple internal data sources and provide unified search with AI-powered understanding across all systems.
@@ -950,10 +950,10 @@ Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) provides ent
 
 #### Q48. A tech company has separate teams using different tools for their machine learning projects, causing duplicated work and scaling issues. They need a central platform to manage all their AI development, deployment, and monitoring efficiently. Which Google Cloud offering should they use?
 
-- [ ] **A)** Cloud Functions
+- [ ] **A)** Cloud Functions (Event-driven serverless functions)
 - [x] **B)** Vertex AI (Gemini Enterprise Agent Platform)
-- [ ] **C)** Gemini Enterprise
-- [ ] **D)** BigQuery
+- [ ] **C)** Gemini Enterprise (Knowledge worker portal)
+- [ ] **D)** BigQuery (Serverless SQL analytics warehouse)
 
 **✅ Correct Answer:** **B) Vertex AI (Gemini Enterprise Agent Platform)**
 
@@ -988,12 +988,12 @@ Google Cloud Contact Center as a Service (CCAI) provides an integrated solution 
 
 #### Q50. An organization is seeking to improve how its employees access and use internal company information scattered across various systems. They want to provide their knowledge workers with tools that can understand and use this data to enhance productivity and decision-making. What is a key benefit of using Gemini Enterprise in this scenario?
 
-- [ ] **A)** Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots
-- [ ] **B)** Gemini Enterprise directly manages the underlying infrastructure and hardware required for AI model training
-- [x] **C)** Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources
-- [ ] **D)** Gemini Enterprise is mainly designed for building and deploying custom machine learning models for predictive analytics
+- [ ] **A)** Gemini Enterprise primarily focuses on enhancing external customer engagement through AI-powered chatbots.
+- [ ] **B)** Gemini Enterprise directly manages the underlying hardware clusters required for foundation model training.
+- [x] **C)** Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.
+- [ ] **D)** Gemini Enterprise is mainly designed for building and deploying custom predictive ML models over SQL tables.
 
-**✅ Correct Answer:** **C) Gemini Enterprise allows employees to find and use internal information more easily by creating custom AI agents that can access and understand data from various enterprise sources**
+**✅ Correct Answer:** **C) Gemini Enterprise lets employees create custom AI agents that access and understand data across internal systems.**
 
 **💡 Official Solution Rationale:**
 Gemini Enterprise enables employees to access and leverage internal company data through AI-powered tools and custom agents that can understand enterprise data sources.
@@ -1046,11 +1046,11 @@ A code agent is specialized for software development tasks like writing, reviewi
 #### Q53. A company lacks extensive in-house machine learning and AI expertise. How does Google Cloud democratize AI?
 
 - [ ] **A)** By offering exclusive access to its most powerful AI models for high-spending clients
-- [ ] **B)** By providing fully automated AI solutions requiring no technical user input
-- [x] **C)** By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs
-- [ ] **D)** By offering free custom AI solution development and deployment for all businesses
+- [ ] **B)** By providing fully automated AI solutions that require no technical user input at all
+- [x] **C)** By offering a unified platform with low-code tools, pre-trained models, and simple APIs
+- [ ] **D)** By providing free custom AI solution development and deployment for all businesses
 
-**✅ Correct Answer:** **C) By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs**
+**✅ Correct Answer:** **C) By offering a unified platform with low-code tools, pre-trained models, and simple APIs**
 
 **💡 Official Solution Rationale:**
 Google Cloud democratizes AI through accessible tools like Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) (low-code), pre-trained models via Model Garden, and simple APIs that don't require deep ML expertise.
@@ -1083,12 +1083,12 @@ The Gemini app provides quick, no-setup access to generative AI for creative tas
 
 #### Q55. A biomedical lab wants to reduce the manual effort spent reviewing clinical trial documents by enabling researchers to ask natural language questions and receive summarized answers. The solution should require minimal coding. What should the team use?
 
-- [x] **A)** Use Vertex AI (Gemini Enterprise Agent Platform) Agent Builder to create a custom AI agent.
-- [ ] **B)** Use Cloud Vision API to extract images and diagrams from the research files.
-- [ ] **C)** Use Gemini for Workspace to enable AI-powered document editing and suggestions.
-- [ ] **D)** Use BigQuery ML to generate summaries based on word frequency patterns.
+- [x] **A)** Use Vertex AI Agent Builder to create a custom AI agent.
+- [ ] **B)** Use Cloud Vision API to extract diagrams from the files.
+- [ ] **C)** Use Gemini for Workspace for AI document editing.
+- [ ] **D)** Use BigQuery ML to summarize based on word frequency.
 
-**✅ Correct Answer:** **A) Use Vertex AI (Gemini Enterprise Agent Platform) Agent Builder to create a custom AI agent.**
+**✅ Correct Answer:** **A) Use Vertex AI Agent Builder to create a custom AI agent.**
 
 **💡 Official Solution Rationale:**
 Vertex AI (Gemini Enterprise Agent Platform) Agent Builder enables teams to create conversational agents that can access, understand, and summarize enterprise data—such as research papers—using natural language. It's designed for low-code development and is well-suited for R&D environments.
@@ -1159,10 +1159,10 @@ Veo is Google's video generation foundation model that creates high-quality, dyn
 
 #### Q59. A machine learning engineer at a healthcare startup notices that different teams are independently training models, storing datasets in separate environments, and using inconsistent evaluation methods. The organization wants a unified platform to streamline model development, training, deployment, and monitoring. What should they adopt?
 
-- [ ] **A)** Cloud Run
-- [ ] **B)** Gemini in Google Sheets
+- [ ] **A)** Cloud Run (Managed serverless container platform)
+- [ ] **B)** Gemini in Google Sheets (Spreadsheet AI assistant)
 - [x] **C)** Vertex AI (Gemini Enterprise Agent Platform)
-- [ ] **D)** Google Cloud Pub/Sub
+- [ ] **D)** Google Cloud Pub/Sub (Asynchronous messaging bus)
 
 **✅ Correct Answer:** **C) Vertex AI (Gemini Enterprise Agent Platform)**
 
@@ -1216,12 +1216,12 @@ Gemma is Google's open-source LLM family designed for local fine-tuning and depl
 
 #### Q62. A data engineer at a transportation company wants employees to easily access insights spread across dispatch logs, maintenance reports, and customer feedback tools. Currently, staff must manually check each system, slowing response times. What should the engineer implement to unify data access across platforms using gen AI?
 
-- [ ] **A)** Google Cloud Vision
-- [ ] **B)** Gemini Code Assist
-- [ ] **C)** Gemini for Google Workspace
-- [x] **D)** Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)
+- [ ] **A)** Google Cloud Vision (Image analysis & OCR API)
+- [ ] **B)** Gemini Code Assist (IDE developer coding copilot)
+- [ ] **C)** Gemini for Google Workspace (Docs, Gmail & Slides AI)
+- [x] **D)** Vertex AI Search (Enterprise Agent Search)
 
-**✅ Correct Answer:** **D) Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)**
+**✅ Correct Answer:** **D) Vertex AI Search (Enterprise Agent Search)**
 
 **💡 Official Solution Rationale:**
 Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables organizations to connect and index multiple internal data sources and use generative AI to deliver relevant, context-aware search results across systems. It improves operational efficiency by offering a central access point for structured and unstructured information.
@@ -1235,12 +1235,12 @@ Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables orga
 
 #### Q63. A support administrator at a telecom provider is tasked with improving customer service operations across live chat, email, and voice channels. The company wants to modernize its contact center using AI to ensure secure, seamless, and scalable interactions across all support methods. What Google Cloud offering should they use?
 
-- [ ] **A)** Vertex AI Platform (Gemini Enterprise Agent Platform)
-- [ ] **B)** Dialogflow CX
-- [x] **C)** Google Cloud Contact Center as a Service
-- [ ] **D)** BigQuery Studio
+- [ ] **A)** Vertex AI Platform (ML lifecycle)
+- [ ] **B)** Dialogflow CX (Conversational flows)
+- [x] **C)** Google Cloud CCaaS (Contact center)
+- [ ] **D)** BigQuery Studio (SQL analytics)
 
-**✅ Correct Answer:** **C) Google Cloud Contact Center as a Service**
+**✅ Correct Answer:** **C) Google Cloud CCaaS (Contact center)**
 
 **💡 Official Solution Rationale:**
 Google Cloud Contact Center AI (CCAI) offers a unified solution that integrates multiple communication channels with generative AI-powered automation. It enables secure, scalable, and consistent customer support while reducing operational overhead.
@@ -1274,11 +1274,11 @@ Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enables grou
 #### Q65. A system administrator is helping the HR department build an AI assistant that can answer questions about HR policies, PTO rules, and remote work procedures. These documents are frequently updated and stored in Google Cloud Storage. What is the main advantage of using RAG APIs for this use case?
 
 - [ ] **A)** They automatically group similar employee questions to reduce duplicate chatbot responses.
-- [ ] **B)** They allow the team to analyze user behavior and improve the chatbot's personality settings.
-- [x] **C)** They enable the generative AI model to retrieve the most up-to-date and relevant information from the policy documents in real-time.
-- [ ] **D)** They fine-tune the model using internal documentation to generate more personalized summaries.
+- [ ] **B)** They allow the team to analyze user behavior and adjust the chatbot's personality settings.
+- [x] **C)** They let the model retrieve up-to-date, relevant facts from policy documents in real time.
+- [ ] **D)** They fine-tune the model weights using internal docs to generate personalized summaries.
 
-**✅ Correct Answer:** **C) They enable the generative AI model to retrieve the most up-to-date and relevant information from the policy documents in real-time.**
+**✅ Correct Answer:** **C) They let the model retrieve up-to-date, relevant facts from policy documents in real time.**
 
 **💡 Official Solution Rationale:**
 RAG (Retrieval-Augmented Generation) APIs let the AI assistant dynamically retrieve content from source documents at inference time. This ensures responses are based on the latest HR policies without requiring model retraining whenever documents change.
@@ -1292,12 +1292,12 @@ RAG (Retrieval-Augmented Generation) APIs let the AI assistant dynamically retri
 
 #### Q66. A regional healthcare organization with limited technical staff wants to integrate AI into their patient support system. They hope to leverage AI capabilities without hiring a team of machine learning engineers. How does Google Cloud support such organizations in adopting AI?
 
-- [x] **A)** By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs
-- [ ] **B)** By requiring users to manually fine-tune foundation models using Python-based notebooks
-- [ ] **C)** By offering an on-premises AI infrastructure package with custom GPU configurations
-- [ ] **D)** By limiting AI access to certified developers with verified experience in MLOps
+- [x] **A)** By offering a unified platform with low-code tools, pre-trained models, and APIs
+- [ ] **B)** By requiring teams to manually fine-tune foundation models in Python notebooks
+- [ ] **C)** By offering an on-premises AI infrastructure package with custom GPU clusters
+- [ ] **D)** By limiting AI access to certified developers with deep MLOps experience
 
-**✅ Correct Answer:** **A) By providing a comprehensive AI platform with low-code/no-code tools, pre-trained models, and easy-to-use APIs**
+**✅ Correct Answer:** **A) By offering a unified platform with low-code tools, pre-trained models, and APIs**
 
 **💡 Official Solution Rationale:**
 Google Cloud democratizes AI by offering platforms like Vertex AI (Gemini Enterprise Agent Platform) and tools such as Model Garden, PaLM API, and Generative AI Studio. These solutions allow users—regardless of technical background—to build, test, and deploy AI-powered applications through accessible interfaces, pre-built models, and minimal coding.
@@ -1311,12 +1311,12 @@ Google Cloud democratizes AI by offering platforms like Vertex AI (Gemini Enterp
 
 #### Q67. A retail chain wants to help employees and customers find inventory details and product specs faster across their website and internal systems. Which Google Cloud gen AI solution best supports this?
 
-- [ ] **A)** Gemini for Workspace
-- [ ] **B)** Vertex AI (Gemini Enterprise Agent Platform) Translation API
-- [x] **C)** Pre-built RAG with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)
-- [ ] **D)** Cloud Vision API
+- [ ] **A)** Gemini for Google Workspace (Productivity & office AI)
+- [ ] **B)** Vertex AI Translation API (Multilingual text translation)
+- [x] **C)** Pre-built RAG with Vertex AI Search (Enterprise search)
+- [ ] **D)** Cloud Vision API (Pre-trained image labeling & OCR)
 
-**✅ Correct Answer:** **C) Pre-built RAG with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform)**
+**✅ Correct Answer:** **C) Pre-built RAG with Vertex AI Search (Enterprise search)**
 
 **💡 Official Solution Rationale:**
 Pre-built retrieval-augmented generation (RAG) with Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) enhances search capabilities by grounding responses in structured and unstructured business data, improving relevance for both internal and customer queries. It's ideal for dynamic product catalogs or large knowledge bases.
@@ -1368,12 +1368,12 @@ NotebookLM is designed to help users synthesize, organize, and generate insights
 
 #### Q70. A human resources team is launching an AI assistant to answer employee questions about benefits and leave policies, which are stored in Google Cloud Storage and updated weekly. What is the main benefit of using RAG APIs?
 
-- [ ] **A)** They fine-tune the model using employee chat logs and usage behavior.
-- [x] **B)** They allow the model to retrieve accurate and current information directly from source documents.
-- [ ] **C)** They generate visual dashboards of employee policy usage patterns.
-- [ ] **D)** They convert PDF documents into structured tables for analysis.
+- [ ] **A)** They fine-tune the model using employee chat logs and behavior.
+- [x] **B)** They let the model retrieve current facts directly from source docs.
+- [ ] **C)** They generate visual dashboards of employee policy usage trends.
+- [ ] **D)** They convert unstructured PDFs into relational tables for SQL.
 
-**✅ Correct Answer:** **B) They allow the model to retrieve accurate and current information directly from source documents.**
+**✅ Correct Answer:** **B) They let the model retrieve current facts directly from source docs.**
 
 **💡 Official Solution Rationale:**
 RAG APIs enhance generative AI by retrieving real-time information from external or internal data sources, like frequently updated policy documents. This ensures that answers reflect the most recent content without retraining the model.
@@ -1407,11 +1407,11 @@ Google Agentspace enables teams to create AI-powered agents that unify access to
 #### Q72. An AI engineer at a retail chain wants to build a generative AI agent that can check current stock levels from a Cloud SQL database and respond to supply chain queries. What is the most cost-effective solution for live data access?
 
 - [ ] **A)** Train a large foundation model using AutoML with historical inventory logs.
-- [ ] **B)** Use Gemini Advanced to manually check stock through chat prompts.
-- [x] **C)** Use Google Cloud databases and Vertex AI (Gemini Enterprise Agent Platform) for the agent to get live data.
-- [ ] **D)** Fine-tune a custom model with JSON snapshots of inventory files.
+- [ ] **B)** Use Gemini Advanced to manually look up stock levels through chat prompts.
+- [x] **C)** Connect Vertex AI agents directly to live Google Cloud SQL databases.
+- [ ] **D)** Fine-tune a custom model periodically with JSON snapshots of inventory.
 
-**✅ Correct Answer:** **C) Use Google Cloud databases and Vertex AI (Gemini Enterprise Agent Platform) for the agent to get live data.**
+**✅ Correct Answer:** **C) Connect Vertex AI agents directly to live Google Cloud SQL databases.**
 
 **💡 Official Solution Rationale:**
 Connecting Vertex AI (Gemini Enterprise Agent Platform) agents with Google Cloud databases allows real-time access to inventory without expensive fine-tuning. This setup is cost-effective and scalable, enabling the agent to retrieve and act on live data instantly.
@@ -1521,11 +1521,11 @@ Plugins in Google Cloud agent architecture enable teams to add new modular skill
 #### Q78. A global retail bank is building a Customer Experience (CX) virtual agent using Google Cloud. The leadership wants to ensure strict regulatory compliance and exact identity verification while maintaining conversational flexibility. What is the primary advantage of adopting a 'hybrid' approach that combines deterministic dialogue rules with generative AI?
 
 - [ ] **A)** It eliminates the need for human agents across the entire contact center.
-- [ ] **B)** It restricts the virtual agent strictly to pre-written static scripts, eliminating any natural dialogue.
-- [x] **C)** It enables strict, deterministic control over transactional business rules and compliance while leveraging generative AI for flexible natural language understanding and empathy.
-- [ ] **D)** It completely bypasses all data security standards and reduces infrastructure memory usage to zero.
+- [ ] **B)** It restricts the virtual agent to static scripts, removing natural dialogue.
+- [x] **C)** It pairs deterministic compliance control with generative conversational flexibility.
+- [ ] **D)** It bypasses data security checks and reduces infrastructure memory usage to zero.
 
-**✅ Correct Answer:** **C) It enables strict, deterministic control over transactional business rules and compliance while leveraging generative AI for flexible natural language understanding and empathy.**
+**✅ Correct Answer:** **C) It pairs deterministic compliance control with generative conversational flexibility.**
 
 **💡 Official Solution Rationale:**
 A hybrid CX agent combines deterministic rule engines (ensuring transactions, regulatory disclosures, and identity verification follow exact, auditable paths) with generative AI (providing fluid natural conversation, context synthesis, and handling complex or varied user phrasing).
@@ -1539,12 +1539,12 @@ A hybrid CX agent combines deterministic rule engines (ensuring transactions, re
 
 #### Q79. Why is high-performance, high-throughput storage (such as Cloud Storage and Filestore) a critical architectural pillar for generative AI infrastructure on Google Cloud?
 
-- [ ] **A)** To provide an interactive graphical user interface for non-technical business leaders.
-- [x] **B)** To store and efficiently stream massive training datasets to Cloud TPUs and GPUs, preventing processor starvation and I/O bottlenecks.
+- [ ] **A)** To provide an interactive graphical UI for non-technical business leaders.
+- [x] **B)** To stream massive datasets to TPUs and GPUs without I/O bottlenecks.
 - [ ] **C)** To automate legal regulatory compliance approvals without human review.
-- [ ] **D)** To eliminate the need for parameter-efficient fine-tuning (PEFT) and vector search.
+- [ ] **D)** To eliminate the need for parameter-efficient fine-tuning and vector search.
 
-**✅ Correct Answer:** **B) To store and efficiently stream massive training datasets to Cloud TPUs and GPUs, preventing processor starvation and I/O bottlenecks.**
+**✅ Correct Answer:** **B) To stream massive datasets to TPUs and GPUs without I/O bottlenecks.**
 
 **💡 Official Solution Rationale:**
 Training foundational models and running large-scale multimodal inference requires streaming terabytes of data across distributed compute clusters. High-performance storage prevents I/O bottlenecks and keeps expensive TPU/GPU accelerators fully saturated with compute tasks.
@@ -1577,12 +1577,12 @@ Gems are custom AI experts in Gemini that allow users to pre-define persistent i
 
 #### Q81. A multinational enterprise is modernizing operations: (1) Marketing wants to quickly draft video storyboards from text prompts, (2) Engineering needs a central hub to discover and deploy both open-weight and proprietary foundation models, and (3) Autonomous internal agents must communicate across different frameworks with partner agents. Which combination of Google Cloud capabilities fits best?
 
-- [x] **A)** Google Vids for video storyboarding; Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) for model discovery; Agent-to-Agent (A2A) protocol for cross-framework agent collaboration
-- [ ] **B)** Vertex AI Agent Builder for video generation; BigQuery ML for foundation model browsing; Model Garden for agent networking
-- [ ] **C)** Google Vids for multi-agent routing; Cloud SQL for model discovery; Vertex AI Search (Agent Search on Gemini Enterprise Agent Platform) for cross-framework communication
-- [ ] **D)** Model Garden for marketing video creation; A2A for model fine-tuning; Google Vids for agent security
+- [x] **A)** Google Vids for video storyboarding; Model Garden for model discovery; Agent-to-Agent protocol for cross-framework collaboration
+- [ ] **B)** Vertex AI Agent Builder for video generation; BigQuery ML for model browsing; Model Garden for cross-framework agent networking
+- [ ] **C)** Google Vids for multi-agent routing; Cloud SQL for model discovery; Vertex AI Search for cross-framework agent communication
+- [ ] **D)** Model Garden for marketing video creation; Agent-to-Agent for fine-tuning; Google Vids for cross-framework agent security
 
-**✅ Correct Answer:** **A) Google Vids for video storyboarding; Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) for model discovery; Agent-to-Agent (A2A) protocol for cross-framework agent collaboration**
+**✅ Correct Answer:** **A) Google Vids for video storyboarding; Model Garden for model discovery; Agent-to-Agent protocol for cross-framework collaboration**
 
 **💡 Official Solution Rationale:**
 Google Vids is Workspace's AI-powered video creation app for storyboarding and drafting workplace videos from prompts. Vertex AI Model Garden (Gemini Enterprise Agent Platform Model Garden) is the centralized catalog for discovering, testing, and deploying first-party, open-weight, and partner models. The A2A (Agent-to-Agent) protocol enables independent agents built on different frameworks to discover capabilities and collaborate securely.
@@ -1597,9 +1597,9 @@ Google Vids is Workspace's AI-powered video creation app for storyboarding and d
 #### Q82. An engineering team has built a multi-step customer support AI agent using an open-source framework and now needs a fully managed Google Cloud runtime to deploy, scale, and manage agent sessions and memory in production without managing Kubernetes clusters. Which service should they use?
 
 - [x] **A)** Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform)
-- [ ] **B)** Google AI Studio
-- [ ] **C)** Cloud Storage
-- [ ] **D)** BigQuery ML
+- [ ] **B)** Google AI Studio (Web-based prototyping sandbox with API keys)
+- [ ] **C)** Cloud Storage (Durable object storage for unstructured data files)
+- [ ] **D)** BigQuery ML (SQL-based machine learning in the data warehouse)
 
 **✅ Correct Answer:** **A) Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform)**
 
@@ -1615,12 +1615,12 @@ Vertex AI Agent Engine (Agent Runtime on Gemini Enterprise Agent Platform) is a 
 
 #### Q83. A product team is prototyping a real-time voice and video customer assistant where users can speak naturally, interrupt mid-sentence, and share live camera feeds for troubleshooting. Which mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) supports testing this low-latency bidirectional interaction?
 
-- [x] **A)** Live mode (Multimodal Live API)
-- [ ] **B)** Batch Prediction mode
-- [ ] **C)** Data Labeling mode
-- [ ] **D)** BigQuery SQL mode
+- [x] **A)** Live mode
+- [ ] **B)** Batch mode
+- [ ] **C)** Labeling mode
+- [ ] **D)** SQL mode
 
-**✅ Correct Answer:** **A) Live mode (Multimodal Live API)**
+**✅ Correct Answer:** **A) Live mode**
 
 **💡 Official Solution Rationale:**
 Live mode in Vertex AI Studio (Agent Studio on Gemini Enterprise Agent Platform) leverages the Multimodal Live API to enable real-time, low-latency bidirectional streaming of audio, video, and text—including natural barge-in/interruptions.
@@ -1654,9 +1654,9 @@ The Agent-to-Agent (A2A) protocol is an open standard championed by Google Cloud
 #### Q85. A telecommunications company wants to analyze thousands of recorded customer support calls to automatically detect trending billing complaints, measure customer sentiment shifts, and flag potential compliance violations. Which Google Cloud Customer Engagement Suite capability is designed for this?
 
 - [x] **A)** Conversational Insights (Contact Center Insights)
-- [ ] **B)** Imagen 3
-- [ ] **C)** Gemini Nano
-- [ ] **D)** Google Vids
+- [ ] **B)** Imagen 3 (Photorealistic text-to-image model)
+- [ ] **C)** Gemini Nano (Lightweight on-device edge model)
+- [ ] **D)** Google Vids (Workspace AI video creation app)
 
 **✅ Correct Answer:** **A) Conversational Insights (Contact Center Insights)**
 
@@ -1693,12 +1693,12 @@ RAG (Retrieval-Augmented Generation) connects the model to external data sources
 
 #### Q87. When should you consider fine-tuning a model instead of using prompt engineering?
 
-- [ ] **A)** When you need quick results with minimal setup
-- [x] **B)** When the model needs to learn a specific style, domain, or task that prompts cannot achieve
-- [ ] **C)** When you want to reduce token costs
-- [ ] **D)** When you need to update the model's knowledge cutoff
+- [ ] **A)** When you need quick results with minimal engineering setup
+- [x] **B)** When the model needs specialized style or syntax that prompts miss
+- [ ] **C)** When you want to reduce per-token API inference costs
+- [ ] **D)** When you need to update the model with breaking news facts
 
-**✅ Correct Answer:** **B) When the model needs to learn a specific style, domain, or task that prompts cannot achieve**
+**✅ Correct Answer:** **B) When the model needs specialized style or syntax that prompts miss**
 
 **💡 Official Solution Rationale:**
 Fine-tuning is appropriate when the model needs to learn specific behaviors, styles, or domain knowledge that cannot be achieved through prompting alone.
@@ -1712,12 +1712,12 @@ Fine-tuning is appropriate when the model needs to learn specific behaviors, sty
 
 #### Q88. Why is human evaluation still important for assessing generative AI outputs?
 
-- [ ] **A)** Automatic metrics are always inaccurate
-- [x] **B)** Automatic metrics cannot capture all aspects of quality like creativity and appropriateness
-- [ ] **C)** Human evaluation is faster than automatic metrics
-- [ ] **D)** Regulators require only human evaluation
+- [ ] **A)** Automatic metrics are always inaccurate for text tasks
+- [x] **B)** Automatic metrics miss nuance, tone, and appropriateness
+- [ ] **C)** Human evaluation is faster and cheaper than automation
+- [ ] **D)** Industry regulators prohibit automated model evaluation
 
-**✅ Correct Answer:** **B) Automatic metrics cannot capture all aspects of quality like creativity and appropriateness**
+**✅ Correct Answer:** **B) Automatic metrics miss nuance, tone, and appropriateness**
 
 **💡 Official Solution Rationale:**
 Automatic metrics like BLEU and ROUGE have limitations and cannot fully assess qualities like creativity, appropriateness, and overall coherence that humans can evaluate.
@@ -1731,12 +1731,12 @@ Automatic metrics like BLEU and ROUGE have limitations and cannot fully assess q
 
 #### Q89. What is LoRA in the context of model fine-tuning?
 
-- [ ] **A)** A type of neural network architecture
-- [x] **B)** Low-Rank Adaptation: a parameter-efficient fine-tuning method
-- [ ] **C)** A learning rate adjustment technique
-- [ ] **D)** A model evaluation metric
+- [ ] **A)** A type of transformer neural network architecture
+- [x] **B)** Low-Rank Adaptation for parameter-efficient fine-tuning
+- [ ] **C)** A dynamic learning-rate scheduling technique
+- [ ] **D)** An automated metric for evaluating text summarization
 
-**✅ Correct Answer:** **B) Low-Rank Adaptation: a parameter-efficient fine-tuning method**
+**✅ Correct Answer:** **B) Low-Rank Adaptation for parameter-efficient fine-tuning**
 
 **💡 Official Solution Rationale:**
 LoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning method that reduces the number of trainable parameters, making fine-tuning more accessible and cost-effective.
@@ -1750,8 +1750,8 @@ LoRA (Low-Rank Adaptation) is a parameter-efficient fine-tuning method that redu
 
 #### Q90. A software company's AI chatbot struggles to answer customer questions about recently released features because this information is not in its original training data. Customers are getting inaccurate answers, increasing support agent workload. The company wants the chatbot to use the latest product documentation to give accurate, up-to-date responses without retraining the entire model. Which technique should they use?
 
-- [ ] **A)** Fine-tuning
-- [ ] **B)** Prompt engineering
+- [ ] **A)** Supervised fine-tuning (SFT)
+- [ ] **B)** Prompt engineering (Zero-shot)
 - [x] **C)** Retrieval-augmented generation (RAG)
 - [ ] **D)** Human-in-the-loop (HITL)
 
@@ -1789,9 +1789,9 @@ Grounding connects the model to authoritative data sources (like policy document
 #### Q92. A healthcare company has a large language model that performs well on general medical queries but struggles with their specific internal medical coding system. They have a dataset of 10,000 correctly coded patient records. The company wants to adapt the model to accurately use their internal coding system while maintaining its general medical knowledge. Which approach should they use?
 
 - [x] **A)** Supervised fine-tuning with their internal coding dataset
-- [ ] **B)** Increasing the model's temperature parameter
+- [ ] **B)** Increasing the model temperature sampling parameter
 - [ ] **C)** Using prompt engineering with few-shot examples
-- [ ] **D)** Switching to a larger pre-trained model
+- [ ] **D)** Switching to a larger general pre-trained model
 
 **✅ Correct Answer:** **A) Supervised fine-tuning with their internal coding dataset**
 
@@ -1826,12 +1826,12 @@ BLEU (Bilingual Evaluation Understudy) measures how similar generated text is to
 
 #### Q94. A legal firm uses a language model to draft standard contract clauses. They need the output to be highly consistent and predictable, using well-established legal language with minimal variation. Which temperature setting should they use?
 
-- [x] **A)** Temperature = 0.0 (or very low, e.g., 0.1)
+- [x] **A)** Temperature = 0.0 (deterministic)
 - [ ] **B)** Temperature = 0.5 (moderate)
-- [ ] **C)** Temperature = 1.0 (high)
-- [ ] **D)** Temperature = 2.0 (very high)
+- [ ] **C)** Temperature = 1.0 (balanced)
+- [ ] **D)** Temperature = 2.0 (creative)
 
-**✅ Correct Answer:** **A) Temperature = 0.0 (or very low, e.g., 0.1)**
+**✅ Correct Answer:** **A) Temperature = 0.0 (deterministic)**
 
 **💡 Official Solution Rationale:**
 Low temperature (close to 0) makes the model deterministic and consistent, choosing the most likely tokens. This is ideal for predictable, standardized outputs like legal clauses.
@@ -1845,12 +1845,12 @@ Low temperature (close to 0) makes the model deterministic and consistent, choos
 
 #### Q95. A news organization built a generative AI system to create article summaries. They want to measure how well their model's summaries capture the essential information from the original articles compared to summaries written by professional editors. They have a test set of 1,000 articles with editor-written summaries. What evaluation approach should they use?
 
-- [x] **A)** Compare BLEU scores between generated and editor summaries
-- [ ] **B)** Only measure the model's inference speed
-- [ ] **C)** Count the number of words in generated summaries
-- [ ] **D)** Check if generated summaries contain the article title
+- [x] **A)** Compare BLEU scores against editor summaries
+- [ ] **B)** Measure only the model inference latency
+- [ ] **C)** Count the total words in generated summaries
+- [ ] **D)** Check if summaries contain the article title
 
-**✅ Correct Answer:** **A) Compare BLEU scores between generated and editor summaries**
+**✅ Correct Answer:** **A) Compare BLEU scores against editor summaries**
 
 **💡 Official Solution Rationale:**
 BLEU score measures how closely generated text matches reference text (editor summaries), making it appropriate for evaluating summary quality against human-written benchmarks.
@@ -1866,10 +1866,10 @@ BLEU score measures how closely generated text matches reference text (editor su
 
 - [ ] **A)** Use few-shot prompting.
 - [ ] **B)** Adjust the top-p parameter.
-- [x] **C)** Ground the model using their internal documents.
-- [ ] **D)** Fine-tune with external datasets.
+- [x] **C)** Ground with internal docs.
+- [ ] **D)** Fine-tune on external data.
 
-**✅ Correct Answer:** **C) Ground the model using their internal documents.**
+**✅ Correct Answer:** **C) Ground with internal docs.**
 
 **💡 Official Solution Rationale:**
 Grounding ensures the model only pulls information from the company's internal sources, avoiding hallucinations and maintaining accuracy. This is key for compliance-sensitive industries like finance.
@@ -1959,12 +1959,12 @@ Prompt chaining links multiple prompts together, allowing the model to retain co
 
 #### Q101. A legal tech startup deploys a generative AI assistant to help law firms answer client questions about recent case rulings. The assistant is producing outdated or incomplete answers because it lacks access to recent court documents. The team wants a solution that allows the assistant to use current legal sources without retraining the model. What approach should they take?
 
-- [ ] **A)** Model distillation
-- [ ] **B)** Embedding visualization
-- [x] **C)** Retrieval-augmented generation (RAG)
-- [ ] **D)** Data labeling
+- [ ] **A)** Knowledge model distillation
+- [ ] **B)** Vector embedding visualization
+- [x] **C)** Retrieval-augmented generation
+- [ ] **D)** Supervised data labeling
 
-**✅ Correct Answer:** **C) Retrieval-augmented generation (RAG)**
+**✅ Correct Answer:** **C) Retrieval-augmented generation**
 
 **💡 Official Solution Rationale:**
 RAG combines a retrieval system with a generative model to dynamically fetch and incorporate relevant, up-to-date information at inference time. This allows the assistant to deliver more accurate and timely legal insights without retraining the base model.
@@ -2016,12 +2016,12 @@ Grounding with Google Search allows the model to access live, high-quality, and 
 
 #### Q104. A government agency is deploying an AI chatbot to provide up-to-date information about policies and legal procedures. The LLM used has a knowledge cutoff and sometimes returns outdated answers. How can the agency solve this?
 
-- [ ] **A)** RAG helps filter sensitive content from the model's outputs.
-- [x] **B)** RAG allows the model to retrieve real-time and current information from external sources.
-- [ ] **C)** RAG enhances response formatting using zero-shot prompting.
-- [ ] **D)** RAG boosts creativity by sampling from earlier conversation threads.
+- [ ] **A)** RAG automatically filters sensitive PII content from model outputs.
+- [x] **B)** RAG lets the model retrieve current facts from external sources.
+- [ ] **C)** RAG enforces strict JSON formatting using zero-shot prompting.
+- [ ] **D)** RAG boosts creativity by sampling from earlier chat threads.
 
-**✅ Correct Answer:** **B) RAG allows the model to retrieve real-time and current information from external sources.**
+**✅ Correct Answer:** **B) RAG lets the model retrieve current facts from external sources.**
 
 **💡 Official Solution Rationale:**
 Retrieval-augmented generation enables an LLM to access and incorporate external knowledge sources into its responses, allowing it to bypass its built-in knowledge cutoff and avoid hallucinations from outdated data. This is essential when up-to-date accuracy is required.
@@ -2094,9 +2094,9 @@ Gemini 1.5 Flash is optimized for speed and cost. Batch processing aggregates re
 
 #### Q108. Your GenAI application will make loan approval recommendations. Which responsible AI consideration is MOST critical?
 
-- [ ] **A)** Minimizing token costs
+- [ ] **A)** Minimizing token inference costs
 - [x] **B)** Ensuring fairness and bias mitigation
-- [ ] **C)** Maximizing response speed
+- [ ] **C)** Maximizing model response speed
 - [ ] **D)** Using the largest available model
 
 **✅ Correct Answer:** **B) Ensuring fairness and bias mitigation**
@@ -2151,12 +2151,12 @@ Vertex Explainable AI provides tools to understand model predictions, helping wi
 
 #### Q111. What is 'HITL' in the context of AI systems?
 
-- [ ] **A)** High-Intensity Training Loop
-- [x] **B)** Human-In-The-Loop: human oversight in AI processes
-- [ ] **C)** Hybrid Intelligence Transfer Learning
-- [ ] **D)** Hardware Integration Testing Layer
+- [ ] **A)** High-Intensity Training Loop for neural networks
+- [x] **B)** Human-In-The-Loop oversight in AI workflows
+- [ ] **C)** Hybrid Intelligence Transfer Learning pipelines
+- [ ] **D)** Hardware Integration Testing Layer for TPUs
 
-**✅ Correct Answer:** **B) Human-In-The-Loop: human oversight in AI processes**
+**✅ Correct Answer:** **B) Human-In-The-Loop oversight in AI workflows**
 
 **💡 Official Solution Rationale:**
 HITL (Human-In-The-Loop) refers to incorporating human oversight and intervention in AI systems, critical for high-stakes applications and quality assurance.
@@ -2170,10 +2170,10 @@ HITL (Human-In-The-Loop) refers to incorporating human oversight and interventio
 
 #### Q112. Which framework does Google Cloud provide for building and maintaining secure AI systems?
 
-- [ ] **A)** HITL Framework
+- [ ] **A)** HITL (Human-In-The-Loop Framework)
 - [x] **B)** SAIF (Secure AI Framework)
-- [ ] **C)** RLHF Protocol
-- [ ] **D)** RAG Security Model
+- [ ] **C)** RLHF (Human Feedback Protocol)
+- [ ] **D)** DLP (Data Loss Prevention Model)
 
 **✅ Correct Answer:** **B) SAIF (Secure AI Framework)**
 
@@ -2303,12 +2303,12 @@ Explainability is a key pillar of responsible AI and accountability. It allows u
 
 #### Q119. An e-commerce data analyst proposes using multimodal search features—such as visual, voice, and text input—to help customers find products more easily. What is a primary business outcome of this strategy?
 
-- [x] **A)** Improved customer engagement and product discovery leading to increased satisfaction and potential sales.
-- [ ] **B)** Reduced time spent by employees tagging product metadata for SEO optimization.
-- [ ] **C)** Enhanced backend integration between inventory systems and product catalogs.
-- [ ] **D)** Improved fraud detection and prevention for high-value product transactions.
+- [x] **A)** Improved customer engagement and product discovery driving sales.
+- [ ] **B)** Reduced time spent by employees tagging metadata for SEO.
+- [ ] **C)** Enhanced backend integration between inventory and catalogs.
+- [ ] **D)** Improved fraud detection for high-value product transactions.
 
-**✅ Correct Answer:** **A) Improved customer engagement and product discovery leading to increased satisfaction and potential sales.**
+**✅ Correct Answer:** **A) Improved customer engagement and product discovery driving sales.**
 
 **💡 Official Solution Rationale:**
 Multimodal search enhances how users interact with the catalog, making it easier to discover relevant products through intuitive inputs. This leads to better user experience, stronger engagement, and ultimately higher conversion and sales potential.
@@ -2323,11 +2323,11 @@ Multimodal search enhances how users interact with the catalog, making it easier
 #### Q120. A media company is using generative AI to summarize customer reviews for its video streaming service. The summaries often miss subtle humor or exaggeration, leading to misrepresentation of the reviewer's tone. What should the team do to improve the accuracy of these summaries?
 
 - [ ] **A)** Apply few-shot prompting to shorten and simplify customer feedback.
-- [x] **B)** Incorporate a human-in-the-loop (HITL) process to refine the model's output.
-- [ ] **C)** Lower the top-p value to reduce the randomness of the generated summaries.
-- [ ] **D)** Fine-tune the model on factual news articles for better summarization control.
+- [x] **B)** Incorporate a human-in-the-loop process to review and refine outputs.
+- [ ] **C)** Lower the top-p value to reduce the randomness of generated summaries.
+- [ ] **D)** Fine-tune the model on factual news articles for tighter style control.
 
-**✅ Correct Answer:** **B) Incorporate a human-in-the-loop (HITL) process to refine the model's output.**
+**✅ Correct Answer:** **B) Incorporate a human-in-the-loop process to review and refine outputs.**
 
 **💡 Official Solution Rationale:**
 A human-in-the-loop process allows humans to review, adjust, or approve AI-generated summaries, especially when interpreting tone, sarcasm, or subjective content. This approach helps maintain content accuracy and prevent misunderstandings in emotionally or culturally nuanced situations.
@@ -2380,11 +2380,11 @@ Labeled data refers to datasets that include input-output pairs, where each data
 #### Q123. A financial services company is deploying a generative AI model to assist with customer onboarding and wants to reduce the risk of prompt injection attacks and unauthorized data exposure. Which Google-recommended security strategy should they implement to protect their AI systems end-to-end?
 
 - [ ] **A)** Store model training data only in a local spreadsheet for simplicity
-- [ ] **B)** Disable all IAM roles to avoid misconfiguration issues
-- [x] **C)** Adopt the Secure AI Framework (SAIF) to embed protections throughout the AI lifecycle
-- [ ] **D)** Rely solely on rate limiting to mitigate advanced prompt manipulation
+- [ ] **B)** Disable all IAM roles to avoid complex misconfiguration issues
+- [x] **C)** Adopt the Secure AI Framework to embed end-to-end AI protections
+- [ ] **D)** Rely solely on rate limiting to mitigate prompt manipulation attacks
 
-**✅ Correct Answer:** **C) Adopt the Secure AI Framework (SAIF) to embed protections throughout the AI lifecycle**
+**✅ Correct Answer:** **C) Adopt the Secure AI Framework to embed end-to-end AI protections**
 
 **💡 Official Solution Rationale:**
 SAIF provides a structured framework for securing AI systems across the model lifecycle—from data handling and training to deployment and monitoring. It ensures proactive defenses against common threats like model manipulation, prompt injection, and data leakage.
@@ -2474,12 +2474,12 @@ Google Cloud recommends combining a top-down strategic vision (executive alignme
 
 #### Q128. When formulating an enterprise generative AI adoption roadmap, why is it critical for mid-level managers and individual contributors to be actively involved in discovering and prioritizing use cases?
 
-- [ ] **A)** They have limited understanding of daily operations and can provide an unbiased external perspective.
-- [x] **B)** Their proximity to daily workflows allows them to identify authentic operational friction points and impactful solutions.
-- [ ] **C)** They should be tasked solely with managing low-level GPU hardware provisioning and cloud networking.
-- [ ] **D)** They ensure that generative AI models operate without any human oversight or intervention.
+- [ ] **A)** They have limited understanding of daily operations and provide an external perspective.
+- [x] **B)** Their proximity to daily workflows helps identify real friction points and high-value uses.
+- [ ] **C)** They should be tasked solely with managing low-level GPU hardware provisioning and networking.
+- [ ] **D)** They ensure that generative AI models operate completely without any human oversight.
 
-**✅ Correct Answer:** **B) Their proximity to daily workflows allows them to identify authentic operational friction points and impactful solutions.**
+**✅ Correct Answer:** **B) Their proximity to daily workflows helps identify real friction points and high-value uses.**
 
 **💡 Official Solution Rationale:**
 Mid-level managers and individual contributors work directly within operational processes. Their hands-on proximity enables them to pinpoint repetitive friction points, bottlenecks, and high-impact automation opportunities that executive leadership cannot observe from a high level.
